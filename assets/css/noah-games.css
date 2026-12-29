@@ -129,10 +129,9 @@ footer a { color: #a7dad3; font-size: 14px; }
 .ng-info h3 { font-size: 22px; }
 .ng-meta { color: var(--mint); font-weight: 600; font-size: 13px; margin-bottom: 10px; }
 .ng-meta span:last-child { color: var(--gold); padding: 2px 9px; background: #ffd18b12; border-radius: 16px; }
-.ng-more { font-size: 24px; margin-top: 48px; }
 .ng-small { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
 .ng-small .ng-info { padding: 14px; display: flex; align-items: center; justify-content: space-between; gap: 4px; }
-.ng-small h4 { font-size: 16px; }
+.ng-small h3 { font-size: 16px; }
 .ng-small .ng-meta { order: 1; margin: 0; }
 .ng-parents { grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; padding: 32px; border-radius: 24px; background: #19304a; margin-bottom: 0; }
 .ng-parents h2 { margin-top: 10px; }
@@ -141,12 +140,12 @@ footer a { color: #a7dad3; font-size: 14px; }
 #noah-games dialog img { display: block; margin: auto; width: 100%; max-height: calc(98dvh - 74px); object-fit: contain; touch-action: pan-y pinch-zoom; }
 .ng-controls { padding: 8px; gap: 6px; }
 #ng-caption { flex: 1; text-align: center; font-size: 14px; }
-#noah-games .ng-controls button { background: #294056; border-radius: 50%; width: 46px; height: 46px; font-size: 24px; }
+#noah-games .ng-controls button { background: #294056; border-radius: 50%; width: 44px; height: 44px; flex-shrink: 0; font-size: 22px; }
 html:has(#noah-games dialog[open]) { overflow: hidden; }
 @media (max-width: 1050px) {
     .ng-parents { grid-template-columns: 1fr 1fr; }
     .ng-parents div { grid-column: 1/-1; }
-    .ng-benefits li { flex: 0 0 22%; }
+
 }
 @media (max-width: 960px) {
     .ng-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -157,10 +156,10 @@ html:has(#noah-games dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 720px) {
     .ng-parents { grid-template-columns: 1fr; padding: 18px; }
-    .ng-benefits li { flex-basis: 30%; font-size: 13px; }
+    .ng-benefits li { font-size: 13px; }
     .ng-small { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
     .ng-small .ng-info { flex-wrap: wrap; padding: 10px; }
-    .ng-small h4 { font-size: 14px; hyphens: auto; }
+    .ng-small h3 { font-size: 14px; hyphens: auto; }
 }
 @media (max-width: 620px) {
     .ng-grid:not(.ng-small) { grid-template-columns: 1fr; }
@@ -173,4 +172,121 @@ html:has(#noah-games dialog[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     body *, body *::before, body *::after { animation: none !important; transition: none !important; }
+}
+
+/* Family introduction and quick navigation */
+#noah-games .ng-hero h2 { font-size: clamp(29px, 2.8vw, 39px); line-height: 1.08; }
+.ng-hero h2 span { display: block; }
+#noah-games .ng-hero strong { display: block; font-size: 18px; margin-top: 12px; }
+#noah-games .ng-visual p { color: var(--gold); font-weight: 600; text-align: center; max-width: 46ch; margin: 22px auto 0; text-wrap: balance; }
+.ng-inner section[id] { margin: 64px 0; scroll-margin-top: 82px; }
+.ng-trust { text-align: center; padding: 28px 16px; background: #152c34; border: 1px solid #335059; border-radius: 22px; }
+#noah-games .ng-trust h2 { font-size: clamp(21px,2vw,26px); }
+.ng-trust .ng-benefits { display: grid; grid-template-columns: repeat(6,1fr); align-items: start; border: none; padding: 26px 0 16px; line-height: 1.4; font-weight: 600; text-wrap: balance; }
+#noah-games .ng-trust p { font-size: 14px; margin: 0; }
+.ng-jump, .ng-pager, .ng-compare, .ng-end, #ng-travel { display: flex; align-items: center; }
+.ng-jump { justify-content: center; flex-wrap: wrap; margin-top: 18px; gap: 0 22px; }
+.ng-jump a { color: var(--mint); font-weight: 600; font-size: 14px; padding: 12px 0; text-underline-offset: 5px; }
+.ng-jump a:hover { color: var(--gold); }
+
+/* Learning window */
+#ng-learn > p { max-width: 78ch; }
+.ng-tabs, .ng-skills, .ng-lesson, .ng-extend { display: grid; gap: 16px; }
+.ng-tabs { grid-template-columns: repeat(5,1fr); gap: 10px; margin: 26px 0 14px; }
+#noah-games .ng-tabs button, #noah-games [data-turn], #noah-games [data-frame] {
+    background: #203643;
+    border: 1px solid var(--edge);
+    border-radius: 14px;
+    min-height: 46px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.ng-tabs svg, .ng-skill svg { display: block; width: 25px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+#noah-games .ng-tabs button { padding: 14px 6px; font-size: 15px; }
+.ng-tabs span:first-child, .ng-skill svg { color: var(--mint); }
+#noah-games .ng-tabs [aria-selected=true], #noah-games .ng-compare [aria-pressed=true] { background: var(--gold); color: #172635; }
+.ng-tabs [aria-selected=true] span:first-child { color: inherit; }
+#noah-games :is(.ng-tabs button,[data-turn],[data-frame]):hover { border-color: var(--gold); }
+.ng-lesson[hidden] { display: none; }
+.ng-lesson { grid-template-columns: 63fr 37fr; background: #1b3040; padding: 20px; border: 1px solid var(--edge); border-radius: 22px; gap: 30px; align-items: center; }
+.ng-copy { padding: 8px 12px 8px 0; }
+.ng-copy h3 { font-size: clamp(22px,2.1vw,30px); color: var(--gold); }
+.ng-frames { touch-action: pan-y pinch-zoom; }
+.ng-pager, .ng-compare { gap: 10px; margin-top: 18px; }
+.ng-pager output { font-variant-numeric: tabular-nums; min-width: 6ch; text-align: center; }
+#noah-games [data-turn] { width: 50px; font-size: 24px; }
+#noah-games [data-frame] { padding: 5px 12px; font-size: 14px; }
+.ng-task { margin-top: 12px; color: var(--mint); font-size: 14px; min-height: 3.2em; }
+.ng-frames img { background: #102124; }
+
+/* Games, parents and questions */
+.ng-skills { grid-template-columns: repeat(4, minmax(0,1fr)); margin-top: 24px; gap: 26px 18px; }
+.ng-skill h3 { display: flex; gap: 10px; align-items: center; margin-top: 16px; font-size: 18px; }
+#noah-games .ng-skill p { font-size: 15px; margin-top: 8px; }
+#ng-parents { grid-template-columns: 42fr 58fr; gap: 28px; }
+#ng-parents .ng-extend { grid-column: 1/-1; grid-template-columns: repeat(2, minmax(0,1fr)); }
+.ng-parents figcaption { margin-top: 10px; font-size: 14px; color: var(--mint); text-align: center; }
+#noah-games #ng-parents > p { grid-column: 1/-1; margin: 0; }
+#ng-travel { gap: 32px; }
+#ng-travel .ng-picture { flex: 0 0 32%; }
+#ng-faq { max-width: 900px; margin-inline: auto; }
+#ng-faq h2 { margin-bottom: 24px; }
+#ng-faq details { border-top: 1px solid var(--edge); }
+#ng-faq summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 17px 0; font-weight: 600; }
+#ng-faq summary::-webkit-details-marker { display: none; }
+#ng-faq summary::after { content: '+'; color: var(--mint); font-size: 24px; line-height: 1; }
+#ng-faq details[open] summary::after { content: '−'; }
+#noah-games #ng-faq p { margin: 0 0 20px; max-width: 76ch; }
+.ng-end { padding: 28px; background: #183541; border-radius: 20px; justify-content: space-between; gap: 16px; }
+.ng-end .ng-actions { margin: 0; }
+.ng-store-copy a { color: var(--mint); }
+.ng-store-copy img { height: 52px; }
+@media (max-width: 1050px) {
+    .ng-trust .ng-benefits { grid-template-columns: repeat(3,1fr); }
+    .ng-skills { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    #ng-parents > div:first-child { grid-column: auto; }
+    .ng-lesson { grid-template-columns: 58fr 42fr; gap: 20px; }
+}
+@media (max-width: 860px) {
+    .ng-lesson, #ng-parents { grid-template-columns: minmax(0,1fr); }
+    .ng-copy { padding: 0; }
+    .ng-task { min-height: 0; }
+    .ng-tabs button, .ng-end { flex-direction: column; }
+    #ng-travel .ng-picture { flex-basis: 42%; }
+}
+@media (max-width: 620px) {
+    .ng-inner section[id] { margin-block: 42px; }
+    .ng-trust { padding: 22px 10px; }
+    .ng-trust .ng-benefits { grid-template-columns: repeat(2,1fr); }
+    .ng-jump { gap: 0 16px; }
+    .ng-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+    #noah-games .ng-tabs button { flex: 1 1 30%; font-size: 13px; padding: 8px 2px; gap: 4px; }
+    #noah-games .ng-tabs button:first-child { flex-basis: 35%; }
+    .ng-lesson { padding: 8px; border-radius: 18px; gap: 12px; }
+    .ng-copy { padding: 6px 6px 12px; }
+    #ng-parents .ng-extend, .ng-skills { grid-template-columns: minmax(0,1fr); }
+    .ng-skill { display: grid; grid-template-columns: 32% 1fr; gap: 8px 14px; }
+    .ng-skill .ng-picture { grid-row: span 2; align-self: center; }
+    .ng-skill .ng-zoom { display: none; }
+    .ng-skill h3 { font-size: 16px; margin: 0; gap: 6px; }
+    .ng-skill svg { width: 20px; }
+    #noah-games .ng-skill p { font-size: 14px; margin: 0; }
+    #ng-travel { flex-direction: column; gap: 18px; }
+    .ng-end { padding: 20px; }
+    .ng-end .ng-actions { justify-content: center; }
+}
+
+#noah-games .ng-hint { color: var(--mint); font-size: 14px; }
+.ng-frames .ng-zoom, .ng-parents .ng-zoom { display: none; }
+.ng-picture { cursor: zoom-in; }
+#noah-games .ng-controls .ng-magnify { font-size: 16px; }
+#noah-games .ng-controls [aria-pressed=true] { color: #102124; background: var(--mint); }
+.ng-pan { overflow: auto; max-height: calc(98dvh - 100px); }
+#noah-games .ng-pan.zoomed img { width: 200%; max-height: none; touch-action: auto; }
+@media (max-width: 460px) {
+    .ng-controls { flex-wrap: wrap; justify-content: center; padding: 6px; }
+    #ng-caption { order: -1; flex: 0 0 100%; }
 }
