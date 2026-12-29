@@ -1,5 +1,9 @@
 (() => {
-    const release = 'coming_soon';
+    const NOAH_GAMES_STORE = {
+        status: 'coming_soon', // pre_registration or released only after confirmation
+        packageName: 'com.noahgames.mini_games',
+        badges: { de: '', en: '' } // Local paths to unmodified official release badges
+    };
     const root = document.querySelector('#noah-games');
     const dialog = root.querySelector('dialog');
     const photo = dialog.querySelector('img');
@@ -12,48 +16,45 @@
 
     function language(lang) {
         const english = lang === 'en';
-        root.lang = lang;
+        document.documentElement.lang = lang;
+        document.title = english ? 'Noah Games – 17 games for the whole family | OSRTIME'
+            : 'Noah Games – 17 Spiele für die ganze Familie | OSRTIME';
+        document.querySelector('.mobile-menu-btn').setAttribute('aria-label', english ? 'Menu' : 'Menü');
         switches.forEach(button => button.setAttribute('aria-pressed', button.lang === lang));
-        root.querySelectorAll('[data-en]').forEach(node => {
+        document.querySelectorAll('[data-en]').forEach(node => {
             node.dataset.de ??= node.textContent;
             node.textContent = english ? node.dataset.en : node.dataset.de;
         });
-        pictures.forEach(button => {
-            const img = button.querySelector('img');
+        root.querySelectorAll('[data-alt]').forEach(img => {
             img.dataset.de ??= img.alt;
             img.alt = english ? img.dataset.alt : img.dataset.de;
+        });
+        pictures.forEach(button => {
+            const img = button.querySelector('img');
             button.setAttribute('aria-label', (english ? 'Enlarge image – ' : 'Bild vergrößern – ') + img.alt);
         });
         close.setAttribute('aria-label', english ? 'Close' : 'Schließen');
         arrows[0].setAttribute('aria-label', english ? 'Previous image' : 'Vorheriges Bild');
         arrows[1].setAttribute('aria-label', english ? 'Next image' : 'Nächstes Bild');
-        if (release === 'released') {
+        const store = NOAH_GAMES_STORE;
+        if (store.status === 'released' || store.status === 'pre_registration') {
             const link = document.createElement('a');
-            link.href = 'https://play.google.com/store/apps/details?id=com.noahgames.mini_games';
-            link.textContent = english ? 'View on Google Play' : 'Bei Google Play ansehen';
+            link.href = 'https://play.google.com/store/apps/details?id=' + encodeURIComponent(store.packageName);
+            const released = store.status === 'released';
+            link.textContent = released
+                ? (english ? 'View on Google Play' : 'Bei Google Play ansehen')
+                : (english ? 'Pre-register on Google Play' : 'Bei Google Play vorregistrieren');
+            if (released && store.badges[lang]) {
+                const badge = new Image();
+                badge.alt = link.textContent;
+                badge.src = store.badges[lang];
+                link.replaceChildren(badge);
+            }
             status.replaceChildren(link);
-        } else if (release === 'closed_testing') {
-            status.textContent = english ? 'Closed testing' : 'Geschlossener Test';
-        } else {
-            status.textContent = english ? 'Coming soon to Google Play' : 'Demnächst bei Google Play';
         }
     }
     switches.forEach(button => button.addEventListener('click', () => language(button.lang)));
     language(navigator.language.startsWith('de') ? 'de' : 'en');
-
-    // Web fonts can change the height of the timecode section above a deep link.
-    const target = root.matches(':target') ? root : root.querySelector('#ng-gallery:target');
-    if (target) {
-        const input = new AbortController();
-        for (const type of ['pointerdown', 'keydown', 'wheel', 'touchstart']) {
-            window.addEventListener(type, () => input.abort(), {passive: true, signal: input.signal});
-        }
-        window.addEventListener('load', async () => {
-            await document.fonts.ready;
-            if (!input.signal.aborted && target.matches(':target')) target.scrollIntoView();
-            input.abort();
-        }, {once: true});
-    }
 
     let group, index, opener, start;
     function show(step) {
@@ -61,7 +62,7 @@
         const button = group[index];
         photo.alt = button.querySelector('img').alt;
         photo.src = button.dataset.large;
-        const name = button.closest('article')?.querySelector('h4,h5')?.textContent;
+        const name = button.closest('article')?.querySelector('h3,h4')?.textContent;
         caption.textContent = group.length === 1 ? 'Noah Games' :
             (index + 1) + ' / ' + group.length + ' · ' + (name || (root.lang === 'de' ? 'Elternmodus' : 'Parental controls'));
     }
