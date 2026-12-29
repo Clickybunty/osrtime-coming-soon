@@ -513,7 +513,7 @@ body {
 /* Reference Cards */
 .reference-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 20px;
 }
 .ref-card {
@@ -544,6 +544,9 @@ body {
     to { opacity: 1; transform: translateY(0); }
 }
 
+@media (max-width: 540px) {
+    .df-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 768px) {
     .glossary-bar {
         flex-direction: row;

@@ -113,3 +113,12 @@
         padding: 8px 18px;
     }
 }
+
+@media (min-width: 769px) and (max-width: 970px) {
+    .global-nav { gap: 14px; }
+    .global-header-inner { padding-inline: 12px; }
+}
+@media (max-width: 768px) {
+    .global-header.menu-open .mobile-nav { max-height: calc(100dvh - 65px); overflow-y: auto; gap: 4px; }
+    .mobile-nav .global-nav-link { display: flex; align-items: center; min-height: 44px; }
+}
