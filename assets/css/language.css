@@ -23,3 +23,7 @@ html:lang(sr) body{font-family:Inter,system-ui,sans-serif}
 #status-badge span,.status-dot{flex:none}
 :target{scroll-margin-top:78px}
 @media(max-width:480px){.top{gap:26px}#status-badge{font-size:9px;gap:4px;padding-inline:12px}}
+#ios-modal,#ios-waitlist-modal{z-index:11000}
+#ios-modal .modal-inner,#ios-waitlist-modal .waitlist-modal-inner{max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;overscroll-behavior:contain}
+#ios-modal .modal-title,#ios-waitlist-modal .waitlist-modal-title{padding-right:26px}
+@media(max-height:500px){.languages div{max-height:calc(100dvh - 80px);overflow-y:auto}}
