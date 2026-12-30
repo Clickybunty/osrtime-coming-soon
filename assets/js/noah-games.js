@@ -89,9 +89,14 @@
         const frames = panel.querySelectorAll('figure');
         const captions = panel.querySelectorAll('.ng-task span');
         const compare = panel.querySelectorAll('[data-frame]');
+        const heading = panel.querySelector('h3');
+        const question = heading.textContent;
+        const questionFrame = Number(panel.dataset.questionFrame || 0);
+        const topic = document.getElementById(panel.getAttribute('aria-labelledby')).lastElementChild.textContent;
         let current = 0;
         function display(next) {
             current = (next + frames.length) % frames.length;
+            heading.textContent = current === questionFrame ? question : topic;
             frames.forEach((figure, i) => {
                 figure.hidden = captions[i].hidden = i !== current;
             });
