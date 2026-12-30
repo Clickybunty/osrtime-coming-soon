@@ -1,5 +1,5 @@
 (() => {
-  const codes = {de:'de', en:'en', es:'es', 'sr-Cyrl':'sr'};
+  const codes = JSON.parse(document.currentScript.dataset.languages);
   const key = 'osrtime.language.v1';
   const page = document.currentScript.dataset.route;
   function detect() {
@@ -54,6 +54,8 @@
       }
     }
     refresh();
+    addEventListener('pageshow', () => { menu.open = false; refresh(); });
+    addEventListener('hashchange', refresh);
     menu.addEventListener('toggle', refresh);
     links.forEach(a => a.addEventListener('click', () => {
       refresh();
@@ -65,7 +67,7 @@
       e.preventDefault();
       menu.open = true;
       const i = links.indexOf(document.activeElement);
-      links[e.key === 'ArrowDown' ? (i+1)%4 : (i<=0?3:i-1)].focus();
+      links[e.key === 'ArrowDown' ? (i+1)%links.length : (i<=0?links.length-1:i-1)].focus();
     });
     document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
     menu.addEventListener('focusout', e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false; });

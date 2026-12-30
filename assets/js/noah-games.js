@@ -2,7 +2,7 @@
     const NOAH_GAMES_STORE = {
         status: 'coming_soon', // pre_registration or released only after confirmation
         packageName: 'com.noahgames.mini_games',
-        badges: { de: '', en: '' } // Local paths to unmodified official release badges
+        badges: {} // Local paths to unmodified official release badges
     };
     const root = document.querySelector('#noah-games');
     const dialog = root.querySelector('dialog');

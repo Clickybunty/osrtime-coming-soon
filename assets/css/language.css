@@ -27,3 +27,9 @@ html:lang(sr) body{font-family:Inter,system-ui,sans-serif}
 #ios-modal .modal-inner,#ios-waitlist-modal .waitlist-modal-inner{max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;overscroll-behavior:contain}
 #ios-modal .modal-title,#ios-waitlist-modal .waitlist-modal-title{padding-right:26px}
 @media(max-height:500px){.languages div{max-height:calc(100dvh - 80px);overflow-y:auto}}
+
+button.tc-segment{font:inherit;color:inherit}
+:where(a,button,input,select,summary):focus-visible{outline:3px solid #ffc864;outline-offset:3px}
+#ios-modal .modal-close,#ios-waitlist-modal .waitlist-modal-close{min-width:44px;min-height:44px;top:6px;right:6px}
+html:lang(sr) .headline-main,html:lang(sr) .section-heading{font-family:Inter,system-ui,sans-serif}
+html:lang(sr) .tc-font{font-family:'JetBrains Mono',monospace}

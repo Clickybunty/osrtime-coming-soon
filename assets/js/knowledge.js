@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
         // Scroll slightly below header
-        window.scrollTo({ top: 300, behavior: 'smooth' });
+        window.scrollTo({ top: 300, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     }
 
     navItems.forEach(item => {
@@ -47,6 +47,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    window.addEventListener('hashchange', () => {
+        const id = location.hash.slice(1) || 'learn';
+        if ([...sections].some(s => s.id === id)) switchTab(id);
+    });
     // Handle initial hash
     if (window.location.hash) {
         const hash = window.location.hash.substring(1);
@@ -58,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Accordions
     document.querySelectorAll('.math-toggle').forEach(btn => {
         btn.addEventListener('click', () => {
-            btn.parentElement.classList.toggle('open');
+            btn.setAttribute('aria-expanded', String(btn.parentElement.classList.toggle('open')));
         });
     });
 
@@ -94,6 +98,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function updateCalculator(source) {
         const rateKey = rateSelect.value;
+        const field = {tc:tcInput, rt:rtInput, fc:fcInput}[source];
+        function invalid() {
+            if (!field) return;
+            field.setAttribute('aria-invalid','true');
+            field.setCustomValidity(strings[4] + ' · ' + field.labels[0].textContent);
+            field.reportValidity();
+        }
+        for (const input of [tcInput, rtInput, fcInput]) {
+            input.removeAttribute('aria-invalid');
+            input.setCustomValidity('');
+        }
 
         try {
             if (source === 'tc') {
@@ -103,13 +118,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (rtFrac) {
                     currentFrames = realtimeToDiscreteFrames(rtFrac, rateKey);
                 } else {
-                    return; // invalid format
+                    return invalid();
                 }
             } else if (source === 'fc') {
                 currentFrames = BigInt(parseInt(fcInput.value) || 0);
             }
         } catch (e) {
-            console.warn("Input error:", e);
+            invalid();
             return;
         }
 
