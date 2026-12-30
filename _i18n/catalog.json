@@ -14350,7 +14350,7 @@
   "privacy.h3.data_collection.0a60a9": {
     "sr": "Прикупљање података",
     "es": "Recopilación de datos",
-    "de": "Datenverarbeitung",
+    "de": "Datenerhebung",
     "page": "privacy",
     "tag": "h3",
     "src": "en",
@@ -14358,7 +14358,7 @@
     "id": "privacy.h3.data_collection.0a60a9",
     "original": "Data Collection",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14367,7 +14367,7 @@
   "privacy.li.the_app_does_not_collect_transmit.371038": {
     "sr": "Апликација не прикупља личне податке, не преноси их и не продаје их. Не дели их са тимом OSRTIME нити са трећим лицима.",
     "es": "La aplicación no recopila datos personales ni los transmite, vende o comunica a OSRTIME o a terceros.",
-    "de": "Die App sammelt keine, überträgt keine, verkauft keine oder teilt keine persönlichen Daten mit OSRTIME oder Dritten.",
+    "de": "Die App erhebt, überträgt, verkauft oder teilt keine personenbezogenen Daten mit OSRTIME oder Dritten.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14375,7 +14375,7 @@
     "id": "privacy.li.the_app_does_not_collect_transmit.371038",
     "original": "The app does not collect, transmit, sell, or share personal data with OSRTIME or third parties.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14401,7 +14401,7 @@
   "privacy.li.user_created_audio_recordings_are.374393": {
     "sr": "Ваши звучни снимци се обрађују и чувају на вашем уређају.",
     "es": "Las grabaciones de audio se procesan y se guardan en el dispositivo del usuario.",
-    "de": "Benutzererstellte Audioberechnungen werden lokal auf dem Gerät des Benutzers verarbeitet und gespeichert.",
+    "de": "Vom Nutzer erstellte Audioaufnahmen werden lokal auf dem Gerät verarbeitet und gespeichert.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14409,7 +14409,7 @@
     "id": "privacy.li.user_created_audio_recordings_are.374393",
     "original": "User-created audio recordings are processed and stored locally on the user's device.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14418,7 +14418,7 @@
   "privacy.li.audio_recordings_are_not_uploaded.16cd3c": {
     "sr": "Снимци се не отпремају на сервере OSRTIME нити на друге сервисе.",
     "es": "Las grabaciones de audio no se suben a OSRTIME ni a servicios de terceros.",
-    "de": "Audioberechnungen werden nicht an OSRTIME oder einen Dritten hochgeladen.",
+    "de": "Audioaufnahmen werden nicht an OSRTIME oder Drittanbieter hochgeladen.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14426,7 +14426,7 @@
     "id": "privacy.li.audio_recordings_are_not_uploaded.16cd3c",
     "original": "Audio recordings are not uploaded to OSRTIME or any third-party service.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14452,7 +14452,7 @@
   "privacy.li.the_app_uses_local_udp_networking.6c9494": {
     "sr": "Апликација користи протокол UDP у локалној мрежи за B2 синхронизацију временског кода и уређаја.",
     "es": "La aplicación utiliza UDP en la red local para la sincronización B2 del código de tiempo y de los dispositivos.",
-    "de": "Die App verwendet lokale UDP-Netzwerke für B2-Timecode/Gerät-Synchronisation.",
+    "de": "Die App nutzt lokales UDP-Networking für die B2-Timecode-/Gerätesynchronisation.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14460,7 +14460,7 @@
     "id": "privacy.li.the_app_uses_local_udp_networking.6c9494",
     "original": "The app uses local UDP networking for B2 timecode/device synchronization.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14469,7 +14469,7 @@
   "privacy.li.the_app_uses_bluetooth_low_energy.1785fb": {
     "sr": "За проналажење уређаја у близини и локалну синхронизацију користи Bluetooth Low Energy.",
     "es": "La aplicación utiliza Bluetooth Low Energy para el descubrimiento de dispositivos y la sincronización local entre ellos.",
-    "de": "Die App verwendet Bluetooth Low Energy für die lokale Gerätesuche/Synchronisation.",
+    "de": "Die App nutzt Bluetooth Low Energy für die lokale Geräteerkennung/-synchronisation.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14477,7 +14477,7 @@
     "id": "privacy.li.the_app_uses_bluetooth_low_energy.1785fb",
     "original": "The app uses Bluetooth Low Energy for local device discovery/synchronization.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14486,7 +14486,7 @@
   "privacy.li.these_communications_are_local_pe.ccef89": {
     "sr": "Комуникација је локална, непосредно између уређаја или преко локалне мреже.",
     "es": "Las comunicaciones son locales, de dispositivo a dispositivo o a través de la red local (LAN).",
-    "de": "Diese Kommunikation sind lokale Peer-to-Peer- oder LAN-Kommunikationen.",
+    "de": "Bei diesen Verbindungen handelt es sich um lokale Peer-to-Peer- / LAN-Kommunikation.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14494,7 +14494,7 @@
     "id": "privacy.li.these_communications_are_local_pe.ccef89",
     "original": "These communications are local peer-to-peer / LAN communications.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14520,7 +14520,7 @@
   "privacy.li.microphone_access_is_used_for_ltc.2d8579": {
     "sr": "Микрофон служи за пријем LTC сигнала и локално снимање звука.",
     "es": "La aplicación utiliza el micrófono para recibir código de tiempo lineal (LTC) y grabar audio en el dispositivo.",
-    "de": "Die Mikrofonzugang wird für LTC/Timecode-Eingabe und lokale Audiowiedergabe verwendet.",
+    "de": "Der Mikrofonzugriff wird für den LTC-/Timecode-Eingang und lokale Audioaufnahmen verwendet.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14528,7 +14528,7 @@
     "id": "privacy.li.microphone_access_is_used_for_ltc.2d8579",
     "original": "Microphone access is used for LTC/timecode input and local audio recording.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14537,7 +14537,7 @@
   "privacy.li.location_permissions_may_be_reque.18800c": {
     "sr": "Апликација може да затражи дозволу за приступ локацији кад је Android захтева за проналажење Bluetooth уређаја.",
     "es": "La aplicación puede solicitar permisos de ubicación cuando Android los exige para buscar dispositivos Bluetooth.",
-    "de": "Lokale Berechtigungen können bei Android bei der Bluetooth-Scan-Unterstützung gefordert werden.",
+    "de": "Standortberechtigungen können angefragt werden, sofern Android dies für Bluetooth-Scans erfordert.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14545,7 +14545,7 @@
     "id": "privacy.li.location_permissions_may_be_reque.18800c",
     "original": "Location permissions may be requested where Android requires them for Bluetooth scanning.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14554,7 +14554,7 @@
   "privacy.li.the_app_does_not_access_store_or_.9ad82b": {
     "sr": "Апликација не приступа GPS подацима о локацији, не чува их и не преноси.",
     "es": "La aplicación no accede a datos de ubicación GPS ni los almacena o transmite.",
-    "de": "Die App verwendet keine, speichert keine oder überträgt keine GPS-Ortsdaten.",
+    "de": "Die App greift nicht auf GPS-Standortdaten zu, speichert diese nicht und überträgt sie nicht.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14562,7 +14562,7 @@
     "id": "privacy.li.the_app_does_not_access_store_or_.9ad82b",
     "original": "The app does not access, store, or transmit GPS location data.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14571,7 +14571,7 @@
   "privacy.h3.analytics_advertising_and_trackin.75fae9": {
     "sr": "Аналитика, огласи и праћење",
     "es": "Análisis, publicidad y seguimiento",
-    "de": "Analytik, Werbung und Nachverfolgung",
+    "de": "Analyse, Werbung und Tracking",
     "page": "privacy",
     "tag": "h3",
     "src": "en",
@@ -14579,7 +14579,7 @@
     "id": "privacy.h3.analytics_advertising_and_trackin.75fae9",
     "original": "Analytics, Advertising and Tracking",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14588,7 +14588,7 @@
   "privacy.li.the_app_does_not_use_analytics_sd.7026b6": {
     "sr": "Апликација не користи аналитичке пакете.",
     "es": "La aplicación no utiliza SDK de análisis.",
-    "de": "Die App verwendet keine Analytik-SDKs.",
+    "de": "Die App verwendet keine Analyse-SDKs.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14596,7 +14596,7 @@
     "id": "privacy.li.the_app_does_not_use_analytics_sd.7026b6",
     "original": "The app does not use analytics SDKs.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14605,7 +14605,7 @@
   "privacy.li.the_app_does_not_use_advertising_.310273": {
     "sr": "Не користи пакете за оглашавање.",
     "es": "La aplicación no utiliza SDK de publicidad.",
-    "de": "Die App verwendet keine Werbung-SDKs.",
+    "de": "Die App verwendet keine Werbe-SDKs.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14613,7 +14613,7 @@
     "id": "privacy.li.the_app_does_not_use_advertising_.310273",
     "original": "The app does not use advertising SDKs.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14639,7 +14639,7 @@
   "privacy.li.the_app_does_not_use_third_party_.b6f37c": {
     "sr": "Не користи услуге трећих лица за телеметрију или праћење.",
     "es": "La aplicación no utiliza servicios de telemetría ni de seguimiento de terceros.",
-    "de": "Die App verwendet keine Drittanbieter-Telemetrie- oder Nachverfolgungsdienste.",
+    "de": "Die App verwendet keine Telemetrie- oder Tracking-Dienste von Drittanbietern.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14647,7 +14647,7 @@
     "id": "privacy.li.the_app_does_not_use_third_party_.b6f37c",
     "original": "The app does not use third-party telemetry or tracking services.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14655,7 +14655,7 @@
   },
   "privacy.li.local_diagnostic_telemetry_data_w.020781": {
     "es": "Si se generan datos locales de diagnóstico o telemetría, permanecen en el dispositivo y no se suben a ningún servidor.",
-    "de": "Lokale Diagnosedaten/Telemetriedaten, wenn vorhanden, bleiben lokal am Gerät und werden nicht hochgeladen.",
+    "de": "Lokale Diagnose-/Telemetriedaten verbleiben, sofern vorhanden, lokal auf dem Gerät und werden nicht hochgeladen.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14664,7 +14664,7 @@
     "id": "privacy.li.local_diagnostic_telemetry_data_w.020781",
     "original": "Local diagnostic/telemetry data, where present, remains local to the device and is not uploaded.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14672,7 +14672,7 @@
   },
   "privacy.h3.website_contact_and_ios_notificat.234ac2": {
     "es": "Contacto a través del sitio web y lista de notificaciones para iOS (lista de espera)",
-    "de": "Website-Kontakt und iOS-Benachrichtigungsliste (Warteliste)",
+    "de": "Website-Kontakt und iOS-Benachrichtigungsliste (Waitlist)",
     "page": "privacy",
     "tag": "h3",
     "src": "en",
@@ -14681,7 +14681,7 @@
     "id": "privacy.h3.website_contact_and_ios_notificat.234ac2",
     "original": "Website Contact and iOS Notification List (Waitlist)",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14706,7 +14706,7 @@
   },
   "privacy.li._does_not_use_web_registration_fo.b92892": {
     "es": ") no utiliza formularios de registro, cuentas de usuario ni bases de datos del sitio para recopilar perfiles de visitantes. Solo te pones en contacto con nosotros cuando envías un mensaje desde tu aplicación o servicio web de correo electrónico.",
-    "de": ") verwendet keine Webregistrierung, Nutzerkonten oder Website-Datenbanken, um Besucherprofile zu sammeln. Der Kontakt erfolgt nur, wenn Sie bewusst eine E-Mail an Ihre eigene E-Mail-Programm oder Webmail-Dienst senden.",
+    "de": ") verwendet keine Web-Anmeldeformulare, Benutzerkonten oder Website-Datenbanken zur Erfassung von Besucherprofilen. Eine Kontaktaufnahme erfolgt ausschließlich dadurch, dass Sie selbst über Ihr eigenes E-Mail-Programm oder Ihren Webmail-Dienst eine E-Mail absenden.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14715,7 +14715,7 @@
     "id": "privacy.li._does_not_use_web_registration_fo.b92892",
     "original": ") does not use web registration forms, user accounts, or website databases to collect visitor profiles. Contact takes place only when you voluntarily send an email from your own email program or webmail service.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14740,7 +14740,7 @@
   },
   "privacy.li.when_you_email_support_we_process.13bb49": {
     "es": "Cuando escribes al servicio de soporte, tratamos tu dirección de correo electrónico, el contenido del mensaje y los metadatos técnicos habituales que lo acompañan para gestionar tu consulta y responderte.",
-    "de": "Wenn Sie Support anfordern, verarbeiten wir Ihre E-Mail-Adresse, die Nachrichteninhalt und die standardmäßigen technischen E-Mail-Metadaten, die mit der Nachricht übertragen werden, um Ihre Anfrage zu behandeln und zu beantworten.",
+    "de": "Wenn Sie sich an den Support wenden, verarbeiten wir Ihre E-Mail-Adresse, den Inhalt Ihrer Nachricht sowie die technisch mit der E-Mail übermittelten Metadaten zur Bearbeitung und Beantwortung Ihres Anliegens.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14749,7 +14749,7 @@
     "id": "privacy.li.when_you_email_support_we_process.13bb49",
     "original": "When you email support, we process your email address, message content, and standard technical email metadata transmitted with the message in order to handle and respond to your inquiry.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14775,7 +14775,7 @@
   "privacy.li.when_you_send_an_ios_notification.48b434": {
     "sr": "Када пошаљете захтев за обавештење о верзији за iOS на адресу",
     "es": "Cuando envías una solicitud de notificación para iOS a",
-    "de": "Wenn Sie eine iOS-Benachrichtigungsanfrage an",
+    "de": "Wenn Sie eine Benachrichtigungsanfrage für iOS an",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14783,7 +14783,7 @@
     "id": "privacy.li.when_you_send_an_ios_notification.48b434",
     "original": "When you send an iOS notification request to",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14792,7 +14792,7 @@
   "privacy.li._for_example_via_the.14e4e3": {
     "sr": "(на пример, преко опције",
     "es": "(por ejemplo, con la opción",
-    "de": "(zum Beispiel über die Funktion",
+    "de": "senden (zum Beispiel über die Funktion",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14800,7 +14800,7 @@
     "id": "privacy.li._for_example_via_the.14e4e3",
     "original": "(for example via the",
     "status": {
-      "de": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14877,7 +14877,7 @@
   "privacy.strong.no_confirmed_release_or_instant_w.791573": {
     "sr": "Издање и упис на листу:",
     "es": "Inscripción y posible lanzamiento para iOS:",
-    "de": "Keine Bestätigte Veröffentlichung oder sofortige Website-Registrierung:",
+    "de": "Keine bestätigte Veröffentlichung und keine Sofortregistrierung auf der Website:",
     "page": "privacy",
     "tag": "strong",
     "src": "en",
@@ -14885,7 +14885,7 @@
     "id": "privacy.strong.no_confirmed_release_or_instant_w.791573",
     "original": "No Confirmed Release or Instant Website Signup:",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14911,7 +14911,7 @@
   "privacy.li.are_not_sold_shared_with_third_pa.3b3419": {
     "sr": "не продајемо, не делимо са трећим лицима у маркетиншке сврхе и не откривамо другим особама на листи.",
     "es": "no se venden ni se comparten con terceros con fines de marketing. Los demás participantes de la lista de espera no pueden verlas ni las reciben.",
-    "de": "sind, werden nicht verkauft, an Dritte für Marketingzwecke weitergegeben oder anderen Wartelisten-Teilnehmern offengelegt.",
+    "de": "übermittelt werden, verkaufen wir nicht und geben sie nicht zu Werbezwecken an Dritte weiter. Andere Interessenten auf der Warteliste können diese Adressen nicht einsehen.",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14919,7 +14919,7 @@
     "id": "privacy.li.are_not_sold_shared_with_third_pa.3b3419",
     "original": "are not sold, shared with third parties for marketing purposes, or disclosed/made visible to other waitlist participants.",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14928,7 +14928,7 @@
   "privacy.strong.no_sharing_with_other_participant.3a0c4a": {
     "sr": "Заштита адреса на листи:",
     "es": "No se comparten con otros participantes:",
-    "de": "Kein Teilen mit anderen Teilnehmern:",
+    "de": "Keine Weitergabe an andere Interessenten:",
     "page": "privacy",
     "tag": "strong",
     "src": "en",
@@ -14936,7 +14936,7 @@
     "id": "privacy.strong.no_sharing_with_other_participant.3a0c4a",
     "original": "No Sharing With Other Participants:",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14945,7 +14945,7 @@
   "privacy.li.you_can_withdraw_your_ios_notific.262568": {
     "sr": "У сваком тренутку можете да повучете захтев за обавештење о верзији за iOS и затражите уклањање или брисање своје адресе е-поште. Повлачење важи убудуће. Довољно је да пошаљете кратку поруку на",
     "es": "Puedes retirar tu solicitud de notificación para iOS y pedir que eliminemos tu dirección de correo electrónico en cualquier momento, con efecto para el futuro. Basta con enviar un correo sin formalidades a",
-    "de": "Du kannst deine iOS-Benachrichtigungsanfrage jederzeit abbestellen und deine E-Mail-Adresse anfordern, entfernen oder löschen lassen, indem du eine informelle E-Mail an",
+    "de": "Sie können Ihre Anfrage zur iOS-Benachrichtigungsliste jederzeit mit Wirkung für die Zukunft widerrufen und die Austragung oder Löschung Ihrer E-Mail-Adresse verlangen. Senden Sie dazu eine formlose E-Mail an",
     "page": "privacy",
     "tag": "li",
     "src": "en",
@@ -14953,7 +14953,7 @@
     "id": "privacy.li.you_can_withdraw_your_ios_notific.262568",
     "original": "You can withdraw your iOS notification request and request removal/deletion of your email address at any time with effect for the future by sending an informal email to",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten",
       "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe · kein Rechtsgutachten"
@@ -14962,7 +14962,7 @@
   "privacy.strong.withdrawal_unsubscribe_.afd7db": {
     "sr": "Повлачење захтева и одјава:",
     "es": "Revocación y baja:",
-    "de": "Abbestellung / Abmeldung:",
+    "de": "Widerruf und Abmeldung:",
     "page": "privacy",
     "tag": "strong",
     "src": "en",
@@ -14970,7 +14970,7 @@
     "id": "privacy.strong.withdrawal_unsubscribe_.afd7db",
     "original": "Withdrawal / Unsubscribe:",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
@@ -14996,7 +14996,7 @@
   "privacy.p.support_.6d67c0": {
     "sr": "Подршка:",
     "es": "Soporte:",
-    "de": "Unterstützung:",
+    "de": "Support:",
     "page": "privacy",
     "tag": "p",
     "src": "en",
@@ -15004,7 +15004,7 @@
     "id": "privacy.p.support_.6d67c0",
     "original": "Support:",
     "status": {
-      "de": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
+      "de": "WEB-005 · Abgleich mit der eigenständigen deutschen Datenschutzvorlage · kein Rechtsgutachten",
       "en": "Bestand · rechtlich prüfen",
       "es": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen",
       "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen · rechtlich prüfen"
