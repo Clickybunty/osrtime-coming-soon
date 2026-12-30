@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/><script data-route="/knowledge/" src="/assets/js/language.js"></script>
 <title>OSRTIME – Guía del código de tiempo</title>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#111214" name="theme-color"/>
 <link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/css/global-header.css" rel="stylesheet"/>
 <link href="/assets/css/knowledge.css" rel="stylesheet"/>
-<meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo." name="description"/><meta content="OSRTIME – Guía del código de tiempo" property="og:title"/><meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo." property="og:description"/><meta content="https://osrtime.com/es/knowledge/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/knowledge/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/knowledge/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/knowledge/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/knowledge/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/knowledge/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/knowledge/" hreflang="x-default" rel="alternate"/></head>
+<meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo." name="description"/><meta content="OSRTIME – Guía del código de tiempo" property="og:title"/><meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo." property="og:description"/><meta content="https://osrtime.com/es/knowledge/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/knowledge/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/knowledge/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/knowledge/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/knowledge/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/knowledge/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/knowledge/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header class="global-header">
 <div class="global-header-inner">
@@ -197,7 +197,7 @@
 </div>
 <div class="module-block" id="mod-7">
 <h2 class="module-title">Ciclo DF de 10 minutos</h2>
-<p class="module-desc">Para mantener la precisión, los fotogramas ;00 y ;01 se saltan cada minuto, EXCEPTO cada 10 minutos.</p>
+<p class="module-desc">Para mantener la precisión se omiten las etiquetas ;00 y ;01 al comienzo de cada minuto, salvo cada décimo minuto.</p>
 <div class="df-grid-container">
 <div class="df-grid">
 <!-- 10 minutes -->
@@ -244,7 +244,7 @@
 </div>
 <div class="module-block" id="mod-9">
 <h2 class="module-title">Código de tiempo en la práctica</h2>
-<p class="module-desc">Cuando filmas, tu cámara escribe código de tiempo en los metadatos. En un NLE como Premiere Pro, DaVinci Resolve o Avid Media Composer, la línea de tiempo debe coincidir tanto con la tasa de fotogramas físicos como con el método de conteo del código de tiempo (DF/NDF). De lo contrario, el sonido sincronizado a través de LTC se des sincronizará lentamente, o las ediciones referenciarán los fotogramas incorrectos.</p>
+<p class="module-desc">Al grabar, la cámara guarda el código de tiempo en los metadatos. En Premiere Pro, DaVinci Resolve o Avid Media Composer, la línea de tiempo debe coincidir con la frecuencia de fotogramas y el método de numeración (DF/NDF). De lo contrario, el audio sincronizado mediante LTC puede perder la sincronía o los cortes pueden apuntar a otros fotogramas.</p>
 </div>
 </div></section>
 <!-- EXPLORE SECTION -->
@@ -320,7 +320,7 @@
 </div>
 <div class="ref-card">
 <h3 class="ref-title">LTC (Tiempo lineal)</h3>
-<p class="ref-text">Código de tiempo codificado como señal audio (Manchester biphase). Por ser audible, puede grabarse en pistas audio estándar, makinglo un método universal para sincronizar dispositivos audio y video.</p>
+<p class="ref-text">El código de tiempo se transmite como señal de audio con codificación Manchester bifase. Al ser audible, puede grabarse en pistas de audio normales para sincronizar equipos de audio y vídeo.</p>
 </div>
 <div class="ref-card">
 <h3 class="ref-title">Etiqueta de Código de Tiempo vs. Reloj</h3>

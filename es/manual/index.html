@@ -3,7 +3,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"/><script data-route="/manual/" src="/assets/js/language.js"></script>
-<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>OSRTIME Syncbox TCR – Manual de la aplicación</title>
 <meta content="Guía completa para OSRTIME Syncbox TCR. Aprende sobre la generación de código de tiempo, sincronización de red, LTC, grabación y ruteo de audio." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -54,7 +54,7 @@
     </style>
 <link href="/assets/css/global-header.css" rel="stylesheet"/>
 <link href="/assets/css/manual.css" rel="stylesheet"/>
-<meta content="OSRTIME Syncbox TCR – Manual de la aplicación" property="og:title"/><meta content="Guía completa para OSRTIME Syncbox TCR. Aprende sobre la generación de código de tiempo, sincronización de red, LTC, grabación y ruteo de audio." property="og:description"/><meta content="https://osrtime.com/es/manual/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/manual/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/manual/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/manual/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/manual/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/manual/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/manual/" hreflang="x-default" rel="alternate"/></head>
+<meta content="OSRTIME Syncbox TCR – Manual de la aplicación" property="og:title"/><meta content="Guía completa para OSRTIME Syncbox TCR. Aprende sobre la generación de código de tiempo, sincronización de red, LTC, grabación y ruteo de audio." property="og:description"/><meta content="https://osrtime.com/es/manual/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/manual/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/manual/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/manual/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/manual/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/manual/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/manual/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header class="global-header">
 <div class="global-header-inner">
@@ -269,9 +269,9 @@
 <!-- ═══════════════════════════════════════ -->
 <section class="manual-section" id="routing">
 <h2>Audio y Ruteo</h2>
-<p>La página de Routing configura cuál es la entrada de audio física que utiliza la app, y cómo sus canales se asignan para la recepción de LTC y el grabado de audio.</p>
+<p>En Routing puedes elegir la entrada física de audio y asignar sus canales a la recepción de LTC y a la grabación de audio.</p>
 <h3>Microfono Integrado</h3>
-<p>Por defecto, la app utiliza el micrófono integrado del dispositivo en modo Auto. Esto puede usarse para recibir señales LTC auditivamente desde una fuente cercana. Para una conexión directa por LTC, use una entrada de audio compatible o un interfaz USB de audio.</p>
+<p>En Auto Mode, la aplicación utiliza por defecto el micrófono integrado para captar señales LTC de una fuente cercana. Para una conexión por cable, utiliza una entrada de audio compatible o una interfaz de audio USB.</p>
 <div class="screenshot-figure">
 <div class="screenshot-phone-frame">
 <img alt="Routing - Microfono Integrado OSRTIME" loading="lazy" src="/assets/img/manual/routing-builtin-mic.jpg"/>
@@ -307,7 +307,7 @@
 <div class="screenshot-phone-frame">
 <img alt="Página de Grabación OSRTIME - Sesión Guardada" loading="lazy" src="/assets/img/manual/record-saved-session.jpg"/>
 </div>
-<div class="screenshot-caption">Página de registro mostrando una sesión guardada — CH1 (LTC) grabado, CH2–CH4 (Audio) disponibles</div>
+<div class="screenshot-caption">Página de grabación mostrando una sesión guardada — CH1 (LTC) grabado, CH2–CH4 (Audio) disponibles</div>
 </div>
 <h3>Disposición de canales</h3>
 <p>Cada canal activado desde la configuración de routing aparece como una tarjeta separada:</p>
@@ -328,7 +328,7 @@
 <!-- ═══════════════════════════════════════ -->
 <section class="manual-section" id="usb-24bit">
 <h2>Grabación con una interfaz USB a 24 bit</h2>
-<p>Conectar una interfaz de audio USB o tenerla automáticamente seleccionada no activa automáticamente el registro de 24 bits. Para el registro de 24 bits, debe seleccionar explícitamente la interfaz y configurar la profundidad de bits en las configuraciones.</p>
+<p>Conectar una interfaz de audio USB o dejar que se seleccione automáticamente no activa la grabación de 24 bits. Selecciona la interfaz manualmente y configura la profundidad de bits en Settings.</p>
 <div class="manual-step">
 <div class="step-number">1</div>
 <div class="step-content">
@@ -449,18 +449,18 @@
 <h3>Notas importantes de operación</h3>
 <ul>
 <li><strong>Soporte vs Activo:</strong> "Soportado" significa que la opción está ofrecida por el sistema, mientras que "Activo" confirma el formato de salida actual.</li>
-<li><strong>Auto Mode:</strong> Auto Mode y Auto USB Select no son una confirmación de un registro de 24 bits. Para el flujo de trabajo de 24 bits descrito anteriormente, se debe seleccionar manualmente la interfaz.</li>
-<li><strong>Caída a 16 bits:</strong> Si Android rechaza el modo de registro de mayor resolución solicitado, la aplicación muestra la caída a 16 bits. Siempre verifica el formato activo.</li>
-<li><strong>Desconexión USB:</strong> Cuando se desconecta la interfaz USB, su camino de audio se termina. En la configuración probada, el resto de entradas de audio caen a 16 bits. No todas las entradas de caída en cada dispositivo Android están estrictamente limitadas a 16 bits, pero es necesario verificar manualmente la selección del dispositivo y el formato activo después de reconectar.</li>
+<li><strong>Auto Mode:</strong> Auto Mode y Auto USB Select no confirman que se grabe a 24 bits. Para el procedimiento descrito, selecciona la interfaz manualmente.</li>
+<li><strong>Caída a 16 bits:</strong> Si Android rechaza el modo de grabación de mayor resolución solicitado, la aplicación muestra la caída a 16 bits. Siempre verifica el formato activo.</li>
+<li><strong>Desconexión USB:</strong> Al desconectar la interfaz USB se interrumpe su ruta de audio. En la configuración probada, la entrada restante volvió a 16 bits. No todas las entradas alternativas de Android tienen ese límite. Al volver a conectar el equipo, comprueba manualmente el dispositivo y el formato activo.</li>
 <li><strong>Canales:</strong> El número de canales de entrada abiertos y el número de canales registrados son separados—solo los canales armados se guardan. Dos canales de entrada no representan automáticamente un par estereo izquierdo/derecho (simplemente CH1, CH2, etc.).</li>
-<li><strong>Formato PCM:</strong> El registro de 24 bits a través de este camino utiliza PCM entero. La versión 1.0.2 no proporciona registro de 32 bits en flotante.</li>
+<li><strong>Formato PCM:</strong> La grabación de 24 bits por esta vía utiliza PCM entero. La versión 1.0.2 no permite grabar en coma flotante de 32 bits.</li>
 </ul>
 <h3>Solución de problemas para la configuración USB de 24 bits</h3>
 <ul>
 <li><strong>La interfaz está missing:</strong> Verifica la conexión e usa "Escaneo de dispositivos de audio".</li>
-<li><strong>24 bits no está disponible:</strong> Verifica tu selección de dispositivo manual. El soporte de 24 bits depende tanto del interfaz de audio como del dispositivo Android.</li>
+<li><strong>24 bits no está disponible:</strong> Verifica tu selección de dispositivo manual. El soporte de 24 bits depende tanto dla interfaz de audio como del dispositivo Android.</li>
 <li><strong>Solo "Soportado" se muestra:</strong> Debes seleccionar el formato de 24 bits y espera por la confirmación de estado "Activo".</li>
-<li><strong>Fallo a 16 bits verdadero:</strong> Si Android rechaza la solicitud de 24 bits y vuelve a 16 bits, continua trabajando con el formato de 16 bits confirmado. OSRTIME Syncbox TCR no garantiza compatibilidad universal de 24 bits para cada dispositivo.</li>
+<li><strong>Fallo a 16 bits verdadero:</strong> Si Android rechaza la solicitud de 24 bits, continúa con el formato confirmado de 16 bits. OSRTIME Syncbox TCR no garantiza la compatibilidad con 24 bits en todos los dispositivos.</li>
 </ul>
 </section>
 <!-- ═══════════════════════════════════════ -->
@@ -599,7 +599,7 @@
 <!-- ═══════════════════════════════════════ -->
 <section class="manual-section" id="slave-mode">
 <h2>Modo Esclavo</h2>
-<p>En modo Slave, el dispositivo sigue continuamente una fuente externa de código de tiempo en tiempo real. A diferencia de JAM (que copia una vez y corre libremente), el modo Slave mantiene la visual bloqueada a la señal entrante.</p>
+<p>En modo Slave, el dispositivo sigue una fuente externa en tiempo real. La pantalla permanece sincronizada con la señal entrante. En modo Jam se copia el valor una vez y el reloj sigue funcionando de forma independiente.</p>
 <h3>Selección de la Fuente Slave</h3>
 <p>Cuando se pasa al modo Slave, un modal solicita elegir la fuente de código de tiempo:</p>
 <div class="screenshot-figure">
@@ -629,7 +629,7 @@
 <p>La pantalla del Master también se actualizará para indicar la fuente esclava — por ejemplo, <span class="ui-label amber">WIFI SLV</span> para operación esclava por Wi-Fi.</p>
 <div class="manual-note">
 <div class="box-title">Jam vs. Esclavo</div>
-<p><strong>Jam</strong> Copia el código de tiempo externo una vez, luego se ejecuta en modo Free Run utilizando el Oscilador Virtual de Precisión de OSRTIME (VPO). Mejor para operaciones de larga duración con baja consumo de batería donde el desajuste ocasional es aceptable.<br/><br/>
+<p><strong>Jam</strong> copia el código externo una vez y continúa en Free Run con el oscilador virtual de precisión (VPO) de OSRTIME. Ahorra batería en sesiones largas que admiten pequeñas desviaciones.<br/><br/>
 <strong>Slave</strong> Seguimiento continuo de la fuente externa. Garantiza alineación precisa de fotogramas, pero requiere una conexión constante a la señal de origen.</p>
 </div>
 </section>
@@ -658,7 +658,7 @@
 </ul>
 <h3>Audio</h3>
 <ul>
-<li><strong>Auto USB Select</strong> — Selecciona automáticamente un dispositivo de audio USB cuando se conecta. Desactive esta opción para seguir utilizando el micrófono integrado incluso cuando se conecte un dispositivo USB. <em>(Nota: La selección automática de USB no habilita el registro de 24 bits. Debe seleccionar manualmente la interfaz para workflows de 24 bits.)</em></li>
+<li><strong>Auto USB Select</strong> — Selecciona automáticamente un dispositivo de audio USB cuando se conecta. Desactive esta opción para seguir utilizando el micrófono integrado incluso cuando se conecte un dispositivo USB. <em>(Nota: La selección automática de USB no habilita la grabación de 24 bits. Debe seleccionar manualmente la interfaz para workflows de 24 bits.)</em></li>
 </ul>
 <h3>Grabación</h3>
 <ul>

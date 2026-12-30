@@ -20,6 +20,7 @@ def generate(p,l):
  def t(*a):return a[list(langs).index(l)]
  s=read(p,l)
  s.html['lang']=code
+ s.select_one('meta[name=viewport]')['content']='width=device-width, initial-scale=1'
  for e in s.select('meta[property^="og:"],meta[name^="twitter:"],link[rel=canonical],.mobile-books,.lang-divider'):e.decompose()
  for e,k,x,en in list(items(s,p)):
   if fixed(x) or (p=='privacy' and l=='de' and e.find_parent(class_='content-section')):continue
@@ -79,7 +80,7 @@ def generate(p,l):
  if not desc:
   desc=s.new_tag('meta',attrs={'name':'description','content':s.h1.get_text(' ',strip=True)+' '+cat['Frame Rate, Frame Count, Timecode, and Real Time are deeply connected, but they are not the same thing.'][l]});s.head.append(desc)
  for k,v in {'title':s.title.text,'description':desc['content'],'url':url,'type':'website','site_name':'OSRTIME','image':host+img,'image:alt':cat['Noah auf dem blauen Traktor'][l] if p=='noah-games' else s.select_one('.cover img')['alt'] if p.startswith('buecher') else 'OSRTIME Syncbox TCR'}.items():s.head.append(s.new_tag('meta',property='og:'+k,content=v))
- emit(s.head,f'<meta name="twitter:card" content="summary"><link rel="canonical" href="{url}"><link rel="stylesheet" href="/assets/css/language.css"><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{{display:block!important}}</style></noscript>')
+ emit(s.head,f'<meta name="twitter:card" content="summary"><link rel="canonical" href="{url}"><link rel="stylesheet" href="/assets/css/language.css"><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{{display:block!important}}</style></noscript>')
  menu=f'<details class="languages"><summary aria-label="{label} · {name}"><svg width="19" height="19" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>{l.upper()} ▾</summary><div>'
  for target,(tag,n,_) in langs.items():
   href='/'+target+route
