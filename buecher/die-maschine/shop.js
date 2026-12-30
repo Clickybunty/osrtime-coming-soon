@@ -7,7 +7,7 @@ if (PAYHIP_PRODUCT_URL) {
       const button = document.getElementById("epub-buy");
       button.href = url.href;
       button.hidden = false;
-      document.getElementById("epub-status").textContent = "Kauf und Download über Payhip.";
+      document.getElementById("epub-status").textContent = document.getElementById("epub-status").dataset.live;
     }
   } catch { /* Ohne gültigen Produktlink bleibt der Kauf ausgeblendet. */ }
 }

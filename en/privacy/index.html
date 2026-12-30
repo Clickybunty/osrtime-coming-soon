@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><script data-route="/privacy/" src="/assets/js/language.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Privacy Policy – OSRTIME</title>
+<meta content="Privacy Policy for OSRTIME Syncbox TCR" name="description"/>
+<meta content="#111214" name="theme-color"/>
+<style>
+        /* ═══════════════════════════════════════════════════════
+           OSRTIME – PROFESSIONAL STUDIO DESIGN
+           ═══════════════════════════════════════════════════════ */
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* ── Page Design System ── */
+            --page-bg: #0C0D0F;
+            --surface-1: #141517;
+            --surface-2: #1A1C1F;
+            --surface-3: #222428;
+            --border-subtle: rgba(255, 255, 255, 0.06);
+            --border-medium: rgba(255, 255, 255, 0.10);
+            --text-primary: #E8EAED;
+            --text-secondary: #9AA0A6;
+            --text-muted: #5F6368;
+            --accent-cool: #80CBC4;
+            --accent-blue: #81D4FA;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ── MAIN LAYOUT ── */
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 100px 24px 40px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* ── LOGO ── */
+        .logo-container {
+            margin-bottom: 20px;
+            animation: fadeIn 0.8s ease-out 0.1s both;
+        }
+        .logo-container img {
+            max-width: 180px;
+            height: auto;
+            opacity: 0.92;
+            transition: opacity 0.3s ease;
+        }
+        .logo-container img:hover {
+            opacity: 1;
+        }
+
+        /* ── HEADLINE SECTION ── */
+        .headline-section {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-out 0.2s both;
+        }
+        .headline-main {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: clamp(26px, 4.5vw, 42px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+        .headline-sub {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: clamp(14px, 2vw, 17px);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        /* ── CONTENT SECTION ── */
+        .content-section {
+            width: 100%;
+            max-width: 760px;
+            background: var(--surface-1);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            padding: 40px 48px;
+            margin-bottom: 64px;
+            animation: fadeIn 0.8s ease-out 0.3s both;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .content-section h2 {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 40px;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .content-section h2:first-child {
+            margin-top: 0;
+        }
+
+        .content-section h3 {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--accent-cool);
+            margin-top: 28px;
+            margin-bottom: 12px;
+        }
+
+        .content-section p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .content-section ul {
+            margin-bottom: 24px;
+            padding-left: 20px;
+        }
+
+        .content-section li {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+
+        .content-section a {
+            color: var(--accent-cool);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+        .content-section a:hover {
+            color: var(--accent-blue);
+        }
+
+        .last-updated {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        .lang-divider {
+            height: 1px;
+            background: var(--border-medium);
+            margin: 56px 0;
+        }
+
+        /* ── FOOTER ── */
+        .copyright {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 11px;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+            animation: fadeIn 0.8s ease-out 0.4s both;
+            text-align: center;
+        }
+        .footer-sep {
+            margin: 0 8px;
+            opacity: 0.3;
+        }
+        .impressum-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+        .impressum-link:hover {
+            color: var(--text-secondary);
+        }
+
+        /* ── ANIMATIONS ── */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .content-section {
+                padding: 32px 24px;
+            }
+        }
+        @media (max-width: 600px) {
+            .page-wrapper { padding: 88px 16px 32px; }
+            .content-section h2 { font-size: 20px; }
+            .content-section h3 { font-size: 15px; }
+            .content-section p, .content-section li { font-size: 14px; }
+        }
+    </style>
+<link href="/assets/css/global-header.css" rel="stylesheet"/>
+<meta content="Privacy Policy – OSRTIME" property="og:title"/><meta content="Privacy Policy for OSRTIME Syncbox TCR" property="og:description"/><meta content="https://osrtime.com/en/privacy/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/en/privacy/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/privacy/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/privacy/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/privacy/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/privacy/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/privacy/" hreflang="x-default" rel="alternate"/></head>
+<body>
+<header class="global-header">
+<div class="global-header-inner">
+<a class="global-logo" href="/en/">
+<img alt="OSRTIME Logo" src="/assets/img/osrtime.webp"/>
+</a>
+<nav class="global-nav">
+<a class="global-nav-link" href="/en/">Home</a>
+<a class="global-nav-link" href="/en/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/en/buecher/die-maschine/">Books</a>
+<a class="global-nav-link" href="/en/knowledge/">Knowledge</a>
+<a class="global-nav-link" href="/en/manual/">Manual</a>
+<a class="global-nav-link" href="/en/release-notes/">Release Notes</a>
+<a aria-label="Jump to Download section" class="global-nav-link store-link" href="/en/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+</nav>
+
+<details class="languages"><summary aria-label="Language · English"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>EN ▾</summary><div><a href="/de/privacy/" hreflang="de" lang="de">Deutsch</a><a aria-current="page" href="/en/privacy/" hreflang="en" lang="en">English</a><a href="/es/privacy/" hreflang="es" lang="es">Español</a><a href="/sr/privacy/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Open menu" class="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button></div>
+<div class="mobile-nav">
+<a class="global-nav-link" href="/en/">Home</a>
+<a class="global-nav-link" href="/en/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/en/buecher/die-maschine/">Books</a>
+<a class="global-nav-link" href="/en/knowledge/">Knowledge</a>
+<a class="global-nav-link" href="/en/manual/">Manual</a>
+<a class="global-nav-link" href="/en/release-notes/">Release Notes</a>
+<a aria-label="Jump to Download section" class="global-nav-link store-link" href="/en/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+</div>
+</header>
+<div class="page-wrapper">
+<!-- Headline -->
+<div class="headline-section">
+<h1 class="headline-main"> Privacy Policy </h1>
+
+</div>
+<!-- Content Box -->
+<div class="content-section">
+<!-- ENGLISH SECTION -->
+<h2>Privacy Policy</h2>
+<div class="last-updated">Last updated: 29 October 2026</div>
+<p><strong>Product:</strong> OSRTIME Syncbox TCR</p>
+<h3>Data Collection</h3>
+<ul>
+<li>The app does not collect, transmit, sell, or share personal data with OSRTIME or third parties.</li>
+</ul>
+<h3>Local Audio Processing</h3>
+<ul>
+<li>User-created audio recordings are processed and stored locally on the user's device.</li>
+<li>Audio recordings are not uploaded to OSRTIME or any third-party service.</li>
+</ul>
+<h3>Local Network and Bluetooth Communication</h3>
+<ul>
+<li>The app uses local UDP networking for B2 timecode/device synchronization.</li>
+<li>The app uses Bluetooth Low Energy for local device discovery/synchronization.</li>
+<li>These communications are local peer-to-peer / LAN communications.</li>
+</ul>
+<h3>Permissions</h3>
+<ul>
+<li>Microphone access is used for LTC/timecode input and local audio recording.</li>
+<li>Location permissions may be requested where Android requires them for Bluetooth scanning.</li>
+<li>The app does not access, store, or transmit GPS location data.</li>
+</ul>
+<h3>Analytics, Advertising and Tracking</h3>
+<ul>
+<li>The app does not use analytics SDKs.</li>
+<li>The app does not use advertising SDKs.</li>
+<li>The app does not use crash-reporting services.</li>
+<li>The app does not use third-party telemetry or tracking services.</li>
+<li>Local diagnostic/telemetry data, where present, remains local to the device and is not uploaded.</li>
+</ul>
+<span id="ios-waitlist-de"></span><h3 id="ios-waitlist">Website Contact and iOS Notification List (Waitlist)</h3>
+<ul>
+<li>This website (<a href="/en/">osrtime.com</a>) does not use web registration forms, user accounts, or website databases to collect visitor profiles. Contact takes place only when you voluntarily send an email from your own email program or webmail service.</li>
+<li><strong>Support Inquiries (<a href="mailto:support@osrtime.com">support@osrtime.com</a>):</strong> When you email support, we process your email address, message content, and standard technical email metadata transmitted with the message in order to handle and respond to your inquiry.</li>
+<li><strong>iOS Notification List (<a href="mailto:apple@osrtime.com">apple@osrtime.com</a>):</strong> When you send an iOS notification request to <a href="mailto:apple@osrtime.com">apple@osrtime.com</a> (for example via the <em>“Notify me when iOS is available”</em> email link), we process your email address, the content of your message, and standard technical email metadata for the purpose of recording your request and notifying you by email if OSRTIME Syncbox TCR becomes available for iOS.</li>
+<li><strong>No Confirmed Release or Instant Website Signup:</strong> Clicking the waitlist link on the website only opens a prefilled draft in your email client; no data is transmitted until you send the email yourself. Automated instant list enrollment is not guaranteed at this stage, and no iOS release or release date is promised.</li>
+<li><strong>No Sharing With Other Participants:</strong> Email addresses submitted to <a href="mailto:apple@osrtime.com">apple@osrtime.com</a> or <a href="mailto:support@osrtime.com">support@osrtime.com</a> are not sold, shared with third parties for marketing purposes, or disclosed/made visible to other waitlist participants.</li>
+<li><strong>Withdrawal / Unsubscribe:</strong> You can withdraw your iOS notification request and request removal/deletion of your email address at any time with effect for the future by sending an informal email to <a href="mailto:apple@osrtime.com">apple@osrtime.com</a> or <a href="mailto:support@osrtime.com">support@osrtime.com</a>.</li>
+</ul>
+<h3>Contact</h3>
+<p>
+                OSRTIME<br/>
+<a href="/en/">https://osrtime.com</a><br/> Support: <a href="mailto:support@osrtime.com">support@osrtime.com</a><br/> iOS Notification List: <a href="mailto:apple@osrtime.com">apple@osrtime.com</a>
+</p>
+
+<!-- GERMAN SECTION -->
+<h3>Language</h3><p>We save your language selection in your browser under osrtime.language.v1 for future visits. Clear site data to remove it.</p></div>
+<!-- Footer -->
+<div class="copyright"> © 2026 OSRTIME<span class="footer-sep">·</span>All Rights Reserved<span class="footer-sep">·</span><a class="impressum-link" href="/en/privacy/">Privacy</a><span class="footer-sep">·</span><a class="impressum-link" href="https://mein.online-impressum.de/hardwarestream/" id="impressum-link" rel="noopener noreferrer" target="_blank">Legal notice</a>
+</div>
+</div>
+<script src="/assets/js/global-header.js"></script>
+</body>
+</html>

@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><script data-route="/beta/" src="/assets/js/language.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Download OSRTIME Syncbox TCR – Android &amp; iOS Waitlist</title>
+<meta content="Download OSRTIME Syncbox TCR for Android on Google Play, or join the notification list for a possible future iOS release." name="description"/>
+<meta content="#0C0D0F" name="theme-color"/>
+<link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&amp;family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/css/global-header.css" rel="stylesheet"/>
+<style>
+        /* ══════════════════════════════════════════════════
+           OSRTIME DOWNLOAD & PLATFORM PAGE (/beta/)
+           ══════════════════════════════════════════════════ */
+
+        *, *::before, *::after {
+            margin: 0; padding: 0; box-sizing: border-box;
+        }
+
+        :root {
+            --page-bg: #0C0D0F;
+            --surface-1: #141517;
+            --surface-2: #1A1C1F;
+            --surface-3: #222428;
+            --border-subtle: rgba(255, 255, 255, 0.06);
+            --border-medium: rgba(255, 255, 255, 0.10);
+            --text-primary: #E8EAED;
+            --text-secondary: #9AA0A6;
+            --text-muted: #5F6368;
+            --accent-cool: #80CBC4;
+            --accent-green: #69F0AE;
+            --accent-red: #FF5252;
+            --nav-bg: #0F1113;
+            --nav-selected: #69F0AE;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── ANIMATIONS ── */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeSlideUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes statusPulse {
+            0%, 100% { opacity: 1; }
+            50%       { opacity: 0.35; }
+        }
+
+        /* ── LAYOUT ── */
+        .download-page {
+            padding-top: 80px;
+        }
+
+        /* ══════════════════════════════════════════════════
+           ANDROID HERO SECTION (AVAILABLE PRODUCT)
+           ══════════════════════════════════════════════════ */
+        .hero {
+            min-height: 82vh;
+            display: flex;
+            align-items: center;
+            padding: 64px 24px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 60% 50% at 70% 50%, rgba(128, 203, 196, 0.06) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 60% at 30% 40%, rgba(105, 240, 174, 0.03) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            gap: 64px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-copy {
+            animation: fadeIn 0.9s ease-out both;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(128, 203, 196, 0.08);
+            border: 1px solid rgba(128, 203, 196, 0.30);
+            border-radius: 100px;
+            padding: 7px 16px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-cool);
+            margin-bottom: 28px;
+        }
+
+        .hero-eyebrow-dot {
+            width: 7px; height: 7px;
+            background: var(--accent-green);
+            border-radius: 50%;
+            animation: statusPulse 3s ease-in-out infinite;
+        }
+
+        .hero-headline {
+            font-size: clamp(34px, 4.4vw, 54px);
+            font-weight: 800;
+            letter-spacing: -1.4px;
+            line-height: 1.12;
+            color: var(--text-primary);
+            margin-bottom: 24px;
+        }
+
+        .hero-headline em {
+            font-style: normal;
+            color: var(--accent-cool);
+        }
+
+        .hero-sub {
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin-bottom: 36px;
+        }
+
+        /* CTA group */
+        .hero-cta-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .store-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            padding: 13px 26px;
+            background: var(--surface-2);
+            border: 1px solid var(--accent-cool);
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--text-primary);
+            box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5), 0 0 20px rgba(128, 203, 196, 0.12);
+            transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+        }
+        .store-cta-btn:hover {
+            background: var(--surface-3);
+            transform: translateY(-1px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65), 0 0 24px rgba(128, 203, 196, 0.2);
+        }
+        .store-cta-btn:focus-visible {
+            outline: 2px solid var(--accent-cool);
+            outline-offset: 3px;
+        }
+        .store-cta-icon {
+            width: 28px;
+            height: 28px;
+            flex-shrink: 0;
+        }
+        .store-cta-copy {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+        .store-cta-overline {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent-cool);
+            line-height: 1.1;
+            margin-bottom: 2px;
+        }
+        .store-cta-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 15px 24px;
+            background: transparent;
+            color: var(--text-secondary);
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 10px;
+            text-decoration: none;
+            border: 1px solid var(--border-medium);
+            cursor: pointer;
+            transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+        }
+        .btn-secondary:hover {
+            color: var(--text-primary);
+            background: var(--surface-1);
+            border-color: rgba(255, 255, 255, 0.25);
+        }
+        .btn-secondary:focus-visible {
+            outline: 2px solid var(--accent-cool);
+            outline-offset: 3px;
+        }
+
+        .hero-platform-note {
+            margin-top: 22px;
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        .hero-platform-note a {
+            color: var(--text-secondary);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            transition: color 0.2s ease;
+        }
+        .hero-platform-note a:hover {
+            color: var(--accent-cool);
+        }
+
+        /* Right column – Authentic Android Phone Showcase */
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeSlideUp 1s ease-out 0.2s both;
+        }
+
+        .phone-showcase {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .phone-frame {
+            width: 220px;
+            background: #101114;
+            border-radius: 26px;
+            padding: 8px;
+            box-shadow:
+                0 0 0 1px rgba(255, 255, 255, 0.09),
+                0 24px 60px rgba(0, 0, 0, 0.75),
+                0 8px 20px rgba(0, 0, 0, 0.45);
+        }
+        .phone-frame.offset-phone {
+            transform: translateY(18px);
+        }
+        .phone-frame img {
+            width: 100%;
+            height: auto;
+            border-radius: 19px;
+            display: block;
+        }
+
+        /* ══════════════════════════════════════════════════
+           ANDROID CAPABILITIES
+           ══════════════════════════════════════════════════ */
+        .section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-cool);
+            margin-bottom: 16px;
+        }
+
+        .section-heading {
+            font-size: clamp(24px, 3vw, 36px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+
+        .section-sub {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            max-width: 620px;
+            margin-bottom: 48px;
+        }
+
+        .cap-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: var(--border-subtle);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .cap-card {
+            background: var(--surface-1);
+            padding: 28px 24px;
+            transition: background 0.25s ease;
+        }
+        .cap-card:hover { background: var(--surface-2); }
+
+        .cap-icon {
+            font-size: 22px;
+            margin-bottom: 14px;
+        }
+
+        .cap-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            letter-spacing: -0.2px;
+        }
+
+        .cap-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.55;
+            margin-bottom: 14px;
+        }
+
+        .cap-link {
+            font-size: 12px;
+            color: var(--accent-cool);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .cap-link:hover { color: #a5d6d3; }
+        .cap-link::after { content: ' →'; }
+
+        /* ══════════════════════════════════════════════════
+           iOS WAITLIST SECTION (FUTURE OPTION – SUBDUED)
+           ══════════════════════════════════════════════════ */
+        .ios-band {
+            background: var(--surface-1);
+            border-top: 1px solid var(--border-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+            scroll-margin-top: 72px;
+        }
+
+        .ios-section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .ios-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: start;
+        }
+
+        .ios-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface-2);
+            border: 1px solid var(--border-medium);
+            border-radius: 100px;
+            padding: 6px 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .ios-copy p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            margin-bottom: 16px;
+        }
+
+        .ios-status-box {
+            margin-top: 24px;
+            padding: 16px 18px;
+            background: rgba(255, 255, 255, 0.02);
+            border-left: 3px solid var(--border-medium);
+            border-radius: 0 8px 8px 0;
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        .ios-status-box strong {
+            color: var(--text-secondary);
+        }
+
+        /* ── iOS Interest Card (email-only, no backend storage) ── */
+        .waitlist-card {
+            background: var(--page-bg);
+            border: 1px solid var(--border-medium);
+            border-radius: 12px;
+            padding: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .waitlist-card-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .waitlist-card-body {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 22px;
+        }
+
+        .btn-waitlist {
+            width: 100%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 20px;
+            background: var(--surface-2);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 8px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+        .waitlist-alt-wrap {
+            margin-top: 12px;
+            text-align: center;
+        }
+        .waitlist-alt-btn {
+            background: none;
+            border: none;
+            color: var(--accent-cool);
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: underline;
+            padding: 4px 6px;
+        }
+        .waitlist-alt-btn:hover {
+            color: var(--text-primary);
+        }
+        .waitlist-alt-btn:focus-visible {
+            outline: 2px solid var(--accent-cool);
+            outline-offset: 2px;
+            border-radius: 4px;
+        }
+        .btn-waitlist:hover {
+            background: var(--surface-3);
+            border-color: var(--accent-cool);
+            color: var(--accent-cool);
+        }
+        .btn-waitlist:focus-visible {
+            outline: 2px solid var(--accent-cool);
+            outline-offset: 3px;
+        }
+
+        .waitlist-direct-mail {
+            margin-top: 14px;
+            font-size: 12px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+        .waitlist-direct-mail code {
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--text-secondary);
+            user-select: all;
+        }
+
+        .waitlist-card-divider {
+            height: 1px;
+            background: var(--border-subtle);
+            margin: 22px 0;
+        }
+
+        .waitlist-privacy-note {
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        .waitlist-privacy-note strong {
+            color: var(--text-secondary);
+        }
+        .waitlist-privacy-note a {
+            color: var(--accent-cool);
+            text-decoration: none;
+        }
+        .waitlist-privacy-note a:hover {
+            text-decoration: underline;
+        }
+
+        /* ══════════════════════════════════════════════════
+           CROSS-LINKS SECTION
+           ══════════════════════════════════════════════════ */
+        .xlinks-section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .xlinks-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .xlink-card {
+            display: block;
+            padding: 24px 28px;
+            background: var(--surface-1);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            text-decoration: none;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+        .xlink-card:hover {
+            background: var(--surface-2);
+            border-color: var(--border-medium);
+        }
+
+        .xlink-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-cool);
+            margin-bottom: 8px;
+        }
+
+        .xlink-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .xlink-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* ══════════════════════════════════════════════════
+           FOOTER
+           ══════════════════════════════════════════════════ */
+        .page-footer {
+            border-top: 1px solid var(--border-subtle);
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            transition: color 0.2s ease;
+        }
+        .footer-links a:hover { color: var(--text-secondary); }
+
+        .footer-copy {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* ══════════════════════════════════════════════════
+           iOS EMAIL MODAL (One-click prefilled email helper)
+           ══════════════════════════════════════════════════ */
+        #ios-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            backdrop-filter: blur(6px);
+        }
+
+        #ios-modal.open { display: flex; }
+
+        .modal-inner {
+            background: var(--surface-1);
+            border: 1px solid var(--border-medium);
+            border-radius: 12px;
+            width: 100%;
+            max-width: 520px;
+            padding: 36px;
+            position: relative;
+            animation: fadeSlideUp 0.25s ease-out forwards;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 16px; right: 20px;
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 26px;
+            line-height: 1;
+            transition: color 0.2s ease;
+        }
+        .modal-close { width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; padding: 0; border-radius: 6px; }
+        .modal-close:hover { color: var(--text-primary); }
+        .modal-close:focus { outline: none; }
+        .modal-close:focus-visible { outline: 2px solid var(--accent-cool); outline-offset: 2px; color: var(--text-primary); }
+
+        .modal-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+        }
+
+        .modal-body {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .modal-meta {
+            background: var(--page-bg);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin: 14px 0 18px;
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        .modal-meta strong {
+            color: var(--text-secondary);
+        }
+        .modal-email {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-primary);
+            user-select: all;
+        }
+
+        .modal-note {
+            font-size: 12px;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid var(--border-medium);
+            padding: 11px 14px;
+            border-radius: 0 4px 4px 0;
+            margin-bottom: 22px;
+            line-height: 1.55;
+        }
+
+        .modal-pre {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border-subtle);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: var(--text-secondary);
+            white-space: pre-wrap;
+            line-height: 1.5;
+            user-select: all;
+        }
+
+        .modal-notice {
+            font-size: 12.5px;
+            color: var(--text-secondary);
+            background: rgba(128, 203, 196, 0.06);
+            border-left: 3px solid var(--accent-cool);
+            padding: 10px 14px;
+            border-radius: 0 6px 6px 0;
+            margin-bottom: 18px;
+            line-height: 1.55;
+        }
+
+        .modal-actions {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .modal-btn-primary {
+            grid-column: 1 / -1;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--accent-cool);
+            border: 1px solid var(--accent-cool);
+            color: #0C0D0F;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 13px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .modal-btn-primary:hover { background: #a5d6d3; border-color: #a5d6d3; }
+
+        .modal-btn-secondary {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--surface-2);
+            border: 1px solid var(--border-medium);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 13px;
+            padding: 11px 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+        .modal-btn-secondary:hover {
+            border-color: var(--accent-cool);
+            color: var(--accent-cool);
+        }
+
+        .modal-privacy {
+            margin-top: 16px;
+            font-size: 11px;
+            color: var(--text-muted);
+            text-align: center;
+            line-height: 1.55;
+        }
+        .modal-privacy a { color: var(--text-secondary); text-decoration: underline; }
+
+        /* ══════════════════════════════════════════════════
+           RESPONSIVE
+           ══════════════════════════════════════════════════ */
+        @media (max-width: 1024px) {
+            .hero-inner { gap: 44px; }
+            .phone-frame { width: 195px; }
+        }
+
+        @media (max-width: 900px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-sub { margin-left: auto; margin-right: auto; }
+            .hero-cta-group { justify-content: center; }
+            .cap-grid { grid-template-columns: repeat(2, 1fr); }
+            .ios-inner { grid-template-columns: 1fr; gap: 40px; }
+            .xlinks-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 600px) {
+            .hero { padding: 40px 16px 60px; min-height: auto; }
+            .hero-headline { font-size: clamp(30px, 8vw, 42px); }
+            .section, .ios-section, .xlinks-section { padding: 60px 16px; }
+            .cap-grid { grid-template-columns: 1fr; }
+            .hero-cta-group { flex-direction: column; width: 100%; }
+            .store-cta-btn, .btn-secondary { width: 100%; justify-content: center; }
+            .phone-showcase { gap: 12px; }
+            .phone-frame { width: 155px; border-radius: 20px; padding: 6px; }
+            .phone-frame img { border-radius: 15px; }
+            .waitlist-card { padding: 24px 20px; }
+            .modal-inner { padding: 24px 20px; }
+            .modal-actions { grid-template-columns: 1fr; }
+            .modal-btn-primary, .modal-btn-secondary { width: 100%; }
+        }
+
+        @media (max-width: 380px) {
+            .phone-frame.offset-phone { display: none; }
+            .phone-frame { width: 210px; }
+        }
+    </style>
+<meta content="Download OSRTIME Syncbox TCR – Android &amp; iOS Waitlist" property="og:title"/><meta content="Download OSRTIME Syncbox TCR for Android on Google Play, or join the notification list for a possible future iOS release." property="og:description"/><meta content="https://osrtime.com/en/beta/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/en/beta/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/beta/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/beta/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/beta/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/beta/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/beta/" hreflang="x-default" rel="alternate"/></head>
+<body>
+<!-- ══ Global Header ══ -->
+<header class="global-header">
+<div class="global-header-inner">
+<a class="global-logo" href="/en/">
+<img alt="OSRTIME Logo" src="/assets/img/osrtime.webp"/>
+</a>
+<nav class="global-nav">
+<a class="global-nav-link" href="/en/">Home</a>
+<a class="global-nav-link" href="/en/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/en/buecher/die-maschine/">Books</a>
+<a class="global-nav-link" href="/en/knowledge/">Knowledge</a>
+<a class="global-nav-link" href="/en/manual/">Manual</a>
+<a class="global-nav-link" href="/en/release-notes/">Release Notes</a>
+<a aria-label="Jump to Download section" class="global-nav-link store-link" href="/en/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+</nav>
+
+<details class="languages"><summary aria-label="Language · English"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>EN ▾</summary><div><a href="/de/beta/" hreflang="de" lang="de">Deutsch</a><a aria-current="page" href="/en/beta/" hreflang="en" lang="en">English</a><a href="/es/beta/" hreflang="es" lang="es">Español</a><a href="/sr/beta/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Open menu" class="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button></div>
+<div class="mobile-nav">
+<a class="global-nav-link" href="/en/">Home</a>
+<a class="global-nav-link" href="/en/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/en/buecher/die-maschine/">Books</a>
+<a class="global-nav-link" href="/en/knowledge/">Knowledge</a>
+<a class="global-nav-link" href="/en/manual/">Manual</a>
+<a class="global-nav-link" href="/en/release-notes/">Release Notes</a>
+<a aria-label="Jump to Download section" class="global-nav-link store-link" href="/en/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+</div>
+</header>
+<div class="download-page">
+<!-- ══════════════════════════════════════════════════
+             PART 1: ANDROID – AVAILABLE ON GOOGLE PLAY
+             ══════════════════════════════════════════════════ -->
+<section class="hero" id="android">
+<div class="hero-inner">
+<div class="hero-copy">
+<div class="hero-eyebrow">
+<div class="hero-eyebrow-dot"></div> Android — Available on Google Play </div>
+<h1 class="hero-headline">
+                        OSRTIME<br/><em>Syncbox TCR</em><br/>for Android </h1>
+<p class="hero-sub"> Professional SMPTE timecode generation, LTC input and output, wireless multi-device synchronization, USB audio routing and BWF field recording.<br/><br/> OSRTIME Syncbox TCR is built for Android devices and available directly via Google Play. </p>
+<div class="hero-cta-group">
+<a aria-label="Get OSRTIME Syncbox TCR for Android on Google Play" class="store-cta-btn" href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="store-cta-icon" fill="none" viewbox="0 0 24 24">
+<path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z" fill="#4285F4"></path>
+<path d="M17.556 8.236l-3.764 3.764 3.764 3.764 4.243-2.404c.48-.272.48-.936 0-1.208l-4.243-2.404-.466.488h.466z" fill="#FBBC04"></path>
+<path d="M3.609 22.186a.996.996 0 0 0 .391.194l9.792-5.556-3.764-3.764L3.61 22.186z" fill="#EA4335"></path>
+<path d="M13.792 5.176L4 1.62a.996.996 0 0 0-.391.194L10.028 12l3.764-3.764v-3.06z" fill="#34A853"></path>
+</svg>
+<span class="store-cta-copy">
+<span class="store-cta-overline">Get it on</span>
+<span class="store-cta-title">Google Play</span>
+</span>
+</a>
+<a class="btn-secondary" href="/en/manual/"> Read the Manual </a>
+</div>
+<p class="hero-platform-note"> Current release platform: <strong>Android</strong> (available on Google Play). Working on iPhone or iPad? <a href="#ios-waitlist">Join the iOS notification list ↓</a>
+</p>
+</div>
+<div class="hero-visual">
+<div class="phone-showcase">
+<div class="phone-frame">
+<img alt="OSRTIME Syncbox TCR on Android showing the Master Clock display in TOD mode at 24 fps" height="2400" loading="eager" src="/assets/img/manual/master-clock-default.jpg" width="1080"/>
+</div>
+<div class="phone-frame offset-phone">
+<img alt="OSRTIME Syncbox TCR on Android showing the Control page with LTC lock and Wi-Fi input" height="2400" loading="eager" src="/assets/img/manual/control-ltc-locked.jpg" width="1080"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ══════════════════════════════════════════════════
+             ANDROID CAPABILITIES
+             ══════════════════════════════════════════════════ -->
+<div class="section" id="capabilities">
+<div class="section-label">Android App Capabilities</div>
+<h2 class="section-heading">Professional production tools on Android</h2>
+<p class="section-sub"> Core timecode, synchronization and recording workflows included in OSRTIME Syncbox TCR for Android. </p>
+<div class="cap-grid">
+<div class="cap-card">
+<div class="cap-icon">⏱</div>
+<div class="cap-title">Timecode Generation</div>
+<p class="cap-desc">SMPTE timecode at 23.976, 24, 25, 29.97 NDF/DF, 30 NDF/DF and high frame rates. Time of Day, custom start value or jammed from an external source.</p>
+<a class="cap-link" href="/en/knowledge/">Timecode explained</a>
+</div>
+<div class="cap-card">
+<div class="cap-icon">🔊</div>
+<div class="cap-title">LTC In &amp; Out</div>
+<p class="cap-desc">Receive and decode Linear Timecode via built-in microphone or USB audio interface. Output LTC via audio jack or compatible interface.</p>
+<a class="cap-link" href="/en/manual/#jam-sync">How Jam Sync works</a>
+</div>
+<div class="cap-card">
+<div class="cap-icon">📡</div>
+<div class="cap-title">Wi-Fi Synchronization</div>
+<p class="cap-desc">Synchronize timecode between multiple Android devices over standard Wi-Fi. Auto-Sync maintains alignment across a production fleet.</p>
+<a class="cap-link" href="/en/manual/#network-sync">Network &amp; Sync</a>
+</div>
+<div class="cap-card">
+<div class="cap-icon">🎙</div>
+<div class="cap-title">Field Recording</div>
+<p class="cap-desc">Record audio with embedded BWF metadata including timecode, sample rate and channel assignment. 48 kHz, up to 4 channels.</p>
+<a class="cap-link" href="/en/manual/#recording">Recording guide</a>
+</div>
+<div class="cap-card">
+<div class="cap-icon">🔌</div>
+<div class="cap-title">USB Audio Routing</div>
+<p class="cap-desc">Class-compliant USB audio interfaces with up to 4 channels, manual 24-bit recording support on compatible hardware and per-channel metering.</p>
+<a class="cap-link" href="/en/manual/#routing">Routing guide</a>
+</div>
+<div class="cap-card">
+<div class="cap-icon">🌐</div>
+<div class="cap-title">Multilingual UI</div>
+<p class="cap-desc">Interface available in English, Deutsch, Español, 中文, العربية and עברית for international film and broadcast crews.</p>
+<a class="cap-link" href="/en/manual/#settings">Language settings</a>
+</div>
+</div>
+</div>
+<!-- ══════════════════════════════════════════════════
+             PART 2: iOS – JOIN THE WAITLIST (FUTURE OPTION)
+             ══════════════════════════════════════════════════ -->
+<section class="ios-band" id="ios-waitlist">
+<div class="ios-section">
+<div class="ios-inner">
+<div class="ios-copy">
+<div class="ios-eyebrow">Possible Future Release · Not Yet Confirmed</div>
+<h2 class="section-heading">iOS — Join the Notification List</h2>
+<p> OSRTIME Syncbox TCR is currently available exclusively for <strong>Android</strong> on Google Play. </p>
+<p> Join the notification list for a possible future release on iPhone and iPad. If OSRTIME Syncbox TCR becomes available for iOS, we can inform you by email. </p>
+<div class="ios-status-box">
+<strong>Please note:</strong> An iOS release has not yet been confirmed. No development timeline or release date is promised. </div>
+</div>
+<div class="waitlist-card" id="waitlist-card">
+<div class="waitlist-card-title">Request iOS Release Notification</div>
+<p class="waitlist-card-body"> Click below to open a prefilled request in Gmail or copy the recipient address, subject and message text for your own email client. Nothing is sent automatically until you send the email yourself. </p>
+<button aria-controls="ios-modal" aria-haspopup="dialog" class="btn-waitlist js-ios-waitlist" id="btn-ios-waitlist" type="button">
+<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> iOS – Join Waitlist </button>
+<div class="waitlist-direct-mail"> Address: <code>apple@osrtime.com</code> · Subject: <code>OSRTIME iOS Waitlist – Registration Request</code>
+</div>
+<div class="waitlist-card-divider"></div>
+<div class="waitlist-privacy-note">
+<strong>Transparency &amp; Data Protection:</strong> When you send an email to <code>apple@osrtime.com</code>, we process your email address and message content to handle your request and notify you if OSRTIME Syncbox TCR becomes available for iOS. Once your address has been added, you’ll receive a confirmation — no verification or further action is required, and no iOS release date is promised. Your email address is never shared with or visible to other waitlist participants. You can withdraw your request or unsubscribe at any time by sending a short email to <code>apple@osrtime.com</code> or <code>support@osrtime.com</code>. Details in our <a href="/en/privacy/#ios-waitlist">Privacy Policy</a>.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- ══════════════════════════════════════════════════
+             CROSS-LINKS
+             ══════════════════════════════════════════════════ -->
+<div class="xlinks-section" id="learn-more">
+<div class="section-label" style="margin-bottom: 24px;">Learn more</div>
+<div class="xlinks-grid">
+<a class="xlink-card" href="/en/knowledge/">
+<div class="xlink-label">Knowledge Center</div>
+<div class="xlink-title">New to timecode?</div>
+<p class="xlink-desc">Understand timecode formats, drop-frame, LTC and real-time synchronization concepts — explained from the ground up.</p>
+</a>
+<a class="xlink-card" href="/en/manual/">
+<div class="xlink-label">App Manual</div>
+<div class="xlink-title">Want to see how the Android app works?</div>
+<p class="xlink-desc">The complete operation guide for OSRTIME Syncbox TCR, with annotated screenshots of every major workflow.</p>
+</a>
+</div>
+</div>
+<!-- ══════════════════════════════════════════════════
+             FOOTER
+             ══════════════════════════════════════════════════ -->
+<footer class="page-footer">
+<div class="footer-links">
+<a href="/en/">Home</a>
+<a class="global-nav-link" href="/en/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/en/buecher/die-maschine/">Books</a>
+<a href="/en/knowledge/">Knowledge</a>
+<a href="/en/manual/">Manual</a>
+<a href="/en/release-notes/">Release Notes</a>
+<a href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" target="_blank">Google Play</a>
+<a href="/en/privacy/">Privacy</a>
+<a href="https://www.youtube.com/@OSRTIME-TCR" rel="noopener noreferrer" target="_blank">YouTube</a>
+<a href="https://mein.online-impressum.de/hardwarestream/" rel="noopener noreferrer" target="_blank">Legal notice</a>
+</div>
+<div class="footer-copy"> © 2026 OSRTIME · All Rights Reserved </div>
+</footer>
+</div><!-- /.download-page -->
+<!-- ══════════════════════════════════════════════════
+         iOS WAITLIST MODAL
+         ══════════════════════════════════════════════════ -->
+<div aria-labelledby="modal-title" aria-modal="true" id="ios-modal" role="dialog">
+<div class="modal-inner">
+<button aria-label="Close dialog" class="modal-close" id="btn-close-modal" type="button">×</button>
+<div class="modal-title" id="modal-title">OSRTIME iOS Waitlist</div>
+<p class="modal-body"> Open a prefilled draft directly in Gmail, or copy the recipient address, subject and message text below to send the request from any other email provider: </p>
+<div class="modal-meta">
+<div><strong>To:</strong> <span class="modal-email" id="beta-modal-email-text">apple@osrtime.com</span></div>
+<div><strong>Subject:</strong> OSRTIME iOS Waitlist – Registration Request</div>
+<div class="modal-pre" id="beta-modal-pre-text">Hello OSRTIME Team, I would like to join the OSRTIME iOS Waitlist and receive an email notification when the iOS version becomes available. Please add my email address to the notification list. Best regards</div>
+</div>
+<div class="modal-notice"> Simply send your email to join the OSRTIME iOS Waitlist. You’ll receive a confirmation once your address has been added. No verification or further action is required. </div>
+<div class="modal-actions">
+<button class="modal-btn-secondary" id="btn-copy-email" type="button"> Copy Email Address </button>
+<button class="modal-btn-secondary" id="btn-copy-msg" type="button"> Copy Subject &amp; Text </button>
+<a class="modal-btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=apple%40osrtime.com&amp;su=OSRTIME+iOS+Waitlist+%E2%80%93+Registration+Request&amp;body=Hello+OSRTIME+Team%2C+I+would+like+to+join+the+OSRTIME+iOS+Waitlist+and+receive+an+email+notification+when+the+iOS+version+becomes+available.+Please+add+my+email+address+to+the+notification+list.+Best+regards" id="btn-open-gmail" rel="noopener noreferrer" target="_blank"> Open in Gmail </a>
+</div>
+<div class="modal-privacy"> Nothing is sent automatically when opening this dialog — your request is only submitted once you send the email yourself. <a href="/en/privacy/#ios-waitlist">Privacy Policy</a>
+</div>
+</div>
+</div>
+<!-- Scripts -->
+<script src="/assets/js/global-header.js"></script>
+<script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const modal      = document.getElementById('ios-modal');
+            const btnWait    = document.getElementById('btn-ios-waitlist');
+            const btnClose   = document.getElementById('btn-close-modal');
+            const btnCopy    = document.getElementById('btn-copy-email');
+            const btnCopyMsg = document.getElementById('btn-copy-msg');
+            let lastTrigger  = null;
+
+            const FULL_TEMPLATE = "Subject: OSRTIME iOS Waitlist – Registration Request\r\n\r\nHello OSRTIME Team, I would like to join the OSRTIME iOS Waitlist and receive an email notification when the iOS version becomes available. Please add my email address to the notification list. Best regards";
+
+            function openModal(trigger) {
+                if (!modal) return;
+                lastTrigger = trigger || document.activeElement;
+                modal.classList.add('open');
+                document.body.style.overflow = 'hidden';
+                if (btnClose) btnClose.focus();
+            }
+
+            function closeModal() {
+                if (!modal || !modal.classList.contains('open')) return;
+                modal.classList.remove('open');
+                document.body.style.overflow = '';
+                if (lastTrigger && typeof lastTrigger.focus === 'function') {
+                    lastTrigger.focus();
+                }
+            }
+
+            function setTemporaryLabel(btn, label) {
+                const orig = btn.getAttribute('data-orig-label') || btn.textContent.trim();
+                btn.setAttribute('data-orig-label', orig);
+                btn.textContent = label;
+                clearTimeout(btn._labelTimer);
+            btn._labelTimer = setTimeout(function () {
+                    btn.textContent = orig;
+                }, 2000);
+            }
+
+            function selectFallbackNode(selectId) {
+                const el = selectId ? document.getElementById(selectId) : null;
+                if (!el || !window.getSelection) return;
+                try {
+                    const range = document.createRange();
+                    range.selectNodeContents(el);
+                    const sel = window.getSelection();
+                    sel.removeAllRanges();
+                    sel.addRange(range);
+                } catch (err) {}
+            }
+
+            function fallbackCopy(text, onSuccess, onFailure) {
+                let ok = false;
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try {
+                    ok = !!document.execCommand('copy');
+                } catch (err) {
+                    ok = false;
+                }
+                document.body.removeChild(ta);
+                if (ok) onSuccess();
+                else onFailure();
+            }
+
+            function copyWithFeedback(btn, text, fallbackSelectId) {
+                function onSuccess() {
+                    setTemporaryLabel(btn, "Copied!");
+                }
+                function onFailure() {
+                    selectFallbackNode(fallbackSelectId);
+                    setTemporaryLabel(btn, "Select text above");
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+                        fallbackCopy(text, onSuccess, onFailure);
+                    });
+                } else {
+                    fallbackCopy(text, onSuccess, onFailure);
+                }
+            }
+
+            if (btnWait) {
+                btnWait.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    openModal(btnWait);
+                });
+            }
+            if (btnClose) btnClose.addEventListener('click', closeModal);
+
+            if (modal) {
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) closeModal();
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (!modal || !modal.classList.contains('open')) return;
+                if (e.key === 'Escape') {
+                    e.preventDefault();
+                    closeModal();
+                    return;
+                }
+                if (e.key === 'Tab') {
+                    const focusable = modal.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])');
+                    if (!focusable.length) return;
+                    const first = focusable[0];
+                    const last = focusable[focusable.length - 1];
+                    if (e.shiftKey && document.activeElement === first) {
+                        e.preventDefault();
+                        last.focus();
+                    } else if (!e.shiftKey && document.activeElement === last) {
+                        e.preventDefault();
+                        first.focus();
+                    }
+                }
+            });
+
+            if (btnCopy) {
+                btnCopy.addEventListener('click', function () {
+                    copyWithFeedback(btnCopy, 'apple@osrtime.com', 'beta-modal-email-text');
+                });
+            }
+            if (btnCopyMsg) {
+                btnCopyMsg.addEventListener('click', function () {
+                    copyWithFeedback(btnCopyMsg, FULL_TEMPLATE, 'beta-modal-pre-text');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

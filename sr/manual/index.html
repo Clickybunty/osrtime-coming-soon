@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html lang="sr-Cyrl">
+<head>
+<meta charset="utf-8"/><script data-route="/manual/" src="/assets/js/language.js"></script>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>OSRTIME Syncbox TCR – Упутство за апликацију</title>
+<meta content="Упутство за OSRTIME Syncbox TCR. Генерисање временског кода, мрежна синхронизација, LTC, снимање и усмеравање звука." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Orbitron:wght@500;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --page-bg: #0A0A0A;
+            --surface-1: #111111;
+            --surface-2: #1A1A1A;
+            --surface-3: #222222;
+            --text-primary: #FFFFFF;
+            --text-secondary: #A0A0A0;
+            --text-muted: #666666;
+            --border-subtle: #222222;
+            --border-medium: #333333;
+            --accent-cool: #80CBC4;
+            --accent-red: #FF5252;
+            --nav-bg: #0F1113;
+            --nav-selected: #69F0AE;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        .page-wrapper {
+            padding: 48px 24px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .headline-main {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+    </style>
+<link href="/assets/css/global-header.css" rel="stylesheet"/>
+<link href="/assets/css/manual.css" rel="stylesheet"/>
+<meta content="OSRTIME Syncbox TCR – Упутство за апликацију" property="og:title"/><meta content="Упутство за OSRTIME Syncbox TCR. Генерисање временског кода, мрежна синхронизација, LTC, снимање и усмеравање звука." property="og:description"/><meta content="https://osrtime.com/sr/manual/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/sr/manual/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/manual/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/manual/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/manual/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/manual/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/manual/" hreflang="x-default" rel="alternate"/></head>
+<body>
+<header class="global-header">
+<div class="global-header-inner">
+<a class="global-logo" href="/sr/">
+<img alt="Логотип OSRTIME" src="/assets/img/osrtime.webp"/>
+</a>
+<nav class="global-nav">
+<a class="global-nav-link" href="/sr/">Почетна</a>
+<a class="global-nav-link" href="/sr/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/sr/buecher/die-maschine/">Књиге</a>
+<a class="global-nav-link" href="/sr/knowledge/">Знање</a>
+<a class="global-nav-link active" href="/sr/manual/">Упутство</a>
+<a class="global-nav-link" href="/sr/release-notes/">Измене</a>
+<a aria-label="Пређи на преузимање" class="global-nav-link store-link" href="/sr/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Преузми</a>
+</nav>
+
+<details class="languages"><summary aria-label="Језик · Српски"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>SR ▾</summary><div><a href="/de/manual/" hreflang="de" lang="de">Deutsch</a><a href="/en/manual/" hreflang="en" lang="en">English</a><a href="/es/manual/" hreflang="es" lang="es">Español</a><a aria-current="page" href="/sr/manual/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Отвори мени" class="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button></div>
+<div class="mobile-nav">
+<a class="global-nav-link" href="/sr/">Почетна</a>
+<a class="global-nav-link" href="/sr/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/sr/buecher/die-maschine/">Књиге</a>
+<a class="global-nav-link" href="/sr/knowledge/">Знање</a>
+<a class="global-nav-link active" href="/sr/manual/">Упутство</a>
+<a class="global-nav-link" href="/sr/release-notes/">Измене</a>
+<a aria-label="Пређи на преузимање" class="global-nav-link store-link" href="/sr/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Преузми</a>
+</div>
+</header>
+<div class="page-wrapper" style="padding-top: 100px;">
+<div style="margin-bottom: 56px;">
+<h1 class="headline-main">Корисничко упутство</h1>
+<p style="font-size: 18px; color: var(--text-secondary); max-width: 600px;"> Упутство за OSRTIME Syncbox TCR, професионални генератор временског кода и уређај за синхронизацију. </p>
+</div>
+<div class="manual-layout">
+<!-- Sidebar Navigation -->
+<aside class="manual-sidebar">
+<div class="toc-title">Садржај</div>
+<ul class="toc-list">
+<li><a href="#getting-started">Први кораци</a></li>
+<li><a href="#master">Главни сат</a></li>
+<li><a href="#control">Control</a></li>
+<li><a href="#routing">Звук и усмеравање</a></li>
+<li><a href="#recording">Снимање</a></li>
+<li><a href="#usb-24bit">24-битни USB</a></li>
+<li><a href="#network-sync">Мрежа и синхронизација</a></li>
+<li><a href="#jam-sync">Jam Sync</a></li>
+<li><a href="#slave-mode">Режим Slave</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#troubleshooting">Решавање проблема</a></li>
+</ul>
+</aside>
+<!-- Content Area -->
+<main class="manual-content">
+<!-- ═══════════════════════════════════════ -->
+<!-- GETTING STARTED                         -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="getting-started">
+<h2>Први кораци</h2>
+<p>OSRTIME Syncbox TCR претвара Android уређај у професионални генератор временског кода и уређај за синхронизацију за филм, телевизију и преносе уживо.</p>
+<h3>Инсталација и прво покретање</h3>
+<p>Инсталирајте OSRTIME Syncbox TCR из продавнице <a href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" style="color: var(--accent-cool);" target="_blank">Google Play</a> на Android уређај и покрените апликацију. При првом покретању одобрите тражене системске дозволе.</p>
+<div class="manual-note">
+<div class="box-title">Неопходне дозволе</div>
+<p><strong>Микрофон</strong> — Пријем LTC сигнала преко микрофона или USB аудио-интерфејса.<br/>
+<strong>Меморија</strong> — Теренско снимање у BWF формату у локалну меморију.<br/>
+<strong>Локална мрежа</strong> — Синхронизација временског кода преко Wi-Fi мреже.</p>
+</div>
+<h3>Преглед апликације</h3>
+<p>По одобрењу дозвола отвара се екран <strong>Master</strong> са текућим временом дана (TOD). Доња трака води до главних делова апликације.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Master Clock – почетни приказ" loading="lazy" src="/assets/img/manual/master-clock-default.jpg"/>
+</div>
+<div class="screenshot-caption">Екран Master при првом покретању, режим TOD, 24 fps</div>
+</div>
+<table class="nav-tabs-table">
+<thead>
+<tr>
+<th>Картица</th>
+<th>Функција</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Master</td>
+<td>Велики, читљив приказ излаза активног генератора.</td>
+</tr>
+<tr>
+<td>Control</td>
+<td>Управљање изворима TOD, Custom, Jam Sync и Slave.</td>
+</tr>
+<tr>
+<td>Routing</td>
+<td>Избор микрофона или USB интерфејса и припрема канала за снимање.</td>
+</tr>
+<tr>
+<td>Record</td>
+<td>Теренско снимање у BWF формату, преглед, управљање и извоз звука са уграђеним временским кодом.</td>
+</tr>
+<tr>
+<td>Network</td>
+<td>Откривање уређаја и синхронизација сатова преко Wi-Fi мреже.</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>Језик, звук, формат снимања и путања за чување.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- MASTER CLOCK                            -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="master">
+<h2>Главни сат</h2>
+<p>Екран Master приказује излаз генератора великим седмосегментним цифрама које се виде издалека и на мрачном сету.</p>
+<h3>Елементи приказа</h3>
+<p>Приказ Master има више слојева података.</p>
+<ul>
+<li><strong>Приказ кода</strong> — HH:MM:SS:FF великим зеленим цифрама. Изнад су ознаке <span class="ui-label">H</span> <span class="ui-label">M</span> <span class="ui-label">S</span> и показатељ брзине кадрова.</li>
+<li><strong>Датум</strong> — Дан у недељи и датум испод кода.</li>
+<li><strong>Ознака режима</strong> — Тренутни режим извора <span class="ui-label">TOD</span>, <span class="ui-label">CUST</span>, <span class="ui-label">JAM</span>, <span class="ui-label">SLV</span>или <span class="ui-label amber">WIFI SLV</span>.</li>
+<li><strong>Дугмад</strong> — Цео екран, укључивање и искључивање LTC звука и снимања.</li>
+</ul>
+<h3>Извори времена</h3>
+<p>Четири режима рада генератора бирате на екрану <a href="#control" style="color: var(--accent-cool);">Control</a> како следи.</p>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-label">TOD</div>
+<p class="feature-desc">Време дана се преузима са сата уређаја, а затим га води OSRTIME. Подразумевани режим за рад по дневном времену.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">Custom</div>
+<p class="feature-desc">Независан ток од задате почетне вредности, без везе са сатом. За пробе и посебне ознаке.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">JAM</div>
+<p class="feature-desc">Једнократно усклађивање са спољним извором (LTC улаз или Wi-Fi Master). Сат потом ради самостално.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">Slave</div>
+<p class="feature-desc">Приказ непрекидно прати долазни код спољног сата у реалном времену.</p>
+</div>
+</div>
+<h3>Приказ WiFi Slave</h3>
+<p>Када уређај ради као Wi-Fi Slave, приказ Master одражава удаљени извор.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Master у режиму WiFi Slave" loading="lazy" src="/assets/img/manual/master-wifi-slave.jpg"/>
+</div>
+<div class="screenshot-caption">Приказ Master у режиму WiFi Slave са ознаком „WIFI SLV“.</div>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- CONTROL                                 -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="control">
+<h2>Control</h2>
+<p>Екран Control обједињује изворе временског кода, стање синхронизације и надзор спољних улаза.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Преглед екрана OSRTIME Control" loading="lazy" src="/assets/img/manual/control-overview.jpg"/>
+</div>
+<div class="screenshot-caption">Екран Control са одељцима TOD, Custom и Jam Status</div>
+</div>
+<h3>Одељак TOD</h3>
+<p>Приказује текући код времена дана са стањем (<span class="ui-label green">RUNNING</span>), брзином кадрова и дугметом за техничке детаље. Користите <span class="ui-label">SET TOD TO NOW</span> за поновно усклађивање са сатом уређаја.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control – избор брзине кадрова" loading="lazy" src="/assets/img/manual/control-frame-rate-selector.jpg"/>
+</div>
+<div class="screenshot-caption">Избор стандардних и високих брзина кадрова</div>
+</div>
+<h3>Брзина кадрова</h3>
+<p>За TOD изаберите брзину кадрова у менију. Она одређује приказ текућег кода.</p>
+<p>Тајмер Custom има засебан избор брзине кадрова и може да ради другачијом брзином од TOD.</p>
+<p>При синхронизацији са спољним извором обично нема потребе за ручним избором. OSRTIME препознаје формат и користи одговарајућу брзину.</p>
+<p>При великим брзинама одговарајућа брзина преноса LTC приказана је у загради, нпр. 50 fps (25LTC) или 60 fps (30LTC).</p>
+<h3>Тајмер Custom</h3>
+<p>Независни генератор са сопственим избором брзине кадрова и дугмадима за почетне вредности.</p>
+<ul>
+<li><span class="ui-label">00:00:00:00</span> — Врати на поноћ</li>
+<li><span class="ui-label">01:00:00:00</span> — Пређи на један сат</li>
+</ul>
+<h3>Jam Status</h3>
+<p>Приказује преузети код и извор. Пре првог усклађивања стоји <span class="ui-label">NO JAM VALUE</span> са цртицама уместо вредности.</p>
+<hr class="section-divider"/>
+<h3>Спољни извори</h3>
+<p>Када су извори доступни, испод одељка Jam Status виде се још два приказа.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control са улазима LTC и WiFi" loading="lazy" src="/assets/img/manual/control-jam-sources.jpg"/>
+</div>
+<div class="screenshot-caption">Цео екран Control са оба улаза</div>
+</div>
+<ul>
+<li><strong>LTC Input Monitor</strong> — Декодира линеарни временски код са аудио-улаза. Приказује стање закључавања, брзину кадрова, избор канала и дугме <span class="ui-label">JAM FROM LTC</span> за усклађивање.</li>
+<li><strong>WiFi Input</strong> — Приказује код са мрежног уређаја Master, његов идентитет, брзину кадрова, поузданост и старост сигнала. Доступно је дугме <span class="ui-label">JAM FROM WIFI</span> за усклађивање.</li>
+</ul>
+<h3>Резултат усклађивања</h3>
+<p>После преузимања преко LTC или WiFi улаза, Jam Status потврђује поступак.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control – удаљено усклађивање" loading="lazy" src="/assets/img/manual/control-jammed.jpg"/>
+</div>
+<div class="screenshot-caption">После успешног усклађивања преко WiFi приказује се „MASTER / JAMMED FROM REMOTE“.</div>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- AUDIO & ROUTING                         -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="routing">
+<h2>Звук и усмеравање</h2>
+<p>На екрану Routing бирате физички аудио-улаз и додељујете канале за пријем LTC сигнала и снимање звука.</p>
+<h3>Уграђени микрофон</h3>
+<p>Подразумевано се у аутоматском режиму користи уграђени микрофон. Тако можете звучно примити LTC са оближњег извора. За кабловску везу користите компатибилан аудио-улаз или USB аудио-интерфејс.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Routing – уграђени микрофон" loading="lazy" src="/assets/img/manual/routing-builtin-mic.jpg"/>
+</div>
+<div class="screenshot-caption">Уграђени микрофон, један канал (LTC), активно мерење нивоа</div>
+</div>
+<h3>USB аудио-интерфејс</h3>
+<p>Када повежете стандардни USB аудио-интерфејс, доступни су додатни канали. OSRTIME подржава до 4 истовремена улаза.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Routing – четвороканални USB интерфејс" loading="lazy" src="/assets/img/manual/routing-usb-4ch.jpg"/>
+</div>
+<div class="screenshot-caption">Повезан USB интерфејс, 4 канала са засебним мерачима и матрицом избора</div>
+</div>
+<h3>Матрица усмеравања и избор канала</h3>
+<p>Доле су доступне траке. Сваки канал можете засебно припремити за снимање.</p>
+<ul>
+<li><span class="ui-label green">CH1</span> — Обично за LTC. Подразумевано укључен.</li>
+<li><span class="ui-label">CH2</span>, <span class="ui-label">CH3</span>, <span class="ui-label">CH4</span> — Додатни канали USB интерфејса. Означите поље за укључивање.</li>
+</ul>
+<div class="manual-tip">
+<div class="box-title">Савет</div>
+<p>Притисните <strong>RESCAN AUDIO DEVICES</strong> после повезивања или искључивања USB интерфејса. Апликација поново тражи улазе и ажурира списак канала.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- RECORDING                               -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="recording">
+<h2>Снимање</h2>
+<p>Екран Record управља теренским снимањем у BWF формату са уграђеним временским кодом. Снимци имају прецизне ознаке за синхронизацију у постпродукцији.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Record – сачувана сесија" loading="lazy" src="/assets/img/manual/record-saved-session.jpg"/>
+</div>
+<div class="screenshot-caption">Сачувана сесија, снимљен CH1 (LTC), доступни CH2–CH4 (звук)</div>
+</div>
+<h3>Распоред канала</h3>
+<p>Сваки канал припремљен на екрану Routing има своју картицу.</p>
+<ul>
+<li><span class="ui-label red">CH1 · LTC</span> — Главна трака временског кода. Приказује <span class="ui-label green">AUDIO RECORDED</span> када су подаци снимљени.</li>
+<li><span class="ui-label">CH2–CH4 · Audio</span> — Додатне звучне траке са називом уређаја и бројем канала.</li>
+</ul>
+<p>Мерачи на картицама приказују тренутну јачину сигнала током снимања.</p>
+<h3>Почетак снимања</h3>
+<p>Снимањем управљате преко дугмета <span class="ui-label red">REC</span> на екрану Master и у сталном заглављу. Снимање можете покренути или зауставити са било ког екрана.</p>
+<div class="manual-note">
+<div class="box-title">Формат датотеке</div>
+<p>Снимци су BWF датотеке са метаподацима iXML и bext, укључујући временски код, учесталост узорковања и распоред канала. Подразумеваних 48.0 kHz мењате у одељку <a href="#settings" style="color: var(--accent-cool);">Settings</a>.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- 24-BIT USB SETUP                        -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="usb-24bit">
+<h2>24-битно снимање преко USB интерфејса</h2>
+<p>Само повезивање или аутоматски избор интерфејса не активира 24-битно снимање. Ручно изаберите интерфејс и подесите дубину бита.</p>
+<div class="manual-step">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Повежите компатибилан USB аудио-интерфејс</h4>
+<p>Пре повезивања Routing обично приказује уграђени микрофон у режиму Auto Mode.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Routing са уграђеним микрофоном у аутоматском режиму" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-47-47-261.jpg"/>
+</div>
+<div class="screenshot-caption">Пре повезивања, Auto Mode са уграђеним микрофоном</div>
+</div>
+<p>После повезивања Auto Mode може приказати два улазна канала. <strong>То још не потврђује ручни избор ни 24-битни рад.</strong></p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Routing у аутоматском режиму са два USB канала" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-47-58-575.jpg"/>
+</div>
+<div class="screenshot-caption">USB у режиму Auto Mode пре ручног избора</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Отворите Routing</h4>
+<p>Изаберите Routing на доњој траци.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Ручно изаберите USB интерфејс</h4>
+<p>Отворите <strong>Physical Input Routing</strong> и уместо Auto Mode изаберите назив интерфејса (нпр. „USB Audio Input – USB-Audio – UAC-232“).</p>
+<div class="screenshot-pair">
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Отворен избор уређаја са UAC-232" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-04-705.jpg"/>
+</div>
+<div class="screenshot-caption">Отворен мени улаза</div>
+</div>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Ручно изабран UAC-232 са ознаком MANUAL LOCK" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-13-344.jpg"/>
+</div>
+<div class="screenshot-caption">Ручно изабран UAC-232</div>
+</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">4</div>
+<div class="step-content">
+<h4>Проверите ручно закључавање</h4>
+<p>Проверите да ли поље приказује <strong>MANUAL LOCK</strong> за изабрани интерфејс.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Екран Routing потврђује MANUAL LOCK" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-19-267.jpg"/>
+</div>
+<div class="screenshot-caption">Усмеравање потврђено ознаком MANUAL LOCK</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">5</div>
+<div class="step-content">
+<h4>Пронађите Bit Depth у подешавањима</h4>
+<p>Отворите <strong>Settings</strong> и у одељку за снимање пронађите Bit Depth. Можда још пише „16-bit – Aktiv“ (активно 16 бита).</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Подешавања са активних 16 бита" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-32-209.jpg"/>
+</div>
+<div class="screenshot-caption">Активно 16 бита</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">6</div>
+<div class="step-content">
+<h4>Изаберите 24 бита</h4>
+<p>Отворите Bit Depth и изаберите <strong>"24-bit – Unterstützt"</strong> (подржана 24 бита).</p>
+<div class="screenshot-pair">
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Отворен мени са подршком за 24 бита" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-35-727.jpg"/>
+</div>
+<div class="screenshot-caption">Мени приказује подршку за 24 бита</div>
+</div>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Изабрана 24 бита у падајућем менију" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-41-487.jpg"/>
+</div>
+<div class="screenshot-caption">Изабрана 24 бита</div>
+</div>
+</div>
+<p><em>Последња слика приказује избор у менију. Активни формат тек треба потврдити.</em></p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">7</div>
+<div class="step-content">
+<h4>Проверите активно стање</h4>
+<p>Затворите мени и проверите да ли је формат означен као <strong>“24-bit – Active”</strong> пре почетка снимања.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">8</div>
+<div class="step-content">
+<h4>Припремите канале</h4>
+<p>Вратите се на Routing, проверите нивое и означите канале за снимање.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">9</div>
+<div class="step-content">
+<h4>Покрените снимање</h4>
+<p>Користите постојеће команде за почетак и крај снимања.</p>
+</div>
+</div>
+<h3>Важне напомене</h3>
+<ul>
+<li><strong>Подржано и активно:</strong> „Supported“ значи да систем нуди опцију, а „Active“ потврђује формат који се користи.</li>
+<li><strong>Аутоматски режим:</strong> Auto Mode и Auto USB Select не потврђују активно снимање са 24 бита. За описани поступак изаберите интерфејс ручно.</li>
+<li><strong>Повратак на 16 бита:</strong> Ако Android одбије захтев за већом резолуцијом, апликација приказује повратак на 16 бита. Увек проверите активни формат.</li>
+<li><strong>Искључивање USB-а:</strong> Искључивањем интерфејса прекида се његов звучни пут. У тестираној поставци преостали улаз се враћа на 16 бита. То ограничење не важи за све улазе свих Android уређаја. После поновног повезивања ручно проверите уређај и активни формат.</li>
+<li><strong>Канали:</strong> Број отворених улаза може се разликовати од броја снимљених канала. Чувају се само означени канали. Два улаза не чине нужно леви и десни стерео пар (то су CH1, CH2 итд.).</li>
+<li><strong>PCM формат:</strong> Овај пут користи целобројни PCM за 24 бита. Верзија 1.0.2 не снима 32-битни звук са покретним зарезом.</li>
+</ul>
+<h3>Проблеми са 24-битним USB снимањем</h3>
+<ul>
+<li><strong>Нема интерфејса:</strong> Проверите везу и притисните „Rescan Audio Devices“.</li>
+<li><strong>Нема опције за 24 бита:</strong> Проверите ручни избор. Подршка зависи и од интерфејса и од Android уређаја.</li>
+<li><strong>Види се само „Supported“:</strong> Изаберите 24 бита и сачекајте потврду „Active“.</li>
+<li><strong>Стварни повратак на 16 бита:</strong> Ако Android одбије захтев за 24 бита, наставите са потврђених 16 бита. OSRTIME Syncbox TCR не гарантује 24-битну компатибилност свих уређаја.</li>
+</ul>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- NETWORK & SYNC                          -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="network-sync">
+<h2>Мрежа и синхронизација</h2>
+<p>OSRTIME омогућава да више уређаја дели исти сат временског кода преко стандардне Wi-Fi мреже.</p>
+<h3>Како ради</h3>
+<div class="manual-step">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Повежите се на исту мрежу</h4>
+<p>Повежите све уређаје на исту Wi-Fi мрежу или мобилну приступну тачку. Дугмад <strong>HOTSPOT SETTINGS</strong> или <strong>WI-FI SETTINGS</strong> на екрану Network отварају системска подешавања.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Аутоматско откривање</h4>
+<p>Уређаји у истој мрежи проналазе се аутоматски, без ручног подешавања IP адреса. Екран Network приказује их под <strong>NETWORK DEVICES</strong> са ознаком <span class="status-pill synced">Connected</span> за успостављену везу.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Доделите улоге</h4>
+<p>Сваки уређај може да ради као <span class="ui-label">MASTER</span> или <span class="ui-label">SLAVE</span>. Главни уређај шаље код свим повезаним пријемницима. Улогу мењате прекидачем Master/Slave.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">4</div>
+<div class="step-content">
+<h4>Ускладите уређаје</h4>
+<p>Притисните <span class="ui-label green">SYNC CHAIN</span> за почетак синхронизације. Стање се мења у неколико фаза.</p>
+</div>
+</div>
+<h3>Ток синхронизације</h3>
+<p>Синхронизација има три фазе.</p>
+<div class="screenshot-pair">
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Network пре синхронизације" loading="lazy" src="/assets/img/manual/network-pre-sync.jpg"/>
+</div>
+<div class="screenshot-caption">Пре усклађивања — <span class="status-pill drifting">Drifting</span></div>
+</div>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Network после синхронизације" loading="lazy" src="/assets/img/manual/network-synced.jpg"/>
+</div>
+<div class="screenshot-caption">После усклађивања — <span class="status-pill synced">Synced</span></div>
+</div>
+</div>
+<table class="nav-tabs-table">
+<thead>
+<tr>
+<th>Стање</th>
+<th>Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="status-pill drifting">Drifting</span></td>
+<td>Уређај је повезан, али се кодови разилазе. Потребна је синхронизација.</td>
+</tr>
+<tr>
+<td>COMMITTING</td>
+<td>Усклађивање је у току. Главни уређај шаље референтно време пријемнику.</td>
+</tr>
+<tr>
+<td><span class="status-pill synced">Synced</span></td>
+<td>Кодови су усклађени. Auto-Sync периодично обнавља синхронизацију ради тачности.</td>
+</tr>
+</tbody>
+</table>
+<div class="manual-tip">
+<div class="box-title">Auto-Sync</div>
+<p>Када је укључен, Auto-Sync редовно понавља синхронизацију (подразумевано сваких 6 минута). Тако се и током дугих сесија одржава прецизност до кадра упркос одступању сатова.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- JAM SYNC                                -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="jam-sync">
+<h2>Jam Sync</h2>
+<p>Jam Sync једном преузима код спољног сата. Док Slave непрекидно прати извор, после преузимања сат ради самостално уз виртуелни прецизни осцилатор OSRTIME (VPO).</p>
+<h3>Извори за Jam Sync</h3>
+<p>OSRTIME може преузети време из два извора.</p>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-label">LTC Input</div>
+<p class="feature-desc">Прима линеарни временски код преко микрофона или USB интерфејса, декодира сигнал, приказује код и омогућава преузимање једним додиром.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">WiFi Network</div>
+<p class="feature-desc">Прима код од главног уређаја у мрежи. Приказује идентитет уређаја, брзину кадрова, поузданост и старост сигнала.</p>
+</div>
+</div>
+<h3>Преузимање времена</h3>
+<div class="manual-step">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Пређите на Control</h4>
+<p>Отворите Control. Померите приказ надоле до одељака <strong>LTC INPUT MONITOR</strong> и <strong>WIFI INPUT</strong> на истом екрану.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Проверите закључавање сигнала</h4>
+<p>Проверите да ли је извор активан. За LTC треба да пише <span class="ui-label green">LOCKED @ 24 FPS</span> (или ваша циљна брзина). За WiFi треба да се виде код главног уређаја и поузданост.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Додирните „JAM FROM …“</h4>
+<p>Притисните <span class="ui-label">JAM FROM LTC</span> или <span class="ui-label">JAM FROM WIFI</span>. Jam Status одмах приказује преузети код и извор.</p>
+</div>
+</div>
+<h3>Закључавање LTC сигнала</h3>
+<p>При исправном сигналу LTC Input Monitor постаје плав и приказује декодирани код и препознату брзину кадрова.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control – закључан LTC на 24 fps" loading="lazy" src="/assets/img/manual/control-ltc-locked.jpg"/>
+</div>
+<div class="screenshot-caption">„LOCKED @ 24 FPS“ означава спремност за преузимање.</div>
+</div>
+<div class="manual-warning">
+<div class="box-title">Јачина LTC сигнала</div>
+<p>LTC је некомпримовани дигитални звучни сигнал. Пре надзора излаза искључите слушалице или подесите безбедну јачину звука. Случајна гласна репродукција може оштетити слух.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- SLAVE MODE                              -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="slave-mode">
+<h2>Режим Slave</h2>
+<p>У режиму Slave уређај у реалном времену непрекидно прати спољни код. Приказ остаје везан за сигнал, док после једнократног преузимања у режиму Jam ради самостално.</p>
+<h3>Избор извора за Slave</h3>
+<p>Када укључите режим Slave, отвара се прозор за избор извора.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME – избор извора за Slave" loading="lazy" src="/assets/img/manual/slave-source-select.jpg"/>
+</div>
+<div class="screenshot-caption">У прозору Select Slave Source изаберите LTC Input или WiFi Network.</div>
+</div>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-label">LTC Input</div>
+<p class="feature-desc">Прати код са аудио-улаза. Потребан је непрекидан LTC сигнал.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">WiFi Network</div>
+<p class="feature-desc">Прати код главног уређаја у мрежи. Потребна је активна Wi-Fi веза са њим.</p>
+</div>
+</div>
+<h3>Активан режим Slave</h3>
+<p>Када се режим активира, екран Control приказује ново стање.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control – активан режим Slave" loading="lazy" src="/assets/img/manual/slave-mode-active.jpg"/>
+</div>
+<div class="screenshot-caption">Jam Status приказује „INACTIVE (SLAVE MODE)“, а SLV је истакнуто.</div>
+</div>
+<p>И на екрану Master ознака режима показује извор, на пример <span class="ui-label amber">WIFI SLV</span> за пријем преко Wi-Fi мреже.</p>
+<div class="manual-note">
+<div class="box-title">Jam и Slave</div>
+<p><strong>Jam</strong> једном преузима спољни код и наставља самостално уз виртуелни прецизни осцилатор OSRTIME (VPO). Штеди батерију током дугог рада ако је повремено одступање прихватљиво.<br/><br/>
+<strong>Slave</strong> непрекидно прати спољни извор. Одржава прецизност до кадра уз сталну везу са сигналом.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- SETTINGS                                -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="settings">
+<h2>Settings</h2>
+<p>На екрану Settings подешавате језик, звук и снимање за целу апликацију.</p>
+<h3>Језик</h3>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Settings – избор језика" loading="lazy" src="/assets/img/manual/settings-language-selector.jpg"/>
+</div>
+<div class="screenshot-caption">Подешавање језика интерфејса</div>
+</div>
+<p>OSRTIME подржава следеће језике интерфејса.</p>
+<ul>
+<li>System Default</li>
+<li>English</li>
+<li>Deutsch</li>
+<li>Español</li>
+<li>中文（简体）</li>
+<li>العربية</li>
+<li>עברית</li>
+</ul>
+<h3>Звук</h3>
+<ul>
+<li><strong>Auto USB Select</strong> — Аутоматски прелази на повезани USB аудио-уређај. Искључите да бисте и даље користили уграђени микрофон. <em>(Аутоматски избор не активира 24-битно снимање. За то морате ручно изабрати интерфејс.)</em></li>
+</ul>
+<h3>Снимање</h3>
+<ul>
+<li><strong>Recording Folder</strong> — Место за BWF снимке. Додирните <span class="ui-label">CHANGE</span> за избор друге фасцикле.</li>
+<li><strong>Sample Rate</strong> — Подразумевано 48.0 kHz, стандардна учесталост узорковања за професионални звук у емитовању.</li>
+<li><strong>Bit Depth</strong> — Резолуција звука (16 или 24 бита). За 24 бита ручно изаберите уређај на екрану Routing.</li>
+</ul>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- TROUBLESHOOTING                         -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="troubleshooting">
+<h2>Решавање проблема</h2>
+<p>Честа решења за проблеме са синхронизацијом, звуком, усмеравањем и временским кодом.</p>
+<h3>Нема LTC сигнала</h3>
+<ul>
+<li>Проверите дозволу за микрофон.</li>
+<li>Проверите екран <a href="#routing" style="color: var(--accent-cool);">Routing</a> и избор улазног уређаја.</li>
+<li>Проверите активност извора и везу кабла.</li>
+<li>Покушајте да притиснете <strong>RESCAN AUDIO DEVICES</strong> на екрану Routing.</li>
+</ul>
+<h3>Уређаји се не проналазе</h3>
+<ul>
+<li>Проверите да ли су сви на истој Wi-Fi мрежи или приступној тачки.</li>
+<li>Проверите дозволе за локалну мрежу.</li>
+<li>Неке јавне или пословне мреже блокирају директну комуникацију. Пробајте мобилну приступну тачку.</li>
+</ul>
+<h3>Стање остаје „Drifting“</h3>
+<ul>
+<li>Додирните <span class="ui-label green">SYNC CHAIN</span> за ручну синхронизацију.</li>
+<li>Подесите један уређај као <span class="ui-label">MASTER</span> а други као <span class="ui-label">SLAVE</span>.</li>
+<li>Укључите <strong>Auto-Sync</strong> за одржавање синхронизације.</li>
+</ul>
+<h3>USB звук није препознат</h3>
+<ul>
+<li>Подржани су само стандардни USB аудио-интерфејси без додатних управљачких програма.</li>
+<li>Ако уређај има USB-C прикључак, користите USB OTG адаптер.</li>
+<li>Притисните <strong>RESCAN AUDIO DEVICES</strong> после повезивања.</li>
+<li>Проверите <a href="#settings" style="color: var(--accent-cool);">Settings</a> → опција Auto USB Select треба да буде укључена.</li>
+</ul>
+<h3>Снимање не почиње</h3>
+<ul>
+<li>Проверите дозволу за складиштење.</li>
+<li>Проверите да ли фасцикла постоји и има довољно простора.</li>
+<li>Припремите бар један канал на екрану <a href="#routing" style="color: var(--accent-cool);">Routing</a> за снимање.</li>
+</ul>
+<div class="manual-note">
+<div class="box-title">Треба вам помоћ?</div>
+<p>За остала питања пишите нашем тиму за подршку на адресу <a href="mailto:support@osrtime.com" style="color: var(--accent-cool);">support@osrtime.com</a>.</p>
+</div>
+</section>
+</main>
+</div>
+<div class="copyright" style="text-align: center; font-size: 11px; color: var(--text-muted); border-top: 1px solid var(--border-subtle); padding-top: 24px; margin-top: 40px;"> © 2026 OSRTIME<span style="margin: 0 8px;">·</span>Сва права задржана<span style="margin: 0 8px;">·</span><a href="/sr/privacy/" style="color: inherit; text-decoration: none;">Приватност</a>
+</div>
+</div>
+<script src="/assets/js/global-header.js"></script>
+<script>
+        // Scroll spy for TOC highlighting
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.manual-section');
+            const navLinks = document.querySelectorAll('.toc-list a');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '-20% 0px -80% 0px',
+                threshold: 0
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => observer.observe(section));
+        });
+    </script>
+</body>
+</html>

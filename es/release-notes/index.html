@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/><script data-route="/release-notes/" src="/assets/js/language.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notas de la versión – OSRTIME</title>
+<meta content="Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR." name="description"/>
+<meta content="#111214" name="theme-color"/>
+<link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
+<style>
+        /* ═══════════════════════════════════════════════════════
+           OSRTIME – PROFESSIONAL STUDIO DESIGN
+           ═══════════════════════════════════════════════════════ */
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* ── Page Design System ── */
+            --page-bg: #0C0D0F;
+            --surface-1: #141517;
+            --surface-2: #1A1C1F;
+            --surface-3: #222428;
+            --border-subtle: rgba(255, 255, 255, 0.06);
+            --border-medium: rgba(255, 255, 255, 0.10);
+            --text-primary: #E8EAED;
+            --text-secondary: #9AA0A6;
+            --text-muted: #5F6368;
+            --accent-cool: #80CBC4;
+            --accent-blue: #81D4FA;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ── MAIN LAYOUT ── */
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 100px 24px 40px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* ── HEADLINE SECTION ── */
+        .headline-section {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-out 0.2s both;
+        }
+        .headline-main {
+            font-size: clamp(26px, 4.5vw, 42px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+        .headline-sub {
+            font-size: clamp(14px, 2vw, 17px);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        /* ── CONTENT SECTION ── */
+        .notes-content {
+            width: 100%;
+            max-width: 720px;
+            background: var(--surface-1);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-out 0.3s both;
+        }
+
+        .notes-content h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--accent-cool);
+            margin-top: 0;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .notes-content h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .notes-content p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .notes-content ul {
+            margin-left: 20px;
+            margin-bottom: 24px;
+            color: var(--text-secondary);
+        }
+
+        .notes-content li {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .notes-content strong {
+            color: var(--text-primary);
+        }
+
+        .notes-content .note-box {
+            background: var(--surface-2);
+            border-left: 4px solid var(--accent-blue);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 24px;
+        }
+
+        .notes-content .note-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ── FOOTER ── */
+        .copyright {
+            font-size: 11px;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+            animation: fadeIn 0.8s ease-out 0.4s both;
+            text-align: center;
+        }
+        .footer-sep {
+            margin: 0 8px;
+            opacity: 0.3;
+        }
+        .impressum-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+        .impressum-link:hover {
+            color: var(--text-secondary);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .notes-content {
+                padding: 24px;
+            }
+        }
+    </style>
+<link href="/assets/css/global-header.css" rel="stylesheet"/>
+<meta content="Notas de la versión – OSRTIME" property="og:title"/><meta content="Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR." property="og:description"/><meta content="https://osrtime.com/es/release-notes/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/release-notes/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/release-notes/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/release-notes/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/release-notes/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/release-notes/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/release-notes/" hreflang="x-default" rel="alternate"/></head>
+<body>
+<header class="global-header">
+<div class="global-header-inner">
+<a class="global-logo" href="/es/">
+<img alt="Logo de OSRTIME" src="/assets/img/osrtime.webp"/>
+</a>
+<nav class="global-nav">
+<a class="global-nav-link" href="/es/">Inicio</a>
+<a class="global-nav-link" href="/es/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/es/buecher/die-maschine/">Libros</a>
+<a class="global-nav-link" href="/es/knowledge/">Guía</a>
+<a class="global-nav-link" href="/es/manual/">Manual</a>
+<a class="global-nav-link active" href="/es/release-notes/">Novedades</a>
+<a aria-label="Saltar a la sección de descarga" class="global-nav-link store-link" href="/es/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Descargar</a>
+</nav>
+
+<details class="languages"><summary aria-label="Idioma · Español"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>ES ▾</summary><div><a href="/de/release-notes/" hreflang="de" lang="de">Deutsch</a><a href="/en/release-notes/" hreflang="en" lang="en">English</a><a aria-current="page" href="/es/release-notes/" hreflang="es" lang="es">Español</a><a href="/sr/release-notes/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Abrir menú" class="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button></div>
+<div class="mobile-nav">
+<a class="global-nav-link" href="/es/">Inicio</a>
+<a class="global-nav-link" href="/es/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/es/buecher/die-maschine/">Libros</a>
+<a class="global-nav-link" href="/es/knowledge/">Guía</a>
+<a class="global-nav-link" href="/es/manual/">Manual</a>
+<a class="global-nav-link active" href="/es/release-notes/">Novedades</a>
+<a aria-label="Saltar a la sección de descarga" class="global-nav-link store-link" href="/es/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Descargar</a>
+</div>
+</header>
+<div class="page-wrapper">
+<div class="headline-section">
+<h1 class="headline-main">Novedades</h1>
+<p class="headline-sub">Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR.</p>
+</div>
+<div class="notes-content">
+<h2>1.0.2 — Soporte ampliado para USB 24 bits y formato de audio</h2>
+<p><em>Disponible en <a href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" style="color: var(--accent-cool); text-decoration: none;" target="_blank">Google Play</a>.</em></p>
+<h3>¿Qué cambió?</h3>
+<p>Esta actualización amplía el soporte para grabación en 24 bits para interfaces de audio USB probadas y mejora el monitoreo de nivel de audio y el formato de grabación mostrado en Configuración.</p>
+<p>Algunas interfaces USB exponen el audio a Android a través de un formato de captura de 32 bits. OSRTIME Syncbox TCR ahora puede usar este camino de captura y convertir los muestras a PCM de 24 bits para la grabación.</p>
+<h3>¿Qué corregimos?</h3>
+<ul>
+<li>Ampliación del soporte para grabación en 24 bits para interfaces de audio USB probadas, incluyendo el UMC204HD de Behringer y el UAC-232 de Zoom.</li>
+<li>Corrección de cálculos de nivel de audio cuando se captura audio a través del formato de 32 bits de Android.</li>
+<li>Corrección del formato activo mostrado en Configuración para reflejar el formato de salida del audio utilizado por la aplicación.</li>
+<li>Eliminación del mensaje engañoso "caído a 32 bits" cuando la aplicación está correctamente produciendo PCM de 24 bits.</li>
+<li>Preservación de las garantías de detección existentes de USB y el respaldo a 16 bits cuando Android rechaza un modo de grabación de mayor resolución.</li>
+</ul>
+<h3>Grabado de 24 bits mediante un formato de captura de 32 bits</h3>
+<p>El formato que utiliza Android para capturar audio no siempre coincide con el formato guardado en el grabado.</p>
+<p>En dispositivos compatibles, OSRTIME Syncbox TCR puede capturar muestras de 32 bits enteras e convertirlas a 24 bits PCM. En este caso, las configuraciones muestran correctamente 24 bits como activo. Esto es una conversión planificada de formatos, en lugar de recurrir a un grabado de 32 bits.</p>
+<p>Este camino utiliza PCM entero y no proporciona grabación de 32 bits float.</p>
+<h3>Probado durante este ciclo de desarrollo</h3>
+<p>Pruebas manuales en un Xiaomi Redmi Note 11 incluyeron:</p>
+<ul>
+<li>Behringer UMC204HD</li>
+<li>Zoom UAC-232</li>
+<li>DJI Mic 3</li>
+<li>Adaptadores USB-C a 3,5 mm de audio</li>
+<li>Creative Sound Blaster Play! 3</li>
+<li>Entrada de micrófono de 3,5 mm por cable</li>
+</ul>
+<p>El formato de grabación compatible depende del dispositivo conectado y del formato que ofrece Android. La entrada de 3,5 mm por cable fue probada a 16 bits.</p>
+<p>Pruebas adicionales confirmaron archivos WAV de 24 bits PCM que contienen 1, 2, 3 y 4 canales grabados, coincidiendo con los canales seleccionados. La grabación multicanal sigue siendo una característica existente.</p>
+<h3>Notas de compatibilidad</h3>
+<p>Se ha verificado el soporte para las configuraciones probadas. Esto no garantiza la compatibilidad con 24 bits con cada interfaz de audio USB o dispositivo Android.</p>
+<p>Un archivo de 24 bits describe el formato de muestra digital almacenado. La resolución efectiva y el rango dinámico también dependen del hardware conectado y del camino de audio de Android.</p>
+<p>El registro con 32 bits de flotante no está incluido en esta actualización.</p>
+<h3>Feedback del dispositivo &amp; soporte</h3>
+<p>Gracias a todos los que contribuyeron con pruebas de dispositivo y feedback. Si experimenta comportamiento inesperado, por favor háganos saber en <a href="mailto:support@osrtime.com" style="color: var(--accent-cool); text-decoration: none;">support@osrtime.com</a> cuál dispositivo Android y interfaz de audio utilizó, cuál formato de registro seleccionó y qué sucedió.</p>
+</div>
+<div class="notes-content">
+<h2>1.0.1 — Actualización de Ruteo de Audio &amp; Estabilidad de 24 Bits</h2>
+<h3>¿Qué cambió?</h3>
+<p>Esta actualización se centra principalmente en <strong>dispositivos de audio externos, ruteo de audio USB y estabilidad de registro de 24 bits</strong>.</p>
+<p>Durante la prueba beta, descubrimos que los dispositivos de audio Android pueden reportar soporte para 24 bits de diferentes maneras. Un dispositivo puede parecer soportar audio de 24 bits mientras Android no necesariamente pueda abrir ese formato a través del mismo camino de grabación. Antes, intentar cambiar a 24 bits en tal situación podría dejar al sistema de audio en un estado inestable o hacer que el camino de audio dejara de responder.</p>
+<h3>¿Qué corregimos?</h3>
+<p>OSRTIME Syncbox TCR ahora maneja estas situaciones de manera mucho más segura.</p>
+<ul>
+<li>Mejorada la detección y manejo de dispositivos de audio USB externos.</li>
+<li>Mejorado el switching entre entradas de audio integradas, cableadas y USB.</li>
+<li>Mejorado el manejo de las capacidades de audio de 16 bits y 24 bits.</li>
+<li>Agregada la compatibilidad para grabación de 24 bits en dispositivos USB compatibles.</li>
+<li>Dispositivos que actualmente no pueden iniciar el formato de 24 bits solicitado pueden caer seguramente a 16 bits en lugar de.</li>
+<li>Corregido un problema donde intentar usar una configuración de 24 bits no compatible podría dejar al sistema de audio inactivo.</li>
+<li>Mejorado la estabilidad al conectar, desconectar y seleccionar manualmente dispositivos de audio externos.</li>
+</ul>
+<h3>Sobre el respaldo a 16 bits</h3>
+<div class="note-box">
+<p>Si seleccionas <strong>24-bit</strong> y OSRTIME Syncbox TCR informa que ha retrocedido <strong>16-bit</strong>, esto es un comportamiento de compatibilidad normal y no indica un error o falla.</p>
+<p>Como los dispositivos USB de audio diferentes exponen el audio de 24 bits a Android de manera diferente, el soporte depende tanto del hardware conectado como del formato de audio que Android ofrece a la aplicación. En lugar de forzar una configuración incompatibilidad que podría congelar el sistema de audio, OSRTIME Syncbox TCR ahora se retira de forma segura y sin problemas a un formato de 16 bits funcional.</p>
+</div>
+<p>Continuamos expandiendo la compatibilidad con más implementaciones de audio USB de 24 bits.</p>
+<h3>Probado durante este ciclo de desarrollo</h3>
+<p>Las pruebas incluyeron varias configuraciones de entrada, incluyendo:</p>
+<ul>
+<li>Microfono integrado de Android</li>
+<li>Entrada de micrófono de 3,5 mm por cable</li>
+<li>Adaptadores USB-C a 3,5 mm de audio</li>
+<li>DJI Mic 3</li>
+<li>Creative Sound Blaster Play</li>
+<li>Behringer UMC204HD</li>
+<li>Zoom UAC-232</li>
+</ul>
+<p>El propósito de probar diferentes dispositivos no es solo apoyar productos individuales, sino hacer que el sistema de audio sea más robusto a lo largo de la amplia variedad de hardware de audio USB disponible para Android.</p>
+<h3>La prueba beta continúa</h3>
+<p>OSRTIME Syncbox TCR aún está siendo activamente probado. Si experimenta un comportamiento inesperado, un dispositivo que no funciona correctamente o un flujo de trabajo que podría mejorar, por favor háganos saber.</p>
+<p>La prueba en el mundo real en diferentes dispositivos Android y hardware de audio directamente ayuda a mejorar la compatibilidad y la estabilidad antes de la liberación.</p>
+<p>Gracias a todos los participantes en la beta de OSRTIME Syncbox TCR y a quienes han contribuido con comentarios, pruebas de hardware y informes de errores.</p>
+</div>
+<!-- Footer -->
+<div class="copyright"> © 2026 OSRTIME<span class="footer-sep">•</span>Todos los derechos reservados<span class="footer-sep">•</span><a class="impressum-link" href="/es/privacy/">Privacidad</a><span class="footer-sep">•</span><a class="impressum-link" href="https://mein.online-impressum.de/hardwarestream/" id="impressum-link" rel="noopener noreferrer" target="_blank">Aviso legal</a>
+</div>
+</div>
+<script src="/assets/js/global-header.js"></script>
+</body>
+</html>

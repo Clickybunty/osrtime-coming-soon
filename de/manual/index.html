@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/><script data-route="/manual/" src="/assets/js/language.js"></script>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>OSRTIME Syncbox TCR – Handbuch</title>
+<meta content="Vollständiges Betriebsmanuell für OSRTIME Syncbox TCR. Lernen Sie über Timecodegenerierung, Netzwerk-Sync, LTC, Aufnahme und Audio-Routing." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Orbitron:wght@500;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --page-bg: #0A0A0A;
+            --surface-1: #111111;
+            --surface-2: #1A1A1A;
+            --surface-3: #222222;
+            --text-primary: #FFFFFF;
+            --text-secondary: #A0A0A0;
+            --text-muted: #666666;
+            --border-subtle: #222222;
+            --border-medium: #333333;
+            --accent-cool: #80CBC4;
+            --accent-red: #FF5252;
+            --nav-bg: #0F1113;
+            --nav-selected: #69F0AE;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        .page-wrapper {
+            padding: 48px 24px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .headline-main {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+    </style>
+<link href="/assets/css/global-header.css" rel="stylesheet"/>
+<link href="/assets/css/manual.css" rel="stylesheet"/>
+<meta content="OSRTIME Syncbox TCR – Handbuch" property="og:title"/><meta content="Vollständiges Betriebsmanuell für OSRTIME Syncbox TCR. Lernen Sie über Timecodegenerierung, Netzwerk-Sync, LTC, Aufnahme und Audio-Routing." property="og:description"/><meta content="https://osrtime.com/de/manual/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/de/manual/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/manual/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/manual/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/manual/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/manual/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/manual/" hreflang="x-default" rel="alternate"/></head>
+<body>
+<header class="global-header">
+<div class="global-header-inner">
+<a class="global-logo" href="/de/">
+<img alt="OSRTIME Logo" src="/assets/img/osrtime.webp"/>
+</a>
+<nav class="global-nav">
+<a class="global-nav-link" href="/de/">Startseite</a>
+<a class="global-nav-link" href="/de/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/de/buecher/die-maschine/">Bücher</a>
+<a class="global-nav-link" href="/de/knowledge/">Wissen</a>
+<a class="global-nav-link active" href="/de/manual/">Handbuch</a>
+<a class="global-nav-link" href="/de/release-notes/">Versionen</a>
+<a aria-label="Zur Download-Sektion springen" class="global-nav-link store-link" href="/de/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+</nav>
+
+<details class="languages"><summary aria-label="Sprache · Deutsch"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>DE ▾</summary><div><a aria-current="page" href="/de/manual/" hreflang="de" lang="de">Deutsch</a><a href="/en/manual/" hreflang="en" lang="en">English</a><a href="/es/manual/" hreflang="es" lang="es">Español</a><a href="/sr/manual/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Menü öffnen" class="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button></div>
+<div class="mobile-nav">
+<a class="global-nav-link" href="/de/">Startseite</a>
+<a class="global-nav-link" href="/de/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/de/buecher/die-maschine/">Bücher</a>
+<a class="global-nav-link" href="/de/knowledge/">Wissen</a>
+<a class="global-nav-link active" href="/de/manual/">Handbuch</a>
+<a class="global-nav-link" href="/de/release-notes/">Versionen</a>
+<a aria-label="Zur Download-Sektion springen" class="global-nav-link store-link" href="/de/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+</div>
+</header>
+<div class="page-wrapper" style="padding-top: 100px;">
+<div style="margin-bottom: 56px;">
+<h1 class="headline-main">Benutzerhandbuch</h1>
+<p style="font-size: 18px; color: var(--text-secondary); max-width: 600px;"> Das vollständige Handbuch für OSRTIME Syncbox TCR, deinen professionellen Timecode-Generator und deine Syncbox. </p>
+</div>
+<div class="manual-layout">
+<!-- Sidebar Navigation -->
+<aside class="manual-sidebar">
+<div class="toc-title">Inhaltsverzeichnis</div>
+<ul class="toc-list">
+<li><a href="#getting-started">Starten</a></li>
+<li><a href="#master">Hauptuhr</a></li>
+<li><a href="#control">Control</a></li>
+<li><a href="#routing">Audio &amp; Routing</a></li>
+<li><a href="#recording">Aufnahme</a></li>
+<li><a href="#usb-24bit">24-Bit USB-Einstellung</a></li>
+<li><a href="#network-sync">Netzwerk &amp; Synchronisation</a></li>
+<li><a href="#jam-sync">Jam Sync</a></li>
+<li><a href="#slave-mode">Slave-Modus</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#troubleshooting">Problembehebung</a></li>
+</ul>
+</aside>
+<!-- Content Area -->
+<main class="manual-content">
+<!-- ═══════════════════════════════════════ -->
+<!-- GETTING STARTED                         -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="getting-started">
+<h2>Starten</h2>
+<p>OSRTIME Syncbox TCR verwandelt dein Android-Gerät in einen professionellen Timecode-Generator und Synchronisationsbox für Film, Sendung und Live-Produktion.</p>
+<h3>Installation und Erste Start</h3>
+<p>Nach der Installation von OSRTIME Syncbox TCR auf <a href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" style="color: var(--accent-cool);" target="_blank">Google Play</a> deinem Android-Gerät, starte es, um zu beginnen. Bei der ersten Start ist dir gefragt, die erforderlichen Systemrechte zu gewähren.</p>
+<div class="manual-note">
+<div class="box-title">Wichtige Rechte</div>
+<p><strong>Mikrofon</strong> – Erforderlich für die LTC-Signalübertragung über den Mikrofon des Geräts oder über eine USB-Audio-Interface.<br/>
+<strong>Speicher</strong> – Erforderlich für die BWF-Feldaufnahme in die lokale Speicherung.<br/>
+<strong>Lokales Netzwerk</strong> – Erforderlich für die Wi-Fi-Timecode-Synchronisation zwischen Geräten.</p>
+</div>
+<h3>Das App-Überblick</h3>
+<p>Nach der Genehmigung öffnet sich das App auf der <strong>Master</strong> Seite, die einen laufenden Zeit des Tages (TOD) Timecode zeigt. Die untere Navigationsleiste bietet Zugriff auf alle wichtigen Bereiche des Apps:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Hauptuhr – Standardansicht" loading="lazy" src="/assets/img/manual/master-clock-default.jpg"/>
+</div>
+<div class="screenshot-caption">Hauptseite bei der ersten Start – TOD-Modus, 24 fps</div>
+</div>
+<table class="nav-tabs-table">
+<thead>
+<tr>
+<th>Tab</th>
+<th>Funktion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Master</td>
+<td>Hauptzeitstempel-Anzeige – zeigt den aktiven Generator-Ausgang in einer großen, lesbaren Formatiert.</td>
+</tr>
+<tr>
+<td>Control</td>
+<td>Zentrale Konfiguration – verwalten TOD, benutzerdefiniertes Timer, Jam Sync und Slave-Quellen.</td>
+</tr>
+<tr>
+<td>Routing</td>
+<td>Audioeingangskonfiguration – Mikrofon oder USB-Interface auswählen, Aufnahmekanäle einarmen.</td>
+</tr>
+<tr>
+<td>Record</td>
+<td>BWF-Feldaufnahme – Anzeigen, Verwalten und Exportieren von aufgenommenen Audios mit eingebetteten Timecoden.</td>
+</tr>
+<tr>
+<td>Network</td>
+<td>Wi-Fi-Synchronisation – Geräte entdecken, Timecodeuhren in einer Gruppe synchronisieren.</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>App-Konfiguration – Sprache, Audiovoreinstellungen, Aufnahmeformat, Speicherpfad.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- MASTER CLOCK                            -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="master">
+<h2>Hauptuhr</h2>
+<p>Die Master-Seite ist der primäre Ausgabebereich des Timecode-Engines. Sie zeigt den aktuellen Timecode in einer großen siebenstelligen Formateinheit an, optimiert für Sichtbarkeit auf dunken Sets und bei Entfernung.</p>
+<h3>Anzeigeelemente</h3>
+<p>Die Master-Anzeige besteht aus mehreren Informationsschichten:</p>
+<ul>
+<li><strong>Timecode-Anzeige</strong> – HH:MM:SS:FF in großen grünen Ziffern. Die Bezeichnungen <span class="ui-label">H</span> <span class="ui-label">M</span> <span class="ui-label">S</span> und der Bildfreq-Indikator sind oben angezeigt.</li>
+<li><strong>Datumzeile</strong> – Tag der Woche und Datum unter dem Timecode.</li>
+<li><strong>Moduschip</strong> – Zeigt den aktuellen Quellmodus an: <span class="ui-label">TOD</span>, <span class="ui-label">CUST</span>, <span class="ui-label">JAM</span>, <span class="ui-label">SLV</span>, oder <span class="ui-label amber">WIFI SLV</span>.</li>
+<li><strong>Aktionsschalter</strong> – Vollbildschalter, LTC-Audioausgang (stummschalten/ausmummen), und Aufnahme-Schalter.</li>
+</ul>
+<h3>Zeitquellen</h3>
+<p>Der Timecode-Generator kann in vier verschiedene Modi arbeiten, die jeweils von der <a href="#control" style="color: var(--accent-cool);">Control</a> Seite aus gewählt werden können:</p>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-label">TOD</div>
+<p class="feature-desc">Zeit des Tages — stellt den Timecode aus dem aktuellen Uhrenzeig des Geräts und hält ihn mit dem OSRTIME-Timing-Engine laufend auf. Standardmodus für Zeit des Tages-Workflows.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">Custom</div>
+<p class="feature-desc">Freilaufender Timecode aus einer vom Nutzer definierten Startwert. Unabhängig von der Wanduhrzeit. Nützlich für Probenerfassungen oder benutzerdefinierte Kennzeichnungen.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">JAM</div>
+<p class="feature-desc">Einmaliger Sync von einem externen Quelle (LTC-Eingang oder Wi-Fi-Master). Nach dem Jam-Start lauf der Uhrenzeig unabhängig.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">Slave</div>
+<p class="feature-desc">Kontinuierlich nach einem eingehenden Timecode-Quelle. Die Anzeige folgt der externen Uhr in Echtzeit.</p>
+</div>
+</div>
+<h3>Wi-Fi Slaver-Anzeige</h3>
+<p>Wenn das Gerät als Wi-Fi-Slaver arbeitet, aktualisiert die Master-Anzeige sich auf die remote Quelle:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Master in Wi-Fi-Slaver-Modus" loading="lazy" src="/assets/img/manual/master-wifi-slave.jpg"/>
+</div>
+<div class="screenshot-caption">Master-Anzeige in Wi-Fi-Slaver-Modus — der Moduschip zeigt "WIFI SLV" an</div>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- CONTROL                                 -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="control">
+<h2>Control</h2>
+<p>Die Steuerungssite ist der zentrale Konfigurationsort. Sie bietet direkten Zugriff auf alle Timecode-Quellen, Jam-Status und externe Eingabemonitore.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Steuerungssite Übersicht" loading="lazy" src="/assets/img/manual/control-overview.jpg"/>
+</div>
+<div class="screenshot-caption">Steuerungssite — TOD, eigener Timer und Jam-Status-Sektionen</div>
+</div>
+<h3>TOD-Sektion</h3>
+<p>Zeigt den aktuellen Timecode mit Status (<span class="ui-label green">RUNNING</span>), ausgewählter Frame-Rate und eine Info-Taste für technische Details an. Nutze <span class="ui-label">SET TOD TO NOW</span> um mit dem Geräteklockensynchro zu synchronisieren.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Steuerung – Frame-Rate-Wähler" loading="lazy" src="/assets/img/manual/control-frame-rate-selector.jpg"/>
+</div>
+<div class="screenshot-caption">Frame-Rate-Wähler – Standard- und Hochgeschwindigkeitsoptionen</div>
+</div>
+<h3>Bildwiederholfrequenz</h3>
+<p>Wähle für Time of Day (TOD) im Bildratenmenü die Bildrate aus. Sie bestimmt, wie der laufende TOD-Timecode dargestellt wird.</p>
+<p>Der Custom Timer hat seinen eigenen Frame-Rate-Wähler und kann daher mit dem TOD unterschiedlich schnell laufen.</p>
+<p>Beim Synchronisieren mit einem externen Timecode-Quelle ist eine manuelle Frame-Rate-Wahl normalerweise nicht erforderlich. OSRTIME erkennt den eingehenden Timecode-Format und verwendet die entsprechende Rate für die Synchronisierung.</p>
+<p>Hochgeschwindigkeitsmodi verwenden eine passende LTC-Transportrate, die in Klammern im Wähler angezeigt wird – beispielsweise 50 fps (25LTC) oder 60 fps (30LTC).</p>
+<h3>Custom Timer</h3>
+<p>Ein unabhängiger, frei laufender Timecode-Generator mit eigener Frame-Rate-Wahl. Bietet vordefinierte Buttons für schnelles Startwert:</p>
+<ul>
+<li><span class="ui-label">00:00:00:00</span> — Zurücksetzen auf 00:00</li>
+<li><span class="ui-label">01:00:00:00</span> — Uhr umschalten</li>
+</ul>
+<h3>Jam Status</h3>
+<p>Zeigt den aktuellen Jam Timecode-Wert und seine Quelle an. Wenn kein Jam durchgeführt wurde, wird <span class="ui-label">NO JAM VALUE</span> durch Platzhalterstriche dargestellt.</p>
+<hr class="section-divider"/>
+<h3>Externe Eingabeverbindungen</h3>
+<p>Unter dem Jam Status erscheinen zwei zusätzliche Monitore, wenn externe Quellen verfügbar sind:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Steuerungsebene mit LTC und WiFi-Eingängen" loading="lazy" src="/assets/img/manual/control-jam-sources.jpg"/>
+</div>
+<div class="screenshot-caption">Vollständige Steuerungsaufführung — LTC-Eingabemonitor und WiFi-Eingang sind beide sichtbar</div>
+</div>
+<ul>
+<li><strong>LTC Input Monitor</strong> — Dekodiert linearen Timecode am Audioeingang. Zeigt Signalstatus, erkannte Bildrate, LTC-Kanalwahl und die <span class="ui-label">JAM FROM LTC</span> Taste.</li>
+<li><strong>WiFi Input</strong> — Zeigt den Timecode, der von einem Netzwerk-Master-Gerät empfangen wird. Zeigt die Identität des Masters, die Frame Rate, das Sicherheitsniveau und das Signalalter an. Bietet ein <span class="ui-label">JAM FROM WIFI</span> Taste.</li>
+</ul>
+<h3>Ergebnis der Übernahme</h3>
+<p>Nach dem Ausführen eines Jams (aus LTC oder WiFi) aktualisiert sich die Jam Status-Sektion, um die Operation zu bestätigen:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Steuerung - vom Fernzugriff jammt" loading="lazy" src="/assets/img/manual/control-jammed.jpg"/>
+</div>
+<div class="screenshot-caption">Jam Status nach erfolgreichem WiFi-Jam – zeigt „MASTER / JAMMED FROM REMOTE“</div>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- AUDIO & ROUTING                         -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="routing">
+<h2>Audio &amp; Routing</h2>
+<p>Die Routing-Seite konfiguriert, welcher physische Audioeingang der App verwendet wird, und wie die Kanäle für LTC-Empfang und Audiowiedergabe zugewiesen werden.</p>
+<h3>Buiteneinheit</h3>
+<p>Standardmäßig verwendet die App den integrierten Mikrofon des Geräts im Auto-Modus. Dies kann für das akustische Empfangen von LTC-Signalen von einer nahe gelegenen Quelle verwendet werden. Für einen direkten gewichsten LTC-Zugriff wird ein kompatibler Audioeingang oder ein USB-Audio-Interface verwendet.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Routing - Buiteneinheit" loading="lazy" src="/assets/img/manual/routing-builtin-mic.jpg"/>
+</div>
+<div class="screenshot-caption">Routing-Seite mit Buiteneinheit – 1 Kanal (LTC), Level-Meter aktiv</div>
+</div>
+<h3>USB-Audio-Interface</h3>
+<p>Wenn ein klassenkonformes USB-Audio-Interface angeschlossen wird, werden zusätzliche Kanäle verfügbar. OSRTIME unterstützt bis zu 4 Eingangskanäle gleichzeitig.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Routing - USB 4-Kanal-Interface" loading="lazy" src="/assets/img/manual/routing-usb-4ch.jpg"/>
+</div>
+<div class="screenshot-caption">USB-Interface angeschlossen – 4 Kanäle mit individuellen Level-Meters und Cross-Point-Armierung</div>
+</div>
+<h3>Kanalzuordnung und Aufnahmebereitschaft</h3>
+<p>Die untere Bereich zeigt die verfügbaren Aufnahmekanäle. Jeder Kanal kann individuell eingerichtet (aktiviert) werden für die Aufnahme:</p>
+<ul>
+<li><span class="ui-label green">CH1</span> – Normalerweise zu LTC zugewiesen. Standardmäßig eingerichtet.</li>
+<li><span class="ui-label">CH2</span>, <span class="ui-label">CH3</span>, <span class="ui-label">CH4</span> – Zusätzliche Audiokanäle aus dem USB-Interface. Aktiviere durch das Häkchenklick.</li>
+</ul>
+<div class="manual-tip">
+<div class="box-title">Tipp</div>
+<p>Verwende die <strong>RESCAN AUDIO DEVICES</strong> Schaltfläche nach dem Anschluss oder Abbindung eines USB-Interfaces. Die App wird die verfügbaren Eingänge neu enumerieren und die Kanalliste aktualisieren.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- RECORDING                               -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="recording">
+<h2>Aufnahme</h2>
+<p>Die Aufnahme Seite verwaltet BWF (Broadcast Wave Format) Feldaufnahme mit eingebetteten Timecode Metadaten. Alle Aufnahmen beinhalten präzise Timecode für eine nahtlose Nachbearbeitungssynchronisation.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Aufnahme Seite - Gespeicherte Sitzung" loading="lazy" src="/assets/img/manual/record-saved-session.jpg"/>
+</div>
+<div class="screenshot-caption">Aufnahme Seite mit einer gespeicherten Sitzung – CH1 (LTC) aufgenommen, CH2–CH4 (Audio) verfügbar</div>
+</div>
+<h3>Kanal-Anordnung</h3>
+<p>Jeder eingerichtete Kanal aus der Routing-Konfiguration erscheint als separate Spur-Karte:</p>
+<ul>
+<li><span class="ui-label red">CH1 · LTC</span> — Der primäre Timecode-Spur <span class="ui-label green">AUDIO RECORDED</span> sobald Daten aufgenommen wurden.</li>
+<li><span class="ui-label">CH2–CH4 · Audio</span> — Weitere Audio-Spuren. Jede zeigt die Quelle und den Kanalnummer.</li>
+</ul>
+<p>Die Levelmeters auf jedem Karten zeigen den realen Signalstärke während der Aufnahme.</p>
+<h3>Starten einer Aufnahme</h3>
+<p>Die Aufnahme ist über die <span class="ui-label red">REC</span> Schaltfläche sichtbar auf beiden Hauptseite und dem persistente Header. Du brauchst nicht auf der Aufnahme Seite zu sein, um aufzunehmen oder zu stoppen – es funktioniert von jeder Seite im App.</p>
+<div class="manual-note">
+<div class="box-title">Dateiformat</div>
+<p>Aufnahmen werden als BWF-Dateien mit eingebetteten iXML und bext Metadaten, einschließlich Timecode, Abtastrate und Kanalzuordnung gespeichert. Die Standardabtastrate ist 48.0 kHz, konfigurierbar in <a href="#settings" style="color: var(--accent-cool);">Settings</a>.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- 24-BIT USB SETUP                        -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="usb-24bit">
+<h2>Aufnahme mit USB-Interface bei 24 Bit</h2>
+<p>Das Verbinden eines USB-Audio-Interfaces oder das automatische Auswählen des Interfaces aktiviert nicht automatisch die 24-Bit-Aufnahme. Für eine 24-Bit-Aufnahme muss das Interface explizit ausgewählt und die Bittiefe in den Einstellungen konfiguriert werden.</p>
+<div class="manual-step">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Verbinden ein kompatibles USB-Audio-Interface</h4>
+<p>Vor der Verbindung zeigt die Routing-Seite normalerweise den eingebauten Mikrofon in Auto-Modus.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Routing zeigt Auto-Modus mit integriertem Mikrofon" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-47-47-261.jpg"/>
+</div>
+<div class="screenshot-caption">Vor der Verbindung: Auto-Modus mit integriertem Mikrofon</div>
+</div>
+<p>Nach der Verbindung kann Auto-Modus automatisch zwei Eingangskanäle zeigen. <strong>Dies ist noch keine manuelle Auswahl und bestätigt nicht die 24-Bit-Arbeit.</strong></p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Routing zeigt Auto-Modus mit USB-Schnittstelle und zwei Kanälen" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-47-58-575.jpg"/>
+</div>
+<div class="screenshot-caption">USB angeschlossen in Auto-Modus: Noch nicht manuell ausgewählt</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Routing öffnen</h4>
+<p>Navigieren Sie über die untere Navigationsleiste zur Routing-Seite.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Die USB-Schnittstelle explizit auswählen</h4>
+<p>Öffnen <strong>Physical Input Routing</strong> und die benannte USB-Schnittstelle (z. B. „USB Audio Input – USB-Audio – UAC-232“) statt Auto-Modus explizit auswählen.</p>
+<div class="screenshot-pair">
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Eingabegerätauswahlmenü mit UAC-232 geöffnet" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-04-705.jpg"/>
+</div>
+<div class="screenshot-caption">Eingabomenü geöffnet</div>
+</div>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="UAC-232 manuell ausgewählt mit MANUELLE LOCK" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-13-344.jpg"/>
+</div>
+<div class="screenshot-caption">UAC-232 manuell ausgewählt</div>
+</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">4</div>
+<div class="step-content">
+<h4>Manuelle Verriegelung prüfen</h4>
+<p>Prüfen, ob das Routing-Feld bestätigt ist <strong>MANUAL LOCK</strong> für den ausgewählten Interface.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Routingschirm bestätigt MANUELLE VERRIEGELUNG" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-19-267.jpg"/>
+</div>
+<div class="screenshot-caption">Routingschirm bestätigt mit MANUELLE VERRIEGELUNG</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">5</div>
+<div class="step-content">
+<h4>Bit Tiefe in Einstellungen finden</h4>
+<p>Öffnen <strong>Settings</strong> und in der Aufnahme-Sektion finden. Es kann immer noch "16-bit – Aktiv" (16-bit – Aktiv) zeigen.</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Einstellungen zeigen Bit Tiefe als 16-bit – Aktiv" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-32-209.jpg"/>
+</div>
+<div class="screenshot-caption">Einstellungen zeigen 16-bit – Aktiv</div>
+</div>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">6</div>
+<div class="step-content">
+<h4>Wählen Sie 24-bit</h4>
+<p>Öffnen Sie das Bit Tiefe-Menü und wählen Sie <strong>"24-bit – Unterstützt"</strong> (24-bit – Unterstützt).</p>
+<div class="screenshot-pair">
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="Bit Tiefe-Menü geöffnet zeigt 24-bit – Unterstützt" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-35-727.jpg"/>
+</div>
+<div class="screenshot-caption">Menu zeigt 24-bit – Unterstützt</div>
+</div>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="24-Bit-Option im Dropdown ausgewählt" loading="lazy" src="/assets/img/manual/usb-2026-10-02-16-48-41-487.jpg"/>
+</div>
+<div class="screenshot-caption">24-Bit-Option ausgewählt</div>
+</div>
+</div>
+<p><em>Hinweis: Das Endbild zeigt die Auswahl im Dropdown, was noch keine vollständige Laufzeitbestätigung ist.</em></p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">7</div>
+<div class="step-content">
+<h4>Aktiven Status bestätigen</h4>
+<p>Dropdown schließen und prüfen, ob das ausgewählte Format als <strong>“24-bit – Active”</strong> vor der Aufnahme bestätigt ist.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">8</div>
+<div class="step-content">
+<h4>Kanäle auswählen</h4>
+<p>Zur Routing-Option zurückgehen, die Eingangsniveaus prüfen und die Kanäle auswählen, die aufgenommen werden sollen.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">9</div>
+<div class="step-content">
+<h4>Aufnahme starten</h4>
+<p>Die Aufnahme mit den bestehenden Aufnahmesteuern starten und beenden.</p>
+</div>
+</div>
+<h3>Wichtige Betriebsanmerkungen</h3>
+<ul>
+<li><strong>Unterstützt vs. Aktiv:</strong> „Unterstützt“ bedeutet, dass die Option vom System angeboten wird, während „Aktiv“ die aktuell verwendete Ausgabeformat bestätigt.</li>
+<li><strong>Auto-Modus:</strong> Auto-Modus und Auto-USB-Auswahl sind keine Bestätigung einer aktiven 24-Bit-Aufnahme. Für die oben beschriebene 24-Bit-Workflow muss die Schnittstelle manuell ausgewählt werden.</li>
+<li><strong>16-Bit-Rückgriff:</strong> Wenn Android den angeforderten höheren Auflösungsmodus ablehnt, zeigt die Anwendung den Rückgriff auf 16-Bit an. Prüfe immer den aktiven Format.</li>
+<li><strong>USB-Disconnection:</strong> Wenn du die USB-Schnittstelle disconnectst, wird der audioverarbeitende Pfad beendet. In der getesteten Konfiguration fällt der verbleibende audioeingang auf 16-Bit zurück. Nicht jeder Eingang auf jedem Android-Gerät ist strikt auf 16-Bit begrenzt, aber du musst nach Wiederanschluss manuell die Geräteauswahl und aktives Format prüfen.</li>
+<li><strong>Kanäle:</strong> Die Anzahl der geöffneten Eingangskanäle und die Anzahl der aufgenommenen Kanäle sind getrennt – nur eingerollte Kanäle werden gespeichert. Zwei Eingangskanäle bedeuten nicht automatisch einen fester Link/Recht stereo-Paar (sie sind einfach CH1, CH2 usw.).</li>
+<li><strong>PCM-Format:</strong> Die 24-Bit-Aufnahme über diesen Pfad verwendet Integer PCM. Version 1.0.2 bietet keine 32-Bit-Float-Aufnahme.</li>
+</ul>
+<h3>Problembehebung für 24-Bit-USB-Konfiguration</h3>
+<ul>
+<li><strong>Schnittstelle fehlt:</strong> Prüfe die Verbindung und nutze "Audio-Geräte erneut scannen".</li>
+<li><strong>24-Bit wird nicht angeboten:</strong> Prüfe deine manuelle Geräteauswahl. 24-Bit-Unterstützung hängt von der Audio-Schnittstelle und dem Android-Gerät ab.</li>
+<li><strong>Nur „Unterstützt“ ist angezeigt:</strong> Du musst den 24-Bit-Format auswählen und auf die anschließende Bestätigung des „Aktiven“ Status warten.</li>
+<li><strong>Wahre 16-Bit-Zurückfall:</strong> Wenn Android den 24-Bit-Antrag abrejectiert und zurückfällt, arbeitet fort mit dem bestätigten 16-Bit-Format. OSRTIME Syncbox TCR garantiert nicht die universelle 24-Bit-Kompatibilität für alle Geräte.</li>
+</ul>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- NETWORK & SYNC                          -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="network-sync">
+<h2>Netzwerk &amp; Synchronisation</h2>
+<p>OSRTIME verfügt über ein wireless Synchronisierungsengine, das es ermöglicht, dass mehrere Geräte über Standard-Wi-Fi-Netzwerke einen gemeinsamen Timecode-Clock teilen.</p>
+<h3>Wie es funktioniert</h3>
+<div class="manual-step">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Zu demselben Netzwerk verbinden</h4>
+<p>Stelle sicher, dass alle Geräte auf das gleiche Wi-Fi-Netzwerk oder Mobilfunk-Hotspot sind. Nutze die <strong>HOTSPOT SETTINGS</strong> oder <strong>WI-FI SETTINGS</strong> Tasten auf der Netzwerkseite für schnellen Zugriff auf Systemeinstellungen.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Automatische Erkennung</h4>
+<p>Sobald Geräte ein gemeinsames Netzwerk teilen, erkennen sie sich automatisch. Keine manuelle IP-Konfiguration ist erforderlich. Die Netzwerkseite zeigt alle erkannten Geräte unter <strong>NETWORK DEVICES</strong> mit einem <span class="status-pill synced">Connected</span> Indikator.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Rollen zuweisen</h4>
+<p>Jedes Gerät kann arbeiten <span class="ui-label">MASTER</span> oder <span class="ui-label">SLAVE</span>als. Der Master sendet seine Timecode an alle angeschlossenen Slaves. Wählen Sie die Rolle mit dem Master/Slave-Selector.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">4</div>
+<div class="step-content">
+<h4>Synchronisieren</h4>
+<p>Drücken <span class="ui-label green">SYNC CHAIN</span> um die Synchronisation zu beginnen. Der Status wird durch mehrere Phasen wechseln.</p>
+</div>
+</div>
+<h3>Synchronisationszyklus</h3>
+<p>Eine Synchronisationsoperation verläuft in drei Stufen:</p>
+<div class="screenshot-pair">
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Netzwerk - Vor Synchronisation" loading="lazy" src="/assets/img/manual/network-pre-sync.jpg"/>
+</div>
+<div class="screenshot-caption">Vor Synchronisation – <span class="status-pill drifting">Drifting</span></div>
+</div>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Netzwerk - Synchronisiert" loading="lazy" src="/assets/img/manual/network-synced.jpg"/>
+</div>
+<div class="screenshot-caption">Nach Synchronisation – <span class="status-pill synced">Synced</span></div>
+</div>
+</div>
+<table class="nav-tabs-table">
+<thead>
+<tr>
+<th>Status</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="status-pill drifting">Drifting</span></td>
+<td>Der Geräte ist verbunden, doch die Timecodes divergieren. Eine Synchronisation ist erforderlich.</td>
+</tr>
+<tr>
+<td>COMMITTING</td>
+<td>Die Synchronisation läuft. Der Master sendet seinen Uhrcode an den Slav.</td>
+</tr>
+<tr>
+<td><span class="status-pill synced">Synced</span></td>
+<td>Die Timecodes sind ausgerichtet. Auto-Sync wird periodisch resynchrone, um die Genauigkeit zu wahren.</td>
+</tr>
+</tbody>
+</table>
+<div class="manual-tip">
+<div class="box-title">Auto-Sync</div>
+<p>Wenn aktiviert, resynchrone Auto-Sync regelmäßig (Standard: alle 6 Minuten). Dies stellt sicher, dass lange Sitzungen mit genauen Frame-Alignment bleiben, selbst wenn die Geräte Uhrcodes abdriften.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- JAM SYNC                                -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="jam-sync">
+<h2>Jam Sync</h2>
+<p>Jam Sync übernimmt einmalig die Zeit einer externen Quelle. Im Slave-Modus folgt die Anzeige der Quelle fortlaufend. Nach einem Jam läuft die Uhr mit dem OSRTIME Virtual Precision Oscillator (VPO) selbstständig weiter.</p>
+<h3>Jam Quellen</h3>
+<p>OSRTIME kann von zwei Quellen Jam:</p>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-label">LTC Input</div>
+<p class="feature-desc">Empfängt Lineare Timecode über den Mikrofon-Eingang oder USB-Audio-Interface. Decodiert das Signal, zeigt den Timecode an und ermöglicht eine ein-Tast-Resynchronisation.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">WiFi Network</div>
+<p class="feature-desc">Empfängt den Timecode von einem Netzwerk-Master-Gerät. Zeigt die Master-Identität, die Bildfrequenz, die Zuverlässigkeit und das Signalfrische (Alter).</p>
+</div>
+</div>
+<h3>Jam durchführen</h3>
+<div class="manual-step">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Zum Kontrollcenter navigieren</h4>
+<p>Die Kontrollseite öffnen. Scrollen Sie nach unten, um <strong>LTC INPUT MONITOR</strong> und <strong>WIFI INPUT</strong> Abschnitte zu sehen.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Signal-Lock bestätigen</h4>
+<p>Stellen Sie sicher, dass die Quelle aktiv ist. Für LTC sollte der Monitor den <span class="ui-label green">LOCKED @ 24 FPS</span> (oder Ihren Zielwert) zeigen. Für WiFi sollte der Master-Timecode und die Zuverlässigkeit sichtbar sein.</p>
+</div>
+</div>
+<div class="manual-step">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Klicken Sie auf „JAM VON …“</h4>
+<p>Drücken <span class="ui-label">JAM FROM LTC</span> oder <span class="ui-label">JAM FROM WIFI</span>. Die Jam-Status-Sektion wird sofort aktualisiert und zeigt den kopierten Timecode und seine Quelle an.</p>
+</div>
+</div>
+<h3>LTC-Lock</h3>
+<p>Wenn ein gültiger LTC-Signal empfangen wird, wird der LTC-Eingang-Monitor blau und zeigt den entschlüsselten Timecode mit der erkannten Bildfrequenz:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control - LTC festgelegt auf 24 FPS" loading="lazy" src="/assets/img/manual/control-ltc-locked.jpg"/>
+</div>
+<div class="screenshot-caption">LTC-Eingangsmonitor zeigt „LOCKED @ 24 FPS“ – bereit für Jam</div>
+</div>
+<div class="manual-warning">
+<div class="box-title">LTC-Volumen</div>
+<p>LTC ist ein unkomprimiertes digitales Audiosignal. Trenne vor dem Abhören des LTC-Ausgangs die Kopfhörer oder stelle eine sichere Lautstärke ein. Eine versehentliche Wiedergabe mit hoher Lautstärke kann dein Gehör schädigen.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- SLAVE MODE                              -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="slave-mode">
+<h2>Slave-Modus</h2>
+<p>In Slave-Modus verfolgt das Gerät kontinuierlich einen externen Timecode-Quelle in Echtzeit. Im Gegensatz zu Jam (das einmal kopiert und free-run nutzt), hält Slave-Modus den Anzeigestatus fest an den eingehenden Signal.</p>
+<h3>Slave-Quelle auswählen</h3>
+<p>Beim Wechsel in Slave-Modus erscheint ein Modal, das Sie bitten, die Timecode-Quelle auszuwählen:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME - Slave-Quelle auswählen" loading="lazy" src="/assets/img/manual/slave-source-select.jpg"/>
+</div>
+<div class="screenshot-caption">Slave-Quelle auswählen – zwischen LTC-Eingang und WiFi-Netzwerk wählen</div>
+</div>
+<div class="feature-grid">
+<div class="feature-item">
+<div class="feature-label">LTC Input</div>
+<p class="feature-desc">Verfolgt den Timecode, der aus dem audioeingang decodiert wird. Erfordert einen kontinuierlichen LTC-Signal.</p>
+</div>
+<div class="feature-item">
+<div class="feature-label">WiFi Network</div>
+<p class="feature-desc">Verfolgt den Timecode, der von einem Netzwerk Master ausgestrahlt wird. Erfordert eine aktive Wi-Fi-Verbindung mit einem Master-Gerät.</p>
+</div>
+</div>
+<h3>Aktiver Slave-Status</h3>
+<p>Sobald Slave-Modus aktiv ist, reflektiert die Control-Seite den neuen Status:</p>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Control - Slave-Modus aktiv" loading="lazy" src="/assets/img/manual/slave-mode-active.jpg"/>
+</div>
+<div class="screenshot-caption">Slave-Modus aktiv – Jam Status zeigt „INAKTIV (SLAVE-Modus)“, SLV-Chip hervorgehoben</div>
+</div>
+<p>Der Master-Anzeigebild wird auch seinen Moduschip aktualisieren, um die Slavesource anzuzeigen – beispielsweise <span class="ui-label amber">WIFI SLV</span> für Wi-Fi-Slave-Operation.</p>
+<div class="manual-note">
+<div class="box-title">Jam vs. Slave</div>
+<p><strong>Jam</strong> Kopiert den externen Timecode einmal, dann nutzt Free Run mit dem OSRTIME Virtual Precision Oscillator (VPO). Am besten für batterieeffiziente, lange Dauer-Operationen, bei denen geringe Abweichungen akzeptabel sind.<br/><br/>
+<strong>Slave</strong> Verfolgt kontinuierlich die externe Quelle. Garantiert framegenaue Ausrichtung, benötigt aber eine konstante Verbindung zur Quelle.</p>
+</div>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- SETTINGS                                -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="settings">
+<h2>Settings</h2>
+<p>Die Einstellungenseite bietet globale Konfigurationsoptionen für Sprache, audioverhalten und Aufnahmevorlieben.</p>
+<h3>Sprache</h3>
+<div class="screenshot-figure">
+<div class="screenshot-phone-frame">
+<img alt="OSRTIME Einstellungen - Sprachauswahl" loading="lazy" src="/assets/img/manual/settings-language-selector.jpg"/>
+</div>
+<div class="screenshot-caption">Einstellungen – Auswahl der Schnittstelle</div>
+</div>
+<p>OSRTIME unterstützt die folgenden Schnittstellensprachen:</p>
+<ul>
+<li>System Default</li>
+<li>English</li>
+<li>Deutsch</li>
+<li>Español</li>
+<li>中文（简体）</li>
+<li>العربية</li>
+<li>עברית</li>
+</ul>
+<h3>Audio</h3>
+<ul>
+<li><strong>Auto USB Select</strong> – Wechselt automatisch auf einen USB-Audio-Verbindung, wenn einer angeschlossen ist. Deaktiviere dies, um den integrierten Mikrofon weiterzuverwenden, wenn ein USB-Gerät angeschlossen ist. <em>(Hinweis: Auto USB Select aktiviert nicht 24-Bit-Aufnahme. Du musst das Interface manuell auswählen, um 24-Bit-Workflows zu nutzen.)</em></li>
+</ul>
+<h3>Aufnahme</h3>
+<ul>
+<li><strong>Recording Folder</strong> – Der Speicherort für aufgenommene BWF-Dateien. Tippe <span class="ui-label">CHANGE</span> um einen anderen Ordner auszuwählen.</li>
+<li><strong>Sample Rate</strong> – Standard: 48,0 kHz. Dies ist die standardmäßige Sendungsstundenrate für professionelle Audio.</li>
+<li><strong>Bit Depth</strong> – Konfiguriert die Audioauflösung (16-Bit oder 24-Bit). 24-Bit-Optionen erfordern eine manuelle Auswahl des Interfaces in Routing.</li>
+</ul>
+</section>
+<!-- ═══════════════════════════════════════ -->
+<!-- TROUBLESHOOTING                         -->
+<!-- ═══════════════════════════════════════ -->
+<section class="manual-section" id="troubleshooting">
+<h2>Problembehebung</h2>
+<p>Gemeinsame Lösungen für Sync, Audio, Routing und Timecode-Workflow-Probleme.</p>
+<h3>Kein LTC-Signal erkannt</h3>
+<ul>
+<li>Stelle sicher, dass die Mikrofonberechtigung erteilt wird.</li>
+<li>Prüfe die <a href="#routing" style="color: var(--accent-cool);">Routing</a> Seite – ist das richtige Eingabegerät ausgewählt?</li>
+<li>Prüfen Sie, ob die LTC-Quelle aktiv ist und der Kabelanschluss sicher ist.</li>
+<li>Drücken Sie <strong>RESCAN AUDIO DEVICES</strong> auf der Routing-Seite.</li>
+</ul>
+<h3>Geräte erkennen sich nicht</h3>
+<ul>
+<li>Stellen Sie sicher, dass alle Geräte den gleichen Wi-Fi-Netzwerk oder Hotspot teilen.</li>
+<li>Prüfen Sie, ob die lokale Netzwerkrechte gewährt sind.</li>
+<li>Einige öffentliche oder Firmen-Wi-Fi-Netzwerke blockieren die Kommunikation zwischen Geräten. Verwenden Sie stattdessen einen Mobilhotspot.</li>
+</ul>
+<h3>Sync Status hängt auf „Drifting“</h3>
+<ul>
+<li>Klicken Sie <span class="ui-label green">SYNC CHAIN</span> um die Synchronisation manuell zu initiieren.</li>
+<li>Stellen Sie sicher, dass ein Gerät als <span class="ui-label">MASTER</span> und das andere als <span class="ui-label">SLAVE</span>.</li>
+<li>aktiviert <strong>Auto-Sync</strong> um die kontinuierige Ausrichtung zu gewährleisten.</li>
+</ul>
+<h3>USB-Audio wird nicht erkannt</h3>
+<ul>
+<li>Nur class-compliant (ohne Treiber) USB-Audio-Interfaces werden unterstützt.</li>
+<li>Verwende bei einem USB-C-Port einen USB OTG-Adapter.</li>
+<li>Drücken <strong>RESCAN AUDIO DEVICES</strong> Nach der Verbindung.</li>
+<li>Prüfen <a href="#settings" style="color: var(--accent-cool);">Settings</a> → Auto USB Select ist aktiviert.</li>
+</ul>
+<h3>Aufnahme nicht starten</h3>
+<ul>
+<li>Stelle sicher, dass die Speicherberechtigung erteilt wurde.</li>
+<li>Prüfe, ob der Aufnahmefolder vorhanden ist und ausreichend Speicherplatz vorhanden ist.</li>
+<li>Stelle sicher, dass mindestens ein Kanal eingerichtet ist auf der <a href="#routing" style="color: var(--accent-cool);">Routing</a> Seite.</li>
+</ul>
+<div class="manual-note">
+<div class="box-title">Brauchst Hilfe?</div>
+<p>Für Probleme, die hier nicht abgedeckt sind, kontaktiere unser Supportteam direkt unter <a href="mailto:support@osrtime.com" style="color: var(--accent-cool);">support@osrtime.com</a>.</p>
+</div>
+</section>
+</main>
+</div>
+<div class="copyright" style="text-align: center; font-size: 11px; color: var(--text-muted); border-top: 1px solid var(--border-subtle); padding-top: 24px; margin-top: 40px;"> © 2026 OSRTIME<span style="margin: 0 8px;">·</span>Alle Rechte vorbehalten<span style="margin: 0 8px;">·</span><a href="/de/privacy/" style="color: inherit; text-decoration: none;">Datenschutz</a>
+</div>
+</div>
+<script src="/assets/js/global-header.js"></script>
+<script>
+        // Scroll spy for TOC highlighting
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.manual-section');
+            const navLinks = document.querySelectorAll('.toc-list a');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '-20% 0px -80% 0px',
+                threshold: 0
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => observer.observe(section));
+        });
+    </script>
+</body>
+</html>

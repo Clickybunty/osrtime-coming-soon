@@ -8,6 +8,13 @@ import {
 } from './timecode-math.js';
 
 document.addEventListener('DOMContentLoaded', () => {
+    const language = document.documentElement.lang;
+    const strings = {
+        de:['Stunden (0–23), nach einem Tag wieder 00.', 'Minuten (0–59).','Sekunden (0–59).','Bildnummer in der Sekunde, bei 24 fps von 00 bis 23.', 'Fehler','Minute','Keine Nummer wird übersprungen.', 'Übersprungene Nummern','Folge'],
+        es:['Horas de 0 a 23. Tras un día se vuelve a 00.', 'Minutos de 0 a 59.', 'Segundos de 0 a 59.', 'Fotograma dentro del segundo, de 00 a 23 a 24 fps.', 'Error','Minuto','No se omite ninguna etiqueta.', 'Etiquetas omitidas','Secuencia'],
+        'sr-Cyrl':['Сати од 0 до 23. После једног дана поново 00.', 'Минути од 0 до 59.', 'Секунде од 0 до 59.', 'Број кадра у секунди, од 00 до 23 при 24 fps.', 'Грешка','Минут','Нема прескочених ознака.', 'Прескочене ознаке','Низ'],
+        en:['Hours: Standard 0-23. Rolls over to 00 after a full day.', 'Minutes: Standard 0-59.', 'Seconds: Standard 0-59.', 'Frames: The frame index within the current second. At 24 fps, this counts from 00 to 23.', 'Error','Minute','No labels are skipped.', 'Skipped labels','Sequence']
+    }[language];
     // Basic Routing
     const navItems = document.querySelectorAll('.kc-nav-item');
     const sections = document.querySelectorAll('.kc-section');
@@ -131,7 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const rtFracB = framesToRealtime(framesAtHourTC, rateKey);
             perspB.textContent = `RT ${formatRealTime(rtFracB)}`;
         } catch(e) {
-            perspB.textContent = "Error";
+            perspB.textContent = strings[4];
         }
     }
 
@@ -147,12 +154,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // ── Chapter 1: Timecode Segments ──
     const tcSegments = document.querySelectorAll('.tc-segment');
     const tcSegInfo = document.getElementById('tc-segment-info');
-    const segText = {
-        'hours': 'Hours: Standard 0-23. Rolls over to 00 after a full day.',
-        'minutes': 'Minutes: Standard 0-59.',
-        'seconds': 'Seconds: Standard 0-59.',
-        'frames': 'Frames: The frame index within the current second. At 24 fps, this counts from 00 to 23.'
-    };
+    const [hours,minutes,seconds,frames,error,minute,none,skip,sequence] = strings;
+    const segText = {hours,minutes,seconds,frames};
     tcSegments.forEach(seg => {
         seg.addEventListener('click', () => {
             tcSegments.forEach(s => s.classList.remove('active'));
@@ -172,11 +175,9 @@ document.addEventListener('DOMContentLoaded', () => {
             const mPrev = (min - 1).toString().padStart(2, '0');
             const mCurr = min.toString().padStart(2, '0');
             
-            if (min % 10 === 0) {
-                dfResult.innerHTML = `At minute ${min}, <span style="color:var(--accent-cool)">NO LABELS</span> are skipped.<br><br>Sequence: 00:${mPrev}:59;29 ➔ <span style="color:var(--accent-cool)">00:${mCurr}:00;00</span>`;
-            } else {
-                dfResult.innerHTML = `At minute ${min}, labels <span style="color:var(--accent-red)">;00</span> and <span style="color:var(--accent-red)">;01</span> are skipped.<br><br>Sequence: 00:${mPrev}:59;29 ➔ <span style="color:var(--accent-cool)">00:${mCurr}:00;02</span>`;
-            }
+            const tenth = min % 10 === 0;
+            const explanation = tenth ? none : skip + ' <span style="color:var(--accent-red)">;00, ;01</span>';
+            dfResult.innerHTML = `${minute} ${min} · ${explanation}<br><br>${sequence}: 00:${mPrev}:59;29 ➔ <span style="color:var(--accent-cool)">00:${mCurr}:00;${tenth ? '00' : '02'}</span>`;
         });
     });
 });

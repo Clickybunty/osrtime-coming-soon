@@ -19,45 +19,18 @@
     const caption = dialog.querySelector('#ng-caption');
     const close = dialog.querySelector('.ng-close');
     const arrows = dialog.querySelectorAll('[data-step]');
-    const switches = root.querySelectorAll('.ng-languages button');
+
     const pictures = [...root.querySelectorAll('.ng-picture')];
     const status = root.querySelector('#ng-status');
 
-    function language(lang) {
-        const english = lang === 'en';
-        document.documentElement.lang = lang;
-        document.title = english ? 'Noah Games – 17 games for the whole family | OSRTIME'
-            : 'Noah Games – 17 Spiele für die ganze Familie | OSRTIME';
-        document.querySelector('.mobile-menu-btn').setAttribute('aria-label', english ? 'Menu' : 'Menü');
-        switches.forEach(button => button.setAttribute('aria-pressed', button.lang === lang));
-        document.querySelectorAll('[data-en]').forEach(node => {
-            node.dataset.de ??= node.textContent;
-            node.textContent = english ? node.dataset.en : node.dataset.de;
-        });
-        root.querySelectorAll('[data-alt]').forEach(img => {
-            img.dataset.de ??= img.alt;
-            img.alt = english ? img.dataset.alt : img.dataset.de;
-        });
-        pictures.forEach(button => {
-            const img = button.querySelector('img');
-            button.setAttribute('aria-label', (english ? 'Enlarge image – ' : 'Bild vergrößern – ') + img.alt);
-        });
-        magnify.setAttribute('aria-label', english ? 'Double size' : 'Doppelte Größe');
-        close.setAttribute('aria-label', english ? 'Close' : 'Schließen');
-        arrows[0].setAttribute('aria-label', english ? 'Previous image' : 'Vorheriges Bild');
-        arrows[1].setAttribute('aria-label', english ? 'Next image' : 'Nächstes Bild');
-        root.querySelectorAll('[data-turn]').forEach(button => {
-            const previous = button.dataset.turn === '-1';
-            button.setAttribute('aria-label', arrows[previous ? 0 : 1].getAttribute('aria-label'));
-        });
+    {
+        const lang = document.documentElement.lang;
         const store = NOAH_GAMES_STORE;
         if (store.status === 'released' || store.status === 'pre_registration') {
             const link = document.createElement('a');
             link.href = 'https://play.google.com/store/apps/details?id=' + encodeURIComponent(store.packageName);
             const released = store.status === 'released';
-            link.textContent = released
-                ? (english ? 'View on Google Play' : 'Bei Google Play ansehen')
-                : (english ? 'Pre-register on Google Play' : 'Bei Google Play vorregistrieren');
+            link.textContent = released ? status.dataset.release : status.dataset.register;
             if (released && store.badges[lang]) {
                 const badge = new Image();
                 badge.alt = link.textContent;
@@ -68,9 +41,6 @@
         }
         root.querySelector('.ng-store-copy').replaceChildren(status.firstElementChild.cloneNode(true));
     }
-    switches.forEach(button => button.addEventListener('click', () => language(button.lang)));
-    language(navigator.language.startsWith('de') ? 'de' : 'en');
-
     const tabs = [...root.querySelectorAll('[role=tab]')];
     const panels = [...root.querySelectorAll('.ng-lesson')];
     function selectTopic(active) {
@@ -148,7 +118,7 @@
         const name = button.closest('article, .ng-skill')?.querySelector('h3')?.textContent
             || button.closest('.ng-lesson')?.querySelector('h3')?.textContent;
         caption.textContent = group.length === 1 ? 'Noah Games' :
-            (index + 1) + ' / ' + group.length + ' · ' + (name || (document.documentElement.lang === 'de' ? 'Elternmodus' : 'Parental controls'));
+            (index + 1) + ' / ' + group.length + ' · ' + (button.dataset.group.startsWith('topic-') ? photo.alt : name || dialog.dataset.parents);
     }
     pictures.forEach(button => button.addEventListener('click', () => {
         opener = button;

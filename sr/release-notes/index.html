@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="sr-Cyrl">
+<head>
+<meta charset="utf-8"/><script data-route="/release-notes/" src="/assets/js/language.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Измене – OSRTIME</title>
+<meta content="Новине, исправке и побољшања за OSRTIME Syncbox TCR." name="description"/>
+<meta content="#111214" name="theme-color"/>
+<link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
+<style>
+        /* ═══════════════════════════════════════════════════════
+           OSRTIME – PROFESSIONAL STUDIO DESIGN
+           ═══════════════════════════════════════════════════════ */
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* ── Page Design System ── */
+            --page-bg: #0C0D0F;
+            --surface-1: #141517;
+            --surface-2: #1A1C1F;
+            --surface-3: #222428;
+            --border-subtle: rgba(255, 255, 255, 0.06);
+            --border-medium: rgba(255, 255, 255, 0.10);
+            --text-primary: #E8EAED;
+            --text-secondary: #9AA0A6;
+            --text-muted: #5F6368;
+            --accent-cool: #80CBC4;
+            --accent-blue: #81D4FA;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ── MAIN LAYOUT ── */
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 100px 24px 40px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* ── HEADLINE SECTION ── */
+        .headline-section {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-out 0.2s both;
+        }
+        .headline-main {
+            font-size: clamp(26px, 4.5vw, 42px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+        .headline-sub {
+            font-size: clamp(14px, 2vw, 17px);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        /* ── CONTENT SECTION ── */
+        .notes-content {
+            width: 100%;
+            max-width: 720px;
+            background: var(--surface-1);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-out 0.3s both;
+        }
+
+        .notes-content h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--accent-cool);
+            margin-top: 0;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .notes-content h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .notes-content p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .notes-content ul {
+            margin-left: 20px;
+            margin-bottom: 24px;
+            color: var(--text-secondary);
+        }
+
+        .notes-content li {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .notes-content strong {
+            color: var(--text-primary);
+        }
+
+        .notes-content .note-box {
+            background: var(--surface-2);
+            border-left: 4px solid var(--accent-blue);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 24px;
+        }
+
+        .notes-content .note-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ── FOOTER ── */
+        .copyright {
+            font-size: 11px;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+            animation: fadeIn 0.8s ease-out 0.4s both;
+            text-align: center;
+        }
+        .footer-sep {
+            margin: 0 8px;
+            opacity: 0.3;
+        }
+        .impressum-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+        .impressum-link:hover {
+            color: var(--text-secondary);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .notes-content {
+                padding: 24px;
+            }
+        }
+    </style>
+<link href="/assets/css/global-header.css" rel="stylesheet"/>
+<meta content="Измене – OSRTIME" property="og:title"/><meta content="Новине, исправке и побољшања за OSRTIME Syncbox TCR." property="og:description"/><meta content="https://osrtime.com/sr/release-notes/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/sr/release-notes/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/release-notes/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/release-notes/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/release-notes/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/release-notes/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/release-notes/" hreflang="x-default" rel="alternate"/></head>
+<body>
+<header class="global-header">
+<div class="global-header-inner">
+<a class="global-logo" href="/sr/">
+<img alt="Логотип OSRTIME" src="/assets/img/osrtime.webp"/>
+</a>
+<nav class="global-nav">
+<a class="global-nav-link" href="/sr/">Почетна</a>
+<a class="global-nav-link" href="/sr/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/sr/buecher/die-maschine/">Књиге</a>
+<a class="global-nav-link" href="/sr/knowledge/">Знање</a>
+<a class="global-nav-link" href="/sr/manual/">Упутство</a>
+<a class="global-nav-link active" href="/sr/release-notes/">Измене</a>
+<a aria-label="Пређи на преузимање" class="global-nav-link store-link" href="/sr/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Преузми</a>
+</nav>
+
+<details class="languages"><summary aria-label="Језик · Српски"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>SR ▾</summary><div><a href="/de/release-notes/" hreflang="de" lang="de">Deutsch</a><a href="/en/release-notes/" hreflang="en" lang="en">English</a><a href="/es/release-notes/" hreflang="es" lang="es">Español</a><a aria-current="page" href="/sr/release-notes/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Отвори мени" class="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button></div>
+<div class="mobile-nav">
+<a class="global-nav-link" href="/sr/">Почетна</a>
+<a class="global-nav-link" href="/sr/noah-games/">Noah Games</a>
+<a class="global-nav-link" href="/sr/buecher/die-maschine/">Књиге</a>
+<a class="global-nav-link" href="/sr/knowledge/">Знање</a>
+<a class="global-nav-link" href="/sr/manual/">Упутство</a>
+<a class="global-nav-link active" href="/sr/release-notes/">Измене</a>
+<a aria-label="Пређи на преузимање" class="global-nav-link store-link" href="/sr/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Преузми</a>
+</div>
+</header>
+<div class="page-wrapper">
+<div class="headline-section">
+<h1 class="headline-main">Измене</h1>
+<p class="headline-sub">Новине, исправке и побољшања за OSRTIME Syncbox TCR.</p>
+</div>
+<div class="notes-content">
+<h2>1.0.2 — Шира подршка за 24-битни USB звук и приказ формата</h2>
+<p><em>Доступно на <a href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" style="color: var(--accent-cool); text-decoration: none;" target="_blank">Google Play</a>.</em></p>
+<h3>Шта се променило?</h3>
+<p>Проширена је подршка за 24-битно снимање преко тестираних USB интерфејса и побољшани су надзор нивоа звука и приказ формата у подешавањима.</p>
+<p>Неки USB интерфејси шаљу звук систему Android као 32-битне целобројне узорке. OSRTIME Syncbox TCR сада може да их преузме и претвори у 24-битни PCM за снимање.</p>
+<h3>Исправке</h3>
+<ul>
+<li>Шира подршка за 24 бита на тестираним USB интерфејсима, укључујући Behringer UMC204HD и Zoom UAC-232.</li>
+<li>Исправљен прорачун нивоа при пријему целобројног 32-битног звука преко система Android.</li>
+<li>Подешавања сада приказују излазни формат који апликација користи.</li>
+<li>Уклоњена погрешна порука о повратку на 32 бита при исправном излазу у 24-битном PCM формату.</li>
+<li>Задржане провере при откривању USB уређаја и повратак на 16 бита ако Android одбије већу резолуцију.</li>
+</ul>
+<h3>24-битно снимање преко 32-битног улаза</h3>
+<p>Формат у ком Android прима звук може се разликовати од формата снимка.</p>
+<p>На компатибилним уређајима OSRTIME Syncbox TCR претвара 32-битне целобројне узорке у 24-битни PCM. Подешавања тада исправно приказују активна 24 бита. То је планирана конверзија, без преласка на 32-битно снимање.</p>
+<p>Користи се целобројни PCM без 32-битног снимања са покретним зарезом.</p>
+<h3>Тестирано у овом развојном циклусу</h3>
+<p>Ручно тестирано на телефону Xiaomi Redmi Note 11 уз следећу опрему.</p>
+<ul>
+<li>Behringer UMC204HD</li>
+<li>Zoom UAC-232</li>
+<li>DJI Mic 3</li>
+<li>Адаптери са USB-C на 3,5 мм</li>
+<li>Creative Sound Blaster Play! 3</li>
+<li>Жични микрофонски улаз од 3,5 мм</li>
+</ul>
+<p>Формат зависи од уређаја и онога што Android нуди. Жични улаз од 3,5 мм испитан је на 16 бита.</p>
+<p>Додатне провере потврдиле су 24-битне PCM WAV датотеке са 1, 2, 3 и 4 канала у складу са избором. Вишеканално снимање постојало је и раније.</p>
+<h3>Компатибилност</h3>
+<p>Подршка је потврђена за тестиране поставке. Нема гаранције за 24 бита на сваком USB интерфејсу или Android уређају.</p>
+<p>Ознака 24 бита описује формат сачуваних узорака. Стварна резолуција и динамички опсег зависе и од опреме и звучног пута система Android.</p>
+<p>Ово ажурирање не укључује 32-битно снимање са покретним зарезом.</p>
+<h3>Утисци и подршка</h3>
+<p>Хвала свима који тестирају уређаје и деле искуства. Ако приметите нешто неочекивано, пишите нам на <a href="mailto:support@osrtime.com" style="color: var(--accent-cool); text-decoration: none;">support@osrtime.com</a> и наведите Android уређај, интерфејс, изабрани формат и шта се догодило.</p>
+</div>
+<div class="notes-content">
+<h2>1.0.1 — Усмеравање звука и стабилност при 24 бита</h2>
+<h3>Шта се променило?</h3>
+<p>Ово ажурирање се првенствено односи на <strong>спољне уређаје, усмеравање USB звука и стабилност снимања са 24 бита</strong>.</p>
+<p>Бета тестови су показали да уређаји на различите начине пријављују подршку за 24 бита. Иако уређај наводи подршку, Android понекад не може да отвори формат истим путем. Раније је покушај преласка могао да изазове нестабилност или прекид рада звучног система.</p>
+<h3>Исправке</h3>
+<p>OSRTIME Syncbox TCR сада безбедније обрађује те случајеве.</p>
+<ul>
+<li>Побољшано откривање и коришћење спољних USB аудио-уређаја.</li>
+<li>Лакши прелаз између уграђених, жичних и USB улаза.</li>
+<li>Побољшана обрада могућности за 16 и 24 бита.</li>
+<li>Додато 24-битно снимање на компатибилним USB уређајима.</li>
+<li>Ако тражени 24-битни формат не може да се покрене, уређај може безбедно да се врати на 16 бита.</li>
+<li>Отклоњен проблем због којег је неподржана 24-битна поставка могла блокирати звук.</li>
+<li>Стабилније повезивање, искључивање и ручни избор спољних уређаја.</li>
+</ul>
+<h3>Повратак на 16 бита</h3>
+<div class="note-box">
+<p>Ако изаберете <strong>24-bit</strong> а OSRTIME Syncbox TCR пријави повратак на <strong>16-bit</strong>, то је нормално прилагођавање компатибилности и не указује на пад или квар.</p>
+<p>Подршка зависи од USB опреме и формата које Android нуди апликацији. Да би се избегла блокада због некомпатибилне поставке, OSRTIME Syncbox TCR аутоматски се враћа на исправан 16-битни формат.</p>
+</div>
+<p>Настављамо да ширимо подршку за друге начине рада са 24-битним USB звуком.</p>
+<h3>Тестирано у овом развојном циклусу</h3>
+<p>Тестирано је више улазних поставки, укључујући следеће.</p>
+<ul>
+<li>Уграђени микрофон Android уређаја</li>
+<li>Жични микрофонски улаз од 3,5 мм</li>
+<li>Адаптери са USB-C на 3,5 мм</li>
+<li>DJI Mic 3</li>
+<li>Creative Sound Blaster Play</li>
+<li>Behringer UMC204HD</li>
+<li>Zoom UAC-232</li>
+</ul>
+<p>Тестови служе и подршци појединачних производа и поузданијем раду са разноврсном USB опремом за Android.</p>
+<h3>Бета тестирање се наставља</h3>
+<p>OSRTIME Syncbox TCR је и даље на тестирању. Јавите нам ако приметите неочекивано понашање, проблем са уређајем или могућност за побољшање рада.</p>
+<p>Испробавање различитих Android уређаја и аудио-опреме у пракси помаже да побољшамо компатибилност и стабилност пре објављивања.</p>
+<p>Хвала учесницима бета теста OSRTIME Syncbox TCR на утисцима, тестовима опреме и пријавама грешака.</p>
+</div>
+<!-- Footer -->
+<div class="copyright"> © 2026 OSRTIME<span class="footer-sep">•</span>Сва права задржана<span class="footer-sep">•</span><a class="impressum-link" href="/sr/privacy/">Приватност</a><span class="footer-sep">•</span><a class="impressum-link" href="https://mein.online-impressum.de/hardwarestream/" id="impressum-link" rel="noopener noreferrer" target="_blank">Импресум</a>
+</div>
+</div>
+<script src="/assets/js/global-header.js"></script>
+</body>
+</html>
