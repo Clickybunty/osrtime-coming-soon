@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
             mobileBtn.setAttribute('aria-expanded', String(open));
         };
         setOpen(false);
-        header.addEventListener('keydown', event => {
+        document.addEventListener('keydown', event => {
             if (event.key === 'Escape' && header.classList.contains('menu-open')) {
                 setOpen(false);
                 mobileBtn.focus();
