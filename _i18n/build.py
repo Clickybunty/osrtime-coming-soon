@@ -47,7 +47,10 @@ def generate(p,l):
      u='/'+l+u
     e[key]=u
   if e.has_attr('srcset'):e['srcset']=', '.join(urljoin(route,a.strip()) for a in e['srcset'].split(','))
- if p=='':s.find('script',string=re.compile('redirectNoah')).decompose()
+ if p=='':
+  s.find('script',string=re.compile('redirectNoah')).decompose()
+  for button in s.select('.inline-copy-btn[data-copy-text]'):
+   button['aria-label']=cat['Copy Email Address'][l]+' · '+button['data-copy-text']
  if p in ['','beta']:
   msg=s.select_one('[id$="modal-pre-text"]').get_text().strip()
   subject=cat['OSRTIME iOS Waitlist – Registration Request'][l]
