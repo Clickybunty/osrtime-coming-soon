@@ -21,13 +21,16 @@ def generate(p,l):
  s=read(p,l)
  s.html['lang']=code
  s.select_one('meta[name=viewport]')['content']='width=device-width, initial-scale=1'
+ for link in s.select('link[href*="fonts.googleapis.com"],link[href*="fonts.gstatic.com"]'):link.decompose()
+ if not p.startswith('buecher'):emit(s.head,'<link rel="stylesheet" href="/assets/css/fonts.css">')
  for e in s.select('meta[property^="og:"],meta[name^="twitter:"],link[rel=canonical],.mobile-books,.lang-divider'):e.decompose()
  for e,k,x,en in list(items(s,p)):
   if fixed(x) or (p=='privacy' and l=='de' and e.find_parent(class_='content-section')):continue
   if x=='Datenschutzerklärung':continue
   val=cat[x][l]
+  if x==', or' and l!='en':val=' '+val.lstrip()
   if k in ['alt','aria-label','placeholder','title','content'] and e.has_attr(str(k)):e[k]=val
-  else:k.replace_with((' ' if k[0].isspace() else '')+val+(' ' if k[-1].isspace() else ''))
+  else:k.replace_with((' ' if k[0].isspace() and not val.startswith((')',',','.')) else '')+val+(' ' if k[-1].isspace() else ''))
  for e in s.select('[data-en],[data-alt]'):
   e.attrs.pop('data-en',None);e.attrs.pop('data-alt',None)
  for e in s.find_all(True):
@@ -53,24 +56,47 @@ def generate(p,l):
    x=js.string or ''
    x=re.sub(r'const FULL_TEMPLATE\s*=.*?;',lambda m:'const FULL_TEMPLATE = '+json.dumps(cat['Subject:'][l]+' '+subject+'\r\n\r\n'+msg,ensure_ascii=False)+';',x,flags=re.S)
    js.string=x.replace("'Copied!'",json.dumps(t('Kopiert!','Copied!','¡Copiado!','Копирано!'))).replace("'Select text above'",json.dumps(t('Text oben markieren','Select text above','Selecciona el texto de arriba','Означите текст изнад'))).replace('dayNames[adjustedIdx]',"now.toLocaleDateString(document.documentElement.lang,{weekday:'short'})")
+ if p=='knowledge':
+  for e in s.select('.tc-segment'):
+   e.name='button'
+   e['type']='button'
+  for e in s.select('.calc-col'):
+   e.label['for']=e.select_one('.calc-input')['id']
+  for e in s.select('#tc-segment-info,#df-grid-result'):e['aria-live']='polite'
+  for e in s.select('.math-toggle'):e['aria-expanded']='false'
  if p=='privacy':
   a=s.select_one('#ios-waitlist,#ios-waitlist-de');a['id']='ios-waitlist';a.insert_before(s.new_tag('span',id='ios-waitlist-de'))
-  emit(s.select_one('.content-section'),'<h3>'+label+'</h3><p>'+t('Die manuell gewählte Sprache speichern wir im Browser unter osrtime.language.v1 für spätere Besuche. Zum Löschen die Websitedaten entfernen.','We save your language selection in your browser under osrtime.language.v1 for future visits. Clear site data to remove it.','Guardamos el idioma elegido en tu navegador con la clave osrtime.language.v1 para futuras visitas. Borra los datos del sitio para eliminarlo.','Изабрани језик се за наредне посете чува у прегледачу под кључем osrtime.language.v1. Уклоните га брисањем података сајта.')+'</p>')
+  for heading,paragraph in json.loads(P('privacy.json').read_text(encoding='utf-8'))[l]:
+   for tag,content in [('h3',heading),('p',paragraph)]:
+    node=s.new_tag(tag)
+    node.string=content
+    s.select_one('.content-section').append(node)
  if p.startswith('buecher'):
+  for e in s.select('h1,.subtitle,em'):e['lang']='de'
   s.select_one('#epub-status')['data-live']=t('Kauf und Download über Payhip.','Purchase and download via Payhip.','Compra y descarga en Payhip.','Куповина и преузимање преко Payhip-а.')
   s.select_one('.eyebrow').append(t(' · Deutsch',' · German edition',' · Edición en alemán',' · Издање на немачком'))
  if p=='noah-games':
+  for title in s.select('h3[lang]'):del title['lang']
+  if l!='de':
+   for motif,task in [('l04','word'),('l05','family'),('l07','seek')]:
+    for image in s.select(f'img[src*="/{motif}-"]'):
+     prefix=f'/assets/noah-games/letters/{code}-{task}-'
+     image['src']=prefix+'480.webp'
+     image['srcset']=', '.join(f'{prefix}{w}.webp {w}w' for w in [480,768,1024])
+     image['width']=1024
+     image['height']=600
+     image.find_parent('button')['data-large']=prefix+'1024.webp'
   i=s.select_one('img[src*="/l02-"]');base='/assets/noah-games/initial/'+code+'-'
   i['src']=base+'480.webp';i['srcset']=', '.join(base+str(w)+'.webp '+str(w)+'w' for w in [480,768,1024]);i['width']=1024;i['height']=600
   i.find_parent('button')['data-large']=base+'1024.webp'
-  note=t('Im dokumentierten Android-Release ist Deutsch aktiv.','The English example is under review. Other screens are in German, the only language enabled in the Android release build.','El ejemplo en español está en revisión. Las demás pantallas están en alemán, el único idioma activo en la versión de Android preparada para publicación.','Пример на српском је на провери. Остали снимци су на немачком, једином активном језику у издању за Android.')
+  note=t('Die erste Veröffentlichung von Noah Games ist auf Deutsch vorgesehen. Weitere Sprachfassungen befinden sich in Vorbereitung.','We plan to release Noah Games in German first. More languages are in preparation. The English letter activities are previews. The tracing pair and other game screens are from the German version.','La primera versión de Noah Games está prevista en alemán. Estamos preparando otros idiomas. Los ejemplos de letras en español son un adelanto. Las dos imágenes del trazado y las demás capturas proceden de la versión en alemán.','Прво издање игре Noah Games планирано је на немачком. Припремамо и друге језике. Примери са ћириличким словима приказују верзију у припреми. Два снимка исписивања слова и остали прикази игара су из немачке верзије.')
   emit(s.select_one('#ng-learn p'),'<br><small>'+note+'</small>')
-  for b in s.select('.ng-picture'):b['aria-label']=t('Bild vergrößern','Enlarge image','Ampliar imagen','Увећај слику')+' – '+b.img.get('alt','')
+  for b in s.select('.ng-picture'):b['aria-label']=t('Bild vergrößern','Enlarge image','Ampliar imagen','Увећајте слику')+' – '+b.img.get('alt','')
   for b in s.select('[data-step]'):b['aria-label']=cat['Vorheriges Bild' if b['data-step']=='-1' else 'Nächstes Bild'][l]
-  s.select_one('.ng-close')['aria-label']=t('Schließen','Close','Cerrar','Затвори')
+  s.select_one('.ng-close')['aria-label']=t('Schließen','Close','Cerrar','Затворите')
   s.select_one('.ng-store-copy').append(copy(s.select_one('#ng-status > div')))
   a=s.select_one('#ng-status')
-  a['data-release']=t('Bei Google Play ansehen','View on Google Play','Ver en Google Play','Погледај на Google Play-у')
+  a['data-release']=t('Bei Google Play ansehen','View on Google Play','Ver en Google Play','Погледајте на Google Play-у')
   a['data-register']=t('Bei Google Play vorregistrieren','Pre-register on Google Play','Registro previo en Google Play','Предрегистрација на Google Play-у')
   s.select_one('dialog')['data-parents']=cat['Elternmodus'][l]
  img='/assets/noah-games/branding/noah-512.webp' if p=='noah-games' else '/buecher/die-maschine/cover.jpg' if p.startswith('buecher') else '/assets/img/osrtime_product_hero.png'
@@ -90,7 +116,7 @@ def generate(p,l):
  header=s.select_one('.global-header-inner,.top')
  emit(header,menu+'</div></details>')
  if header.select_one('.mobile-menu-btn'):header.append(header.select_one('.mobile-menu-btn').extract())
- s.head.select_one('meta').insert_after(s.new_tag('script',src='/assets/js/language.js',attrs={'data-route':route}))
+ s.head.select_one('meta').insert_after(s.new_tag('script',src='/assets/js/language.js',attrs={'data-route':route,'data-languages':json.dumps({v[0]:k for k,v in langs.items()})}))
  html='\n'.join(line.rstrip() for line in str(s).splitlines()).rstrip()+'\n'
  for dest in ([path,route] if l==('de' if p in routes[1:3] else 'en') else [path]):
   file=root/dest.strip('/')/'index.html';file.parent.mkdir(exist_ok=True,parents=True);file.write_bytes(html.encode())

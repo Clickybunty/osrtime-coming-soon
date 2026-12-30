@@ -1,0 +1,42 @@
+{
+  "de": [
+    [
+      "Sprachwahl auf dieser Website",
+      "Wenn Sie im Sprachmenü eine Sprache wählen, speichert Ihr Browser den Sprachcode (de, en, es oder sr-Cyrl) lokal unter osrtime.language.v1. So kann die Website Ihre Auswahl bei späteren Besuchen berücksichtigen. Sie können den Eintrag über die Websitedaten im Browser löschen. Ist kein Speicher verfügbar, funktionieren die Sprachlinks weiterhin. Beim nächsten Aufruf ohne Sprachkürzel gilt dann die Browsersprache, sofern sie unterstützt wird, sonst die Standardsprache der Seite."
+    ],
+    [
+      "Hosting und externe Links",
+      "GitHub Pages stellt diese Website bereit. GitHub protokolliert und speichert IP-Adressen zu Sicherheitszwecken. Schriften und Bilder werden mit der Website ausgeliefert. Wenn Sie einem externen Link folgen, stellt Ihr Browser eine Verbindung zum jeweiligen Anbieter her."
+    ]
+  ],
+  "en": [
+    [
+      "Website language",
+      "When you select a language from the menu, your browser saves its code (de, en, es or sr-Cyrl) locally under osrtime.language.v1. This lets the site remember your choice on future visits. Clear the site data in your browser to remove it. If storage is unavailable, the language links still work. On your next visit to an address without a language code, the site uses a supported browser language or the page default."
+    ],
+    [
+      "Hosting and external links",
+      "GitHub Pages hosts this website. GitHub logs and stores IP addresses for security purposes. Fonts and images are served with the site. Following an external link connects your browser to the relevant provider."
+    ]
+  ],
+  "es": [
+    [
+      "Idioma del sitio web",
+      "Cuando eliges un idioma en el menú, tu navegador guarda su código (de, en, es o sr-Cyrl) localmente con la clave osrtime.language.v1 para recordar tu elección en futuras visitas. Para eliminarlo, borra los datos del sitio en el navegador. Si el almacenamiento no está disponible, los enlaces de idioma siguen funcionando. La próxima vez que abras una dirección sin código de idioma, se usará un idioma compatible del navegador o el idioma predeterminado de la página."
+    ],
+    [
+      "Alojamiento y enlaces externos",
+      "Este sitio se aloja en GitHub Pages. GitHub registra y almacena direcciones IP por motivos de seguridad. Las fuentes y las imágenes se sirven desde el propio sitio. Cuando sigues un enlace externo, tu navegador se conecta al proveedor correspondiente."
+    ]
+  ],
+  "sr": [
+    [
+      "Избор језика на сајту",
+      "Када изаберете језик у менију, прегледач локално чува ознаку језика (de, en, es или sr-Cyrl) под кључем osrtime.language.v1. Тако сајт памти ваш избор за наредне посете. Ознаку можете уклонити брисањем података сајта у прегледачу. Ако чување није доступно, везе за избор језика и даље раде. При следећој посети адреси без ознаке језика користи се подржани језик прегледача или подразумевани језик странице."
+    ],
+    [
+      "Хостинг и спољне везе",
+      "Сајт се налази на платформи GitHub Pages. GitHub бележи и чува IP адресе ради безбедности. Фонтови и слике се учитавају са самог сајта. Када отворите спољну везу, прегледач се повезује са одговарајућим пружаоцем услуге."
+    ]
+  ]
+}
