@@ -2,22 +2,22 @@
 
 <html lang="es">
 <head>
-<meta charset="utf-8"/><script data-route="/knowledge/" src="/assets/js/language.js"></script>
+<meta charset="utf-8"/><script data-languages='{"de": "de", "en": "en", "es": "es", "sr-Cyrl": "sr"}' data-route="/knowledge/" src="/assets/js/language.js"></script>
 <title>OSRTIME – Guía del código de tiempo</title>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#111214" name="theme-color"/>
 <link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+
+
+
 <link href="/assets/css/global-header.css" rel="stylesheet"/>
 <link href="/assets/css/knowledge.css" rel="stylesheet"/>
-<meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo." name="description"/><meta content="OSRTIME – Guía del código de tiempo" property="og:title"/><meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo." property="og:description"/><meta content="https://osrtime.com/es/knowledge/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/knowledge/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/knowledge/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/knowledge/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/knowledge/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/knowledge/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/knowledge/" hreflang="x-default" rel="alternate"/></head>
+<link href="/assets/css/fonts.css" rel="stylesheet"/><meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La frecuencia de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están estrechamente relacionados. Cada uno describe algo distinto." name="description"/><meta content="OSRTIME – Guía del código de tiempo" property="og:title"/><meta content="El código de tiempo no es un reloj. Es la dirección de cada fotograma. La frecuencia de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están estrechamente relacionados. Cada uno describe algo distinto." property="og:description"/><meta content="https://osrtime.com/es/knowledge/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/knowledge/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/knowledge/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/knowledge/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/knowledge/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/knowledge/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/knowledge/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header class="global-header">
 <div class="global-header-inner">
 <a class="global-logo" href="/es/">
-<img alt="Logo de OSRTIME" src="/assets/img/osrtime.webp"/>
+<img alt="Logotipo de OSRTIME" src="/assets/img/osrtime.webp"/>
 </a>
 <nav class="global-nav">
 <a class="global-nav-link" href="/es/">Inicio</a>
@@ -44,12 +44,12 @@
 </header>
 <div class="page-wrapper" style="padding-top: 100px;">
 <header class="kc-header">
-<div class="kc-badge">CENTRO DE CONOCIMIENTO</div>
+<div class="kc-badge">GUÍA TÉCNICA</div>
 </header>
 <div class="hero-section">
 <h1 class="hero-title">El código de tiempo no es un reloj.<br/><span>Es la dirección de cada fotograma.</span></h1>
 <div class="hero-tc-display">01:23:45:12</div>
-<p class="hero-sub">La tasa de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están profundamente conectados, pero no son lo mismo.</p>
+<p class="hero-sub">La frecuencia de fotogramas, el número de fotogramas, el código de tiempo y el tiempo real están estrechamente relacionados. Cada uno describe algo distinto.</p>
 </div>
 <!-- Navigation -->
 <nav class="kc-nav">
@@ -60,24 +60,24 @@
 <!-- Sticky Glossary -->
 <div class="glossary-bar">
 <div class="glossary-item">
-<div class="gl-term">Tasa de fotogramas</div>
-<div class="gl-def">La velocidad física de las imágenes (fps).</div>
+<div class="gl-term">Frecuencia de fotogramas</div>
+<div class="gl-def">Número de fotogramas por segundo (fps).</div>
 </div>
 <div class="glossary-item">
 <div class="gl-term">Número de fotogramas</div>
-<div class="gl-def">Número total de fotogramas pasados.</div>
+<div class="gl-def">Total de fotogramas transcurridos.</div>
 </div>
 <div class="glossary-item">
 <div class="gl-term">Código de tiempo</div>
-<div class="gl-def">La dirección/etiqueta asignada a un frame.</div>
+<div class="gl-def">Etiqueta que identifica un fotograma.</div>
 </div>
 <div class="glossary-item">
 <div class="gl-term">Tiempo real</div>
-<div class="gl-def">Tiempo real efectivo transcurrido.</div>
+<div class="gl-def">Tiempo que ha transcurrido según el reloj.</div>
 </div>
 <div class="glossary-item">
 <div class="gl-term">DF / NDF</div>
-<div class="gl-def">Esquemas de numeración de código de tiempo.</div>
+<div class="gl-def">Sistemas de numeración del código de tiempo.</div>
 </div>
 </div>
 <!-- MAIN CONTENT -->
@@ -86,23 +86,23 @@
 <section class="kc-section active" id="learn">
 <div class="module-block" id="mod-1">
 <h2 class="module-title">Código de tiempo en 60 segundos</h2>
-<p class="module-desc">El código de tiempo identifica los frames. No se iguala automáticamente al tiempo real.</p>
+<p class="module-desc">El código de tiempo identifica los fotogramas. No siempre coincide con el tiempo real.</p>
 <div class="module-block" id="mod-1">
 <h2 class="module-title">Código de tiempo en 60 segundos</h2>
-<p class="module-desc">El código de tiempo identifica los frames. No se iguala automáticamente al tiempo real.</p>
+<p class="module-desc">El código de tiempo identifica los fotogramas. No siempre coincide con el tiempo real.</p>
 <div class="tc-interactive-display">
 <div class="tc-segments">
-<div class="tc-segment" data-segment="hours">HH</div><span class="tc-colon">:</span>
-<div class="tc-segment" data-segment="minutes">MM</div><span class="tc-colon">:</span>
-<div class="tc-segment" data-segment="seconds">SS</div><span class="tc-colon">:</span>
-<div class="tc-segment" data-segment="frames">FF</div>
+<button class="tc-segment" data-segment="hours" type="button">HH</button><span class="tc-colon">:</span>
+<button class="tc-segment" data-segment="minutes" type="button">MM</button><span class="tc-colon">:</span>
+<button class="tc-segment" data-segment="seconds" type="button">SS</button><span class="tc-colon">:</span>
+<button class="tc-segment" data-segment="frames" type="button">FF</button>
 </div>
-<div class="tc-segment-info" id="tc-segment-info"> Pulsa un segmento superior para entender qué cuenta. </div>
+<div aria-live="polite" class="tc-segment-info" id="tc-segment-info"> Toca uno de los segmentos de arriba para ver qué cuenta. </div>
 </div>
 </div>
 <div class="module-block" id="mod-2">
-<h2 class="module-title">Tasa de frames ≠ Código de tiempo</h2>
-<p class="module-desc">Un frame existe físicamente. El código de tiempo es solo la dirección escrita en él.</p>
+<h2 class="module-title">Frecuencia de fotogramas ≠ código de tiempo</h2>
+<p class="module-desc">Un fotograma es una imagen. El código de tiempo es la etiqueta que la identifica.</p>
 <div class="layer-viz">
 <div class="layer-row">
 <div class="layer-label">Etiquetas de código de tiempo</div>
@@ -114,7 +114,7 @@
 </div>
 </div>
 <div class="layer-row">
-<div class="layer-label">Frames físicos</div>
+<div class="layer-label">Fotogramas físicos</div>
 <div class="layer-boxes frames">
 <div class="f-box">Fotograma 1</div>
 <div class="f-box">Fotograma 2</div>
@@ -125,10 +125,10 @@
 </div>
 </div>
 <div class="module-block" id="mod-3">
-<h2 class="module-title">¿Por qué existen 23.976 y 29.97?</h2>
-<p class="module-desc">Son restos históricos del cambio a la televisión en color, que funcionan exactamente 1000/1001 más lentos que 24 y 30 fps.</p>
+<h2 class="module-title">¿Por qué existen las frecuencias de 23.976 y 29.97 fps?</h2>
+<p class="module-desc">Se remontan a la transición a la televisión en color. Se obtienen multiplicando 24 y 30 fps, respectivamente, por el factor exacto 1000/1001.</p>
 <div class="math-accordion">
-<button class="math-toggle">Muestra la matemática ↓</button>
+<button aria-expanded="false" class="math-toggle">Ver el cálculo ↓</button>
 <div class="math-content">
 <p>24 fps * (1000 / 1001) = 24000 / 1001 ≈ 23.976 fps</p>
 <p>30 fps * (1000 / 1001) = 30000 / 1001 ≈ 29.97 fps</p>
@@ -136,8 +136,8 @@
 </div>
 </div>
 <div class="module-block" id="mod-4">
-<h2 class="module-title">Tiempo real vs. Tiempo de la cámara</h2>
-<p class="module-desc">Como 29.97 fps es más lento que 30 fps, un código de tiempo que llega a 30 se alejará lentamente del reloj de pared real.</p>
+<h2 class="module-title">Tiempo real y tiempo de la cámara</h2>
+<p class="module-desc">A 29.97 fps se registran algo menos de 30 fotogramas por segundo. Si el código de tiempo cuenta 30 fotogramas por segundo sin omitir números, se va retrasando respecto al reloj.</p>
 <div class="xy-chart">
 <svg class="drift-svg" viewbox="0 0 600 300">
 <!-- axes -->
@@ -150,74 +150,74 @@
 <text fill="#69F0AE" font-size="12" x="490" y="30">Coincidencia perfecta</text>
 <!-- NDF Drift (29.97) -->
 <line stroke="#FF5252" stroke-width="3" x1="60" x2="560" y1="260" y2="70"></line>
-<text fill="#FF5252" font-size="12" text-anchor="end" x="560" y="90">Desfase de 29.97</text>
+<text fill="#FF5252" font-size="12" text-anchor="end" x="560" y="90">Desfase a 29.97 fps</text>
 </svg>
 </div>
 </div>
 <div class="module-block" id="mod-5">
 <h2 class="module-title">Desfase NDF</h2>
-<p class="module-desc">En TC 01:00:00:00, 01:00:03.600 de tiempo real han pasado.</p>
+<p class="module-desc">Cuando el código de tiempo marca 01:00:00:00, han transcurrido 01:00:03.600 de tiempo real.</p>
 <div class="drift-steps">
-<div class="drift-step"><span class="tc">TC 10 Min</span> <span class="rt">+0.6s de tiempo real</span></div>
-<div class="drift-step"><span class="tc">TC 20 Min</span> <span class="rt">+1.2s de tiempo real</span></div>
-<div class="drift-step"><span class="tc">TC 30 Min</span> <span class="rt">+1.8s de tiempo real</span></div>
-<div class="drift-step"><span class="tc">TC 40 Min</span> <span class="rt">+2.4s de tiempo real</span></div>
-<div class="drift-step"><span class="tc">TC 50 Min</span> <span class="rt">+3.0s de tiempo real</span></div>
-<div class="drift-step"><span class="tc">TC 60 Min</span> <span class="rt">+3.6s de tiempo real</span></div>
+<div class="drift-step"><span class="tc">TC 10 min</span> <span class="rt">+0,6 s de tiempo real</span></div>
+<div class="drift-step"><span class="tc">TC 20 min</span> <span class="rt">+1,2 s de tiempo real</span></div>
+<div class="drift-step"><span class="tc">TC 30 min</span> <span class="rt">+1,8 s de tiempo real</span></div>
+<div class="drift-step"><span class="tc">TC 40 min</span> <span class="rt">+2,4 s de tiempo real</span></div>
+<div class="drift-step"><span class="tc">TC 50 min</span> <span class="rt">+3,0 s de tiempo real</span></div>
+<div class="drift-step"><span class="tc">TC 60 min</span> <span class="rt">+3,6 s de tiempo real</span></div>
 </div>
 </div>
 <div class="module-block" id="mod-6">
-<h2 class="module-title">¿Qué hace realmente el Drop-Frame?</h2>
-<p class="module-desc">Drop-Frame cambia las etiquetas—no las imágenes—para mantener el código de tiempo alineado estrechamente con el reloj de pared.</p>
+<h2 class="module-title">¿Cómo funciona la numeración Drop-Frame?</h2>
+<p class="module-desc">Drop-Frame ajusta la numeración para que el código de tiempo se mantenga muy cerca del tiempo real. Las imágenes se conservan intactas.</p>
 <div class="layer-viz df-viz">
 <div class="layer-row">
-<div class="layer-label">Timecode con Drop-Frame</div>
+<div class="layer-label">Código de tiempo Drop-Frame</div>
 <div class="layer-boxes labels">
 <div class="l-box">...59;28</div>
 <div class="l-box">...59;29</div>
-<div class="l-box skip">Saltado ;00</div>
-<div class="l-box skip">Saltado ;01</div>
+<div class="l-box skip">Se omite ;00</div>
+<div class="l-box skip">Se omite ;01</div>
 <div class="l-box">...00;02</div>
 <div class="l-box">...00;03</div>
 </div>
 </div>
 <div class="layer-row">
-<div class="layer-label">Frames físicos</div>
+<div class="layer-label">Fotogramas físicos</div>
 <div class="layer-boxes frames">
-<div class="f-box">Cuadro</div>
-<div class="f-box">Cuadro</div>
-<div class="f-box solid">Cuadro</div>
-<div class="f-box solid">Cuadro</div>
-<div class="f-box">Cuadro</div>
-<div class="f-box">Cuadro</div>
+<div class="f-box">Fotograma</div>
+<div class="f-box">Fotograma</div>
+<div class="f-box solid">Fotograma</div>
+<div class="f-box solid">Fotograma</div>
+<div class="f-box">Fotograma</div>
+<div class="f-box">Fotograma</div>
 </div>
 </div>
 </div>
-<div class="strong-statement">No se eliminan los fotogramas de video.</div>
+<div class="strong-statement">Se conservan todos los fotogramas de vídeo.</div>
 </div>
 <div class="module-block" id="mod-7">
 <h2 class="module-title">Ciclo DF de 10 minutos</h2>
-<p class="module-desc">Para mantener la precisión se omiten las etiquetas ;00 y ;01 al comienzo de cada minuto, salvo cada décimo minuto.</p>
+<p class="module-desc">A 29.97 fps se omiten las etiquetas ;00 y ;01 al inicio de cada minuto, salvo en los minutos múltiplos de diez.</p>
 <div class="df-grid-container">
 <div class="df-grid">
 <!-- 10 minutes -->
-<button class="df-min skip" data-min="1">Min 1<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="2">Min 2<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="3">Min 3<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="4">Min 4<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="5">Min 5<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="6">Min 6<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="7">Min 7<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="8">Min 8<br/><span>(saltar 2)</span></button>
-<button class="df-min skip" data-min="9">Min 9<br/><span>(saltar 2)</span></button>
-<button class="df-min noskip" data-min="10">Min 10<br/><span>(NO SALTO)</span></button>
+<button class="df-min skip" data-min="1">Min 1<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="2">Min 2<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="3">Min 3<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="4">Min 4<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="5">Min 5<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="6">Min 6<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="7">Min 7<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="8">Min 8<br/><span>(se omiten 2)</span></button>
+<button class="df-min skip" data-min="9">Min 9<br/><span>(se omiten 2)</span></button>
+<button class="df-min noskip" data-min="10">Min 10<br/><span>(sin omisiones)</span></button>
 </div>
-<div class="df-grid-result" id="df-grid-result"> Toque el minuto superior para ver la transición del código de tiempo. </div>
+<div aria-live="polite" class="df-grid-result" id="df-grid-result"> Toca un minuto en la fila superior para ver cómo cambia el código de tiempo. </div>
 </div>
 </div>
 <div class="module-block" id="mod-8">
-<h2 class="module-title">NDF vs. DF</h2>
-<p class="module-desc">Mismo número de marcas. Diferente numeración.</p>
+<h2 class="module-title">NDF y DF</h2>
+<p class="module-desc">Los mismos fotogramas con distinta numeración.</p>
 <div class="compare-viz">
 <div class="comp-col">
 <div class="comp-title">Numeración NDF</div>
@@ -227,7 +227,7 @@
 <div class="l-box">00:01:00:02</div>
 </div>
 <div class="comp-col center">
-<div class="comp-title">Frames físicos</div>
+<div class="comp-title">Fotogramas físicos</div>
 <div class="f-box">Marca N</div>
 <div class="f-box solid">Marca N+1</div>
 <div class="f-box solid">Marca N+2</div>
@@ -236,8 +236,8 @@
 <div class="comp-col">
 <div class="comp-title">Numeración DF</div>
 <div class="l-box">00:00:59;29</div>
-<div class="l-box skip">Saltada</div>
-<div class="l-box skip">Saltada</div>
+<div class="l-box skip">Omitida</div>
+<div class="l-box skip">Omitida</div>
 <div class="l-box">00:01:00;02</div>
 </div>
 </div>
@@ -256,7 +256,7 @@
 <div class="calc-container">
 <div class="calc-grid">
 <div class="calc-col">
-<label>Tasa de fotogramas</label>
+<label for="calc-rate">Frecuencia de fotogramas</label>
 <select class="calc-input" id="calc-rate">
 <option value="23.976">23.976</option>
 <option selected="" value="24">24</option>
@@ -266,26 +266,26 @@
 </select>
 </div>
 <div class="calc-col">
-<label>Código de tiempo</label>
+<label for="calc-tc">Código de tiempo</label>
 <input class="calc-input tc-font" id="calc-tc" type="text" value="01:00:00:00"/>
 </div>
 <div class="calc-col">
-<label>Tiempo real</label>
+<label for="calc-rt">Tiempo real</label>
 <input class="calc-input tc-font" id="calc-rt" type="text" value="01:00:00.000"/>
 </div>
 <div class="calc-col">
-<label>Número de fotogramas</label>
+<label for="calc-fc">Número de fotogramas</label>
 <input class="calc-input tc-font" id="calc-fc" type="text" value="86400"/>
 </div>
 </div>
 <div class="calc-perspectives">
 <div class="perspective-box">
-<div class="persp-title">Después de exactamente 1 hora de tiempo real</div>
+<div class="persp-title">Tras una hora exacta de tiempo real</div>
 <div class="persp-desc">¿Qué muestra la cámara?</div>
 <div class="persp-val" id="persp-a-result">--</div>
 </div>
 <div class="perspective-box">
-<div class="persp-title">A las 1 hora de código de tiempo</div>
+<div class="persp-title">Cuando el código de tiempo marca una hora</div>
 <div class="persp-desc">¿Cuánto tiempo real ha pasado?</div>
 <div class="persp-val" id="persp-b-result">--</div>
 </div>
@@ -296,47 +296,47 @@
 <!-- PRODUCT MODULE -->
 <section class="product-section" id="product">
 <div class="product-copy">
-<div class="product-eyebrow">DE TEORÍA A EL MUNDO REAL</div>
-<h2 class="product-headline">Conoce a OSRTIME Syncbox TCR</h2>
-<p class="product-desc">Has visto cómo funciona el código de tiempo.<br/>Ahora lleva a un flujo de producción real — directamente en Android.</p>
+<div class="product-eyebrow">DE LA TEORÍA A LA PRÁCTICA</div>
+<h2 class="product-headline">Descubre OSRTIME Syncbox TCR</h2>
+<p class="product-desc">Has visto cómo funciona el código de tiempo.<br/>Ahora puedes usarlo en tus producciones directamente desde Android.</p>
 <div class="product-ctas">
-<a aria-label="Descarga OSRTIME Syncbox TCR en Google Play" class="product-cta primary" href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z" fill="#4285F4"></path><path d="M17.556 8.236l-3.764 3.764 3.764 3.764 4.243-2.404c.48-.272.48-.936 0-1.208l-4.243-2.404-.466.488h.466z" fill="#FBBC04"></path><path d="M3.609 22.186a.996.996 0 0 0 .391.194l9.792-5.556-3.764-3.764L3.61 22.186z" fill="#EA4335"></path><path d="M13.792 5.176L4 1.62a.996.996 0 0 0-.391.194L10.028 12l3.764-3.764v-3.06z" fill="#34A853"></path></svg>Descárgalo en Google Play</a>
-<a class="product-cta secondary" href="/es/manual/">Explora la App</a>
+<a aria-label="Descarga OSRTIME Syncbox TCR en Google Play" class="product-cta primary" href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z" fill="#4285F4"></path><path d="M17.556 8.236l-3.764 3.764 3.764 3.764 4.243-2.404c.48-.272.48-.936 0-1.208l-4.243-2.404-.466.488h.466z" fill="#FBBC04"></path><path d="M3.609 22.186a.996.996 0 0 0 .391.194l9.792-5.556-3.764-3.764L3.61 22.186z" fill="#EA4335"></path><path d="M13.792 5.176L4 1.62a.996.996 0 0 0-.391.194L10.028 12l3.764-3.764v-3.06z" fill="#34A853"></path></svg>Descarga la app en Google Play</a>
+<a class="product-cta secondary" href="/es/manual/">Explora la app</a>
 </div>
 </div>
 <div class="product-visual">
-<div class="product-phone-showcase"><div class="product-phone-frame"><img alt="OSRTIME Syncbox TCR en Android mostrando el generador de código de tiempo del reloj maestro a 24 fps" height="2400" loading="lazy" src="/assets/img/manual/master-clock-default.jpg" width="1080"/></div><div class="product-phone-frame secondary-phone"><img alt="OSRTIME Syncbox TCR en Android mostrando la página de control con el bloqueo de LTC y entrada de sincronización por Wi-Fi" height="2400" loading="lazy" src="/assets/img/manual/control-ltc-locked.jpg" width="1080"/></div></div>
+<div class="product-phone-showcase"><div class="product-phone-frame"><img alt="Generador de código de tiempo del reloj maestro a 24 fps en OSRTIME Syncbox TCR para Android" height="2400" loading="lazy" src="/assets/img/manual/master-clock-default.jpg" width="1080"/></div><div class="product-phone-frame secondary-phone"><img alt="Pantalla Control de OSRTIME Syncbox TCR para Android con la señal LTC sincronizada y la entrada de sincronización por Wi-Fi" height="2400" loading="lazy" src="/assets/img/manual/control-ltc-locked.jpg" width="1080"/></div></div>
 </div>
 </section>
 <!-- REFERENCE SECTION -->
 <section class="kc-section" id="reference">
 <div class="module-block">
-<h2 class="module-title">Esquina SMPTE</h2>
-<p class="module-desc">Referencia técnica profunda para estándares y casos extremos.</p>
+<h2 class="module-title">Normas SMPTE</h2>
+<p class="module-desc">Referencia técnica detallada sobre las normas y los casos especiales.</p>
 <div class="reference-grid">
 <div class="ref-card">
 <h3 class="ref-title">SMPTE ST 12-1</h3>
-<p class="ref-text">El estándar fundamental que define el tiempo y el código de control. Especifica la estructura de 80 bits utilizada para direccionar los fotogramas de video, asegurando una intercambiable consistentes entre equipos de difusión y producción.</p>
+<p class="ref-text">Es la norma básica que define el código de tiempo y de control. Especifica la estructura de 80 bits que identifica cada fotograma de vídeo y permite intercambiar esos datos entre equipos de producción y emisión.</p>
 </div>
 <div class="ref-card">
-<h3 class="ref-title">LTC (Tiempo lineal)</h3>
-<p class="ref-text">El código de tiempo se transmite como señal de audio con codificación Manchester bifase. Al ser audible, puede grabarse en pistas de audio normales para sincronizar equipos de audio y vídeo.</p>
+<h3 class="ref-title">LTC (código de tiempo lineal)</h3>
+<p class="ref-text">El código de tiempo se transmite mediante una señal de audio con codificación bifase de marca. Puede grabarse en una pista de audio convencional para sincronizar equipos de audio y vídeo.</p>
 </div>
 <div class="ref-card">
-<h3 class="ref-title">Etiqueta de Código de Tiempo vs. Reloj</h3>
-<p class="ref-text">Un código de tiempo es puramente una dirección asignada a un fotograma. Incluso si parece un reloj (HH:MM:SS:FF), no mide el tiempo transcurrido, y tasas estándar como 29.97 inevitablemente se desviarán de un reloj de pared real.</p>
+<h3 class="ref-title">El código de tiempo y el reloj</h3>
+<p class="ref-text">El código de tiempo identifica un fotograma. Aunque su formato (HH:MM:SS:FF) recuerda al de un reloj, no mide directamente el tiempo transcurrido. A 29.97 fps, por ejemplo, la numeración NDF se desfasa respecto al reloj.</p>
 </div>
 <div class="ref-card">
-<h3 class="ref-title">Bits de Usuario</h3>
+<h3 class="ref-title">Bits de usuario</h3>
 <p class="ref-text">De los 80 bits de la palabra de código de tiempo, 32 se reservan para datos de usuario como la fecha (YY:MM:DD), el número de rollo o los metadatos de producción.</p>
 </div>
 <div class="ref-card">
-<h3 class="ref-title">Wrap de 24 horas</h3>
-<p class="ref-text">Por estándar, el código de tiempo vuelve a empezar en 00:00:00:00 después de 23:59:59:XX. Algunos sistemas de grabación continuos utilizan la fecha en los Bits de Usuario para diferenciar días, ya que el contador principal se reinicia.</p>
+<h3 class="ref-title">Reinicio cada 24 horas</h3>
+<p class="ref-text">Según la norma, después de 23:59:59:XX el código de tiempo vuelve a 00:00:00:00. Algunos sistemas de grabación continua guardan la fecha en los bits de usuario para distinguir los días tras el reinicio del contador.</p>
 </div>
 <div class="ref-card">
-<h3 class="ref-title">Alta Tasa de Fotogramas (HFR)</h3>
-<p class="ref-text">Tasas como 50, 59.94 y 60 fps. Históricamente, el código de tiempo fue diseñado para máximo 30 fps. Los sistemas HFR cuentan los fotogramas hasta 59, o transmiten un código de tiempo de 30 fps mientras agregan una bandera para indicar el fotograma específico, aunque las extensiones modernas formalmente respaldan tasas más altas.</p>
+<h3 class="ref-title">Alta frecuencia de fotogramas (HFR)</h3>
+<p class="ref-text">Incluye frecuencias como 50, 59.94 y 60 fps. El código de tiempo se diseñó originalmente para un máximo de 30 fps. A 60 fps, por ejemplo, algunos sistemas numeran los fotogramas del 00 al 59 y otros transmiten un código de 30 fps con un indicador que identifica cada fotograma del par. Las extensiones modernas de la norma admiten frecuencias más altas.</p>
 </div>
 </div>
 </div>

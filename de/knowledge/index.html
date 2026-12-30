@@ -2,22 +2,22 @@
 
 <html lang="de">
 <head>
-<meta charset="utf-8"/><script data-route="/knowledge/" src="/assets/js/language.js"></script>
+<meta charset="utf-8"/><script data-languages='{"de": "de", "en": "en", "es": "es", "sr-Cyrl": "sr"}' data-route="/knowledge/" src="/assets/js/language.js"></script>
 <title>OSRTIME – Timecode verstehen</title>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#111214" name="theme-color"/>
 <link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+
+
+
 <link href="/assets/css/global-header.css" rel="stylesheet"/>
 <link href="/assets/css/knowledge.css" rel="stylesheet"/>
-<meta content="Timecode ist keine Uhr. Er gibt jedem Bild eine Adresse. Bildrate, Bildanzahl, Timecode und Echtzeit hängen eng zusammen und bezeichnen unterschiedliche Größen." name="description"/><meta content="OSRTIME – Timecode verstehen" property="og:title"/><meta content="Timecode ist keine Uhr. Er gibt jedem Bild eine Adresse. Bildrate, Bildanzahl, Timecode und Echtzeit hängen eng zusammen und bezeichnen unterschiedliche Größen." property="og:description"/><meta content="https://osrtime.com/de/knowledge/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/de/knowledge/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/knowledge/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/knowledge/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/knowledge/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/knowledge/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/knowledge/" hreflang="x-default" rel="alternate"/></head>
+<link href="/assets/css/fonts.css" rel="stylesheet"/><meta content="Timecode ist keine Uhr. Er gibt jedem Bild eine Adresse. Bildrate, Bildanzahl, Timecode und verstrichene Zeit hängen eng zusammen. Jede dieser Größen sagt dir etwas anderes." name="description"/><meta content="OSRTIME – Timecode verstehen" property="og:title"/><meta content="Timecode ist keine Uhr. Er gibt jedem Bild eine Adresse. Bildrate, Bildanzahl, Timecode und verstrichene Zeit hängen eng zusammen. Jede dieser Größen sagt dir etwas anderes." property="og:description"/><meta content="https://osrtime.com/de/knowledge/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/de/knowledge/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/knowledge/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/knowledge/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/knowledge/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/knowledge/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/knowledge/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header class="global-header">
 <div class="global-header-inner">
 <a class="global-logo" href="/de/">
-<img alt="OSRTIME Logo" src="/assets/img/osrtime.webp"/>
+<img alt="OSRTIME-Logo" src="/assets/img/osrtime.webp"/>
 </a>
 <nav class="global-nav">
 <a class="global-nav-link" href="/de/">Startseite</a>
@@ -25,8 +25,8 @@
 <a class="global-nav-link" href="/de/buecher/die-maschine/">Bücher</a>
 <a class="global-nav-link active" href="/de/knowledge/">Wissen</a>
 <a class="global-nav-link" href="/de/manual/">Handbuch</a>
-<a class="global-nav-link" href="/de/release-notes/">Versionen</a>
-<a aria-label="Zur Download-Sektion springen" class="global-nav-link store-link" href="/de/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+<a class="global-nav-link" href="/de/release-notes/">Versionshinweise</a>
+<a aria-label="Zum Download springen" class="global-nav-link store-link" href="/de/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
 </nav>
 
 <details class="languages"><summary aria-label="Sprache · Deutsch"><svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse><path d="M2 12h20"></path></svg>DE ▾</summary><div><a aria-current="page" href="/de/knowledge/" hreflang="de" lang="de">Deutsch</a><a href="/en/knowledge/" hreflang="en" lang="en">English</a><a href="/es/knowledge/" hreflang="es" lang="es">Español</a><a href="/sr/knowledge/" hreflang="sr-Cyrl" lang="sr-Cyrl">Српски</a></div></details><button aria-label="Menü öffnen" class="mobile-menu-btn">
@@ -38,8 +38,8 @@
 <a class="global-nav-link" href="/de/buecher/die-maschine/">Bücher</a>
 <a class="global-nav-link active" href="/de/knowledge/">Wissen</a>
 <a class="global-nav-link" href="/de/manual/">Handbuch</a>
-<a class="global-nav-link" href="/de/release-notes/">Versionen</a>
-<a aria-label="Zur Download-Sektion springen" class="global-nav-link store-link" href="/de/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
+<a class="global-nav-link" href="/de/release-notes/">Versionshinweise</a>
+<a aria-label="Zum Download springen" class="global-nav-link store-link" href="/de/#download"><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download</a>
 </div>
 </header>
 <div class="page-wrapper" style="padding-top: 100px;">
@@ -49,7 +49,7 @@
 <div class="hero-section">
 <h1 class="hero-title">Timecode ist keine Uhr.<br/><span>Er gibt jedem Bild eine Adresse.</span></h1>
 <div class="hero-tc-display">01:23:45:12</div>
-<p class="hero-sub">Bildrate, Bildanzahl, Timecode und Echtzeit hängen eng zusammen und bezeichnen unterschiedliche Größen.</p>
+<p class="hero-sub">Bildrate, Bildanzahl, Timecode und verstrichene Zeit hängen eng zusammen. Jede dieser Größen sagt dir etwas anderes.</p>
 </div>
 <!-- Navigation -->
 <nav class="kc-nav">
@@ -65,7 +65,7 @@
 </div>
 <div class="glossary-item">
 <div class="gl-term">Bildanzahl</div>
-<div class="gl-def">Gesamtzahl der vergangenen Bilder.</div>
+<div class="gl-def">Wie viele Bilder bisher gezählt wurden.</div>
 </div>
 <div class="glossary-item">
 <div class="gl-term">Timecode</div>
@@ -92,12 +92,12 @@
 <p class="module-desc">Timecode identifiziert einzelne Bilder. Er entspricht nicht automatisch der Uhrzeit.</p>
 <div class="tc-interactive-display">
 <div class="tc-segments">
-<div class="tc-segment" data-segment="hours">HH</div><span class="tc-colon">:</span>
-<div class="tc-segment" data-segment="minutes">MM</div><span class="tc-colon">:</span>
-<div class="tc-segment" data-segment="seconds">SS</div><span class="tc-colon">:</span>
-<div class="tc-segment" data-segment="frames">FF</div>
+<button class="tc-segment" data-segment="hours" type="button">HH</button><span class="tc-colon">:</span>
+<button class="tc-segment" data-segment="minutes" type="button">MM</button><span class="tc-colon">:</span>
+<button class="tc-segment" data-segment="seconds" type="button">SS</button><span class="tc-colon">:</span>
+<button class="tc-segment" data-segment="frames" type="button">FF</button>
 </div>
-<div class="tc-segment-info" id="tc-segment-info"> Wähle oben einen Abschnitt, um zu erfahren, was er zählt. </div>
+<div aria-live="polite" class="tc-segment-info" id="tc-segment-info"> Wähle oben einen Teil der Anzeige aus, um zu erfahren, was er zählt. </div>
 </div>
 </div>
 <div class="module-block" id="mod-2">
@@ -125,19 +125,19 @@
 </div>
 </div>
 <div class="module-block" id="mod-3">
-<h2 class="module-title">Warum es 23.976 und 29.97 gibt</h2>
-<p class="module-desc">Beim Übergang zum Farbfernsehen wurden die Bildraten von 24 und 30 fps mit dem Faktor 1000/1001 multipliziert.</p>
+<h2 class="module-title">Warum es 23,976 und 29,97 fps gibt</h2>
+<p class="module-desc">Diese Bildraten gehen auf die Einführung des Farbfernsehens zurück. Du erhältst sie, indem du 24 oder 30 fps mit 1000/1001 multiplizierst.</p>
 <div class="math-accordion">
-<button class="math-toggle">Rechenweg anzeigen ↓</button>
+<button aria-expanded="false" class="math-toggle">Rechenweg anzeigen ↓</button>
 <div class="math-content">
-<p>24 fps * (1000 / 1001) = 24000 / 1001 ≈ 23.976 fps</p>
-<p>30 fps * (1000 / 1001) = 30000 / 1001 ≈ 29.97 fps</p>
+<p>24 fps × (1000 / 1001) = 24000 / 1001 ≈ 23,976 fps</p>
+<p>30 fps × (1000 / 1001) = 30000 / 1001 ≈ 29,97 fps</p>
 </div>
 </div>
 </div>
 <div class="module-block" id="mod-4">
 <h2 class="module-title">Echtzeit und Kamerazeit</h2>
-<p class="module-desc">Bei 29.97 fps nimmt die Kamera etwas weniger als 30 Bilder pro Sekunde auf. Zählt der Timecode mit 30 Bildern pro Sekunde, bleibt er allmählich hinter der Uhr zurück.</p>
+<p class="module-desc">Bei 29,97 fps nimmt die Kamera knapp 30 Bilder pro Sekunde auf. Non-Drop-Frame-Timecode zählt 30 Bilder pro Timecode-Sekunde und bleibt so allmählich hinter der Uhr zurück.</p>
 <div class="xy-chart">
 <svg class="drift-svg" viewbox="0 0 600 300">
 <!-- axes -->
@@ -150,13 +150,13 @@
 <text fill="#69F0AE" font-size="12" x="490" y="30">Deckungsgleich</text>
 <!-- NDF Drift (29.97) -->
 <line stroke="#FF5252" stroke-width="3" x1="60" x2="560" y1="260" y2="70"></line>
-<text fill="#FF5252" font-size="12" text-anchor="end" x="560" y="90">Drift bei 29.97</text>
+<text fill="#FF5252" font-size="12" text-anchor="end" x="560" y="90">Drift bei 29,97 fps</text>
 </svg>
 </div>
 </div>
 <div class="module-block" id="mod-5">
 <h2 class="module-title">NDF-Drift</h2>
-<p class="module-desc">Beim Timecode 01:00:00:00 sind in Echtzeit 01:00:03.600 vergangen.</p>
+<p class="module-desc">Wenn der Timecode 01:00:00:00 erreicht, sind tatsächlich 01:00:03,600 vergangen.</p>
 <div class="drift-steps">
 <div class="drift-step"><span class="tc">TC 10 Min</span> <span class="rt">+0,6 s Echtzeit</span></div>
 <div class="drift-step"><span class="tc">TC 20 Min</span> <span class="rt">+1,2 s Echtzeit</span></div>
@@ -197,7 +197,7 @@
 </div>
 <div class="module-block" id="mod-7">
 <h2 class="module-title">Der Zehn-Minuten-Zyklus bei DF</h2>
-<p class="module-desc">Die Nummern ;00 und ;01 werden zu Beginn jeder Minute außer jeder zehnten übersprungen.</p>
+<p class="module-desc">Bei 29,97 fps überspringt der Drop-Frame-Timecode zu Beginn jeder Minute die Nummern ;00 und ;01. Jede zehnte Minute ist davon ausgenommen.</p>
 <div class="df-grid-container">
 <div class="df-grid">
 <!-- 10 minutes -->
@@ -212,7 +212,7 @@
 <button class="df-min skip" data-min="9">Min 9<br/><span>(2 auslassen)</span></button>
 <button class="df-min noskip" data-min="10">Min 10<br/><span>(alle zählen)</span></button>
 </div>
-<div class="df-grid-result" id="df-grid-result"> Wähle oben eine Minute, um den Übergang zu sehen. </div>
+<div aria-live="polite" class="df-grid-result" id="df-grid-result"> Wähle oben eine Minute, um den Übergang zu sehen. </div>
 </div>
 </div>
 <div class="module-block" id="mod-8">
@@ -244,7 +244,7 @@
 </div>
 <div class="module-block" id="mod-9">
 <h2 class="module-title">Timecode in der Praxis</h2>
-<p class="module-desc">Deine Kamera schreibt den Timecode beim Dreh in die Metadaten. In Schnittprogrammen wie Premiere Pro, DaVinci Resolve oder Avid Media Composer muss die Timeline zur tatsächlichen Bildrate und zur Zählweise (DF/NDF) passen. Sonst kann über LTC synchronisierter Ton allmählich auseinanderlaufen oder ein Schnitt auf das falsche Bild verweisen.</p>
+<p class="module-desc">Deine Kamera schreibt den Timecode beim Dreh in die Metadaten. Stelle in Premiere Pro, DaVinci Resolve oder Avid Media Composer für die Timeline dieselbe Bildrate und Zählweise (DF oder NDF) wie beim Dreh ein. Sonst können Bild und per LTC synchronisierter Ton auseinanderlaufen oder ein Schnitt kann auf das falsche Bild verweisen.</p>
 </div>
 </div></section>
 <!-- EXPLORE SECTION -->
@@ -256,7 +256,7 @@
 <div class="calc-container">
 <div class="calc-grid">
 <div class="calc-col">
-<label>Bildrate</label>
+<label for="calc-rate">Bildrate</label>
 <select class="calc-input" id="calc-rate">
 <option value="23.976">23.976</option>
 <option selected="" value="24">24</option>
@@ -266,15 +266,15 @@
 </select>
 </div>
 <div class="calc-col">
-<label>Timecode</label>
+<label for="calc-tc">Timecode</label>
 <input class="calc-input tc-font" id="calc-tc" type="text" value="01:00:00:00"/>
 </div>
 <div class="calc-col">
-<label>Echtzeit</label>
+<label for="calc-rt">Echtzeit</label>
 <input class="calc-input tc-font" id="calc-rt" type="text" value="01:00:00.000"/>
 </div>
 <div class="calc-col">
-<label>Bildanzahl</label>
+<label for="calc-fc">Bildanzahl</label>
 <input class="calc-input tc-font" id="calc-fc" type="text" value="86400"/>
 </div>
 </div>
@@ -298,14 +298,14 @@
 <div class="product-copy">
 <div class="product-eyebrow">VON DER THEORIE ZUR PRAXIS</div>
 <h2 class="product-headline">Entdecke OSRTIME Syncbox TCR</h2>
-<p class="product-desc">Jetzt weißt du, wie Timecode funktioniert.<br/>Nutze ihn direkt in deiner Produktion auf Android.</p>
+<p class="product-desc">Jetzt weißt du, wie Timecode funktioniert.<br/>Setze ihn bei deiner nächsten Produktion direkt auf deinem Android-Gerät ein.</p>
 <div class="product-ctas">
 <a aria-label="OSRTIME Syncbox TCR bei Google Play herunterladen" class="product-cta primary" href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z" fill="#4285F4"></path><path d="M17.556 8.236l-3.764 3.764 3.764 3.764 4.243-2.404c.48-.272.48-.936 0-1.208l-4.243-2.404-.466.488h.466z" fill="#FBBC04"></path><path d="M3.609 22.186a.996.996 0 0 0 .391.194l9.792-5.556-3.764-3.764L3.61 22.186z" fill="#EA4335"></path><path d="M13.792 5.176L4 1.62a.996.996 0 0 0-.391.194L10.028 12l3.764-3.764v-3.06z" fill="#34A853"></path></svg>Jetzt bei Google Play</a>
 <a class="product-cta secondary" href="/de/manual/">App kennenlernen</a>
 </div>
 </div>
 <div class="product-visual">
-<div class="product-phone-showcase"><div class="product-phone-frame"><img alt="OSRTIME Syncbox TCR auf Android mit Master Clock bei 24 fps" height="2400" loading="lazy" src="/assets/img/manual/master-clock-default.jpg" width="1080"/></div><div class="product-phone-frame secondary-phone"><img alt="OSRTIME Syncbox TCR auf Android mit eingerastetem LTC-Signal und WLAN-Eingang unter Control" height="2400" loading="lazy" src="/assets/img/manual/control-ltc-locked.jpg" width="1080"/></div></div>
+<div class="product-phone-showcase"><div class="product-phone-frame"><img alt="OSRTIME Syncbox TCR auf Android mit Master Clock bei 24 fps" height="2400" loading="lazy" src="/assets/img/manual/master-clock-default.jpg" width="1080"/></div><div class="product-phone-frame secondary-phone"><img alt="OSRTIME Syncbox TCR auf Android mit stabilem LTC-Empfang und WLAN-Eingang auf der Seite Control" height="2400" loading="lazy" src="/assets/img/manual/control-ltc-locked.jpg" width="1080"/></div></div>
 </div>
 </section>
 <!-- REFERENCE SECTION -->
@@ -320,11 +320,11 @@
 </div>
 <div class="ref-card">
 <h3 class="ref-title">LTC (Linear Timecode)</h3>
-<p class="ref-text">Der Timecode wird als hörbares Audiosignal mit Manchester-Biphase-Codierung übertragen. Du kannst ihn auf normalen Tonspuren aufnehmen und damit Ton- und Videogeräte synchronisieren.</p>
+<p class="ref-text">LTC überträgt den Timecode als Audiosignal mit Biphase-Mark-Codierung. Du kannst es auf einer normalen Tonspur aufzeichnen und damit Ton- und Videogeräte synchronisieren.</p>
 </div>
 <div class="ref-card">
 <h3 class="ref-title">Timecode-Adresse und Uhrzeit</h3>
-<p class="ref-text">Der Timecode gibt die Adresse eines Bildes an. Obwohl er wie eine Uhr aussieht (HH:MM:SS:FF), misst er keine verstrichene Zeit. Bei Bildraten wie 29.97 weicht NDF mit der Zeit von der Uhr ab.</p>
+<p class="ref-text">Der Timecode gibt die Adresse eines Bildes an. Die Anzeige (HH:MM:SS:FF) ähnelt einer Uhr, kann aber von der verstrichenen Zeit abweichen. Bei 29,97 fps bleibt der Non-Drop-Frame-Timecode allmählich hinter der Uhr zurück.</p>
 </div>
 <div class="ref-card">
 <h3 class="ref-title">User Bits</h3>
@@ -332,11 +332,11 @@
 </div>
 <div class="ref-card">
 <h3 class="ref-title">Rücksprung nach 24 Stunden</h3>
-<p class="ref-text">Auf 23:59:59:XX folgt nach Norm 00:00:00:00. Manche Systeme für Daueraufnahmen speichern das Datum in den User Bits, um die Tage nach dem Zählerwechsel zu unterscheiden.</p>
+<p class="ref-text">Nach dem letzten Bild der Sekunde 23:59:59 springt der Timecode auf 00:00:00:00 zurück. Manche Systeme für Daueraufnahmen speichern das Datum in den User Bits, um die Tage nach dem Zählerwechsel zu unterscheiden.</p>
 </div>
 <div class="ref-card">
 <h3 class="ref-title">Hohe Bildraten (HFR)</h3>
-<p class="ref-text">Dazu gehören 50, 59.94 und 60 fps. Ursprünglich war Timecode auf 30 fps ausgelegt. HFR-Systeme zählen bis 59 oder übertragen 30 fps mit einer zusätzlichen Kennung für das jeweilige Halb- oder Vollbild. Moderne Erweiterungen unterstützen höhere Bildraten.</p>
+<p class="ref-text">Bei hohen Bildraten wie 50, 59,94 und 60 fps nummerieren manche Systeme jedes Bild einzeln. Andere verwenden entsprechend 25, 29,97 oder 30 fps für den Timecode und kennzeichnen mit einem zusätzlichen Bit, welches der beiden Bilder eines Paars gemeint ist. Moderne Erweiterungen unterstützen auch höhere Bildraten.</p>
 </div>
 </div>
 </div>

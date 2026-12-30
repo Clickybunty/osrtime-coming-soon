@@ -2,9 +2,9 @@
 
 <html lang="es">
 <head>
-<meta charset="utf-8"/><script data-route="/release-notes/" src="/assets/js/language.js"></script>
+<meta charset="utf-8"/><script data-languages='{"de": "de", "en": "en", "es": "es", "sr-Cyrl": "sr"}' data-route="/release-notes/" src="/assets/js/language.js"></script>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Notas de la versión – OSRTIME</title>
+<title>Notas de versión – OSRTIME</title>
 <meta content="Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR." name="description"/>
 <meta content="#111214" name="theme-color"/>
 <link href="https://github.com/Clickybunty/assets/blob/main/osertime-logo-google-workspace.png?raw=true" rel="icon" type="image/png"/>
@@ -182,12 +182,12 @@
         }
     </style>
 <link href="/assets/css/global-header.css" rel="stylesheet"/>
-<meta content="Notas de la versión – OSRTIME" property="og:title"/><meta content="Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR." property="og:description"/><meta content="https://osrtime.com/es/release-notes/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/release-notes/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/release-notes/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/release-notes/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/release-notes/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/release-notes/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/release-notes/" hreflang="x-default" rel="alternate"/></head>
+<link href="/assets/css/fonts.css" rel="stylesheet"/><meta content="Notas de versión – OSRTIME" property="og:title"/><meta content="Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR." property="og:description"/><meta content="https://osrtime.com/es/release-notes/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/es/release-notes/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/release-notes/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/release-notes/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/release-notes/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/release-notes/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/release-notes/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header class="global-header">
 <div class="global-header-inner">
 <a class="global-logo" href="/es/">
-<img alt="Logo de OSRTIME" src="/assets/img/osrtime.webp"/>
+<img alt="Logotipo de OSRTIME" src="/assets/img/osrtime.webp"/>
 </a>
 <nav class="global-nav">
 <a class="global-nav-link" href="/es/">Inicio</a>
@@ -218,79 +218,79 @@
 <p class="headline-sub">Actualizaciones, correcciones y mejoras para OSRTIME Syncbox TCR.</p>
 </div>
 <div class="notes-content">
-<h2>1.0.2 — Soporte ampliado para USB 24 bits y formato de audio</h2>
+<h2>1.0.2 — Mejoras en la grabación USB a 24 bits y en la visualización del formato de audio</h2>
 <p><em>Disponible en <a href="https://play.google.com/store/apps/details?id=com.worldtimecode.world_timecode" rel="noopener noreferrer" style="color: var(--accent-cool); text-decoration: none;" target="_blank">Google Play</a>.</em></p>
 <h3>¿Qué cambió?</h3>
-<p>Esta actualización amplía el soporte para grabación en 24 bits para interfaces de audio USB probadas y mejora el monitoreo de nivel de audio y el formato de grabación mostrado en Configuración.</p>
-<p>Algunas interfaces USB exponen el audio a Android a través de un formato de captura de 32 bits. OSRTIME Syncbox TCR ahora puede usar este camino de captura y convertir los muestras a PCM de 24 bits para la grabación.</p>
+<p>Esta actualización amplía la compatibilidad con la grabación a 24 bits en las interfaces de audio USB probadas. También mejora los medidores de nivel de audio y la información sobre el formato de grabación que aparece en Settings.</p>
+<p>Algunas interfaces USB envían el audio a Android en un formato de captura de 32 bits. Ahora OSRTIME Syncbox TCR puede usar ese formato y convertir las muestras a PCM de 24 bits para guardarlas.</p>
 <h3>¿Qué corregimos?</h3>
 <ul>
-<li>Ampliación del soporte para grabación en 24 bits para interfaces de audio USB probadas, incluyendo el UMC204HD de Behringer y el UAC-232 de Zoom.</li>
-<li>Corrección de cálculos de nivel de audio cuando se captura audio a través del formato de 32 bits de Android.</li>
-<li>Corrección del formato activo mostrado en Configuración para reflejar el formato de salida del audio utilizado por la aplicación.</li>
-<li>Eliminación del mensaje engañoso "caído a 32 bits" cuando la aplicación está correctamente produciendo PCM de 24 bits.</li>
-<li>Preservación de las garantías de detección existentes de USB y el respaldo a 16 bits cuando Android rechaza un modo de grabación de mayor resolución.</li>
+<li>Ampliamos la compatibilidad con la grabación a 24 bits en las interfaces de audio USB probadas, entre ellas la Behringer UMC204HD y la Zoom UAC-232.</li>
+<li>Corregimos el cálculo de los niveles de audio al usar el formato de captura de 32 bits de Android.</li>
+<li>Corregimos la indicación del formato activo en Settings para que coincida con el formato de salida de audio que usa la app.</li>
+<li>Eliminamos el aviso incorrecto de cambio a 32 bits que aparecía cuando la app generaba correctamente audio PCM de 24 bits.</li>
+<li>Mantuvimos las comprobaciones de detección de dispositivos USB y el cambio automático a 16 bits cuando Android rechaza un modo de grabación de mayor resolución.</li>
 </ul>
-<h3>Grabado de 24 bits mediante un formato de captura de 32 bits</h3>
-<p>El formato que utiliza Android para capturar audio no siempre coincide con el formato guardado en el grabado.</p>
-<p>En dispositivos compatibles, OSRTIME Syncbox TCR puede capturar muestras de 32 bits enteras e convertirlas a 24 bits PCM. En este caso, las configuraciones muestran correctamente 24 bits como activo. Esto es una conversión planificada de formatos, en lugar de recurrir a un grabado de 32 bits.</p>
-<p>Este camino utiliza PCM entero y no proporciona grabación de 32 bits float.</p>
-<h3>Probado durante este ciclo de desarrollo</h3>
-<p>Pruebas manuales en un Xiaomi Redmi Note 11 incluyeron:</p>
+<h3>Grabación a 24 bits a partir de una captura de 32 bits</h3>
+<p>El formato que usa Android para capturar el audio puede diferir del formato en el que se guarda la grabación.</p>
+<p>En dispositivos compatibles, OSRTIME Syncbox TCR puede capturar muestras enteras de 32 bits y convertirlas a PCM de 24 bits. En ese caso, Settings indica correctamente que el formato activo es de 24 bits. Esta conversión es intencionada y el archivo se guarda a 24 bits.</p>
+<p>Este proceso utiliza PCM con valores enteros. No permite grabar en coma flotante de 32 bits.</p>
+<h3>Equipos probados durante este ciclo de desarrollo</h3>
+<p>Las pruebas manuales realizadas con un Xiaomi Redmi Note 11 incluyeron los siguientes equipos:</p>
 <ul>
 <li>Behringer UMC204HD</li>
 <li>Zoom UAC-232</li>
 <li>DJI Mic 3</li>
-<li>Adaptadores USB-C a 3,5 mm de audio</li>
+<li>Adaptadores de audio de USB-C a 3,5 mm</li>
 <li>Creative Sound Blaster Play! 3</li>
 <li>Entrada de micrófono de 3,5 mm por cable</li>
 </ul>
-<p>El formato de grabación compatible depende del dispositivo conectado y del formato que ofrece Android. La entrada de 3,5 mm por cable fue probada a 16 bits.</p>
-<p>Pruebas adicionales confirmaron archivos WAV de 24 bits PCM que contienen 1, 2, 3 y 4 canales grabados, coincidiendo con los canales seleccionados. La grabación multicanal sigue siendo una característica existente.</p>
+<p>El formato de grabación disponible depende del dispositivo conectado y de los formatos que ofrezca Android. La entrada de 3,5 mm por cable se probó a 16 bits.</p>
+<p>En otras pruebas comprobamos que los archivos WAV con audio PCM de 24 bits contenían 1, 2, 3 o 4 canales, según los canales seleccionados para grabar. La grabación multicanal ya estaba disponible en versiones anteriores.</p>
 <h3>Notas de compatibilidad</h3>
-<p>Se ha verificado el soporte para las configuraciones probadas. Esto no garantiza la compatibilidad con 24 bits con cada interfaz de audio USB o dispositivo Android.</p>
-<p>Un archivo de 24 bits describe el formato de muestra digital almacenado. La resolución efectiva y el rango dinámico también dependen del hardware conectado y del camino de audio de Android.</p>
-<p>El registro con 32 bits de flotante no está incluido en esta actualización.</p>
-<h3>Feedback del dispositivo &amp; soporte</h3>
-<p>Gracias a todos los que contribuyeron con pruebas de dispositivo y feedback. Si experimenta comportamiento inesperado, por favor háganos saber en <a href="mailto:support@osrtime.com" style="color: var(--accent-cool); text-decoration: none;">support@osrtime.com</a> cuál dispositivo Android y interfaz de audio utilizó, cuál formato de grabación seleccionó y qué sucedió.</p>
+<p>Hemos verificado la compatibilidad en las configuraciones probadas. No podemos garantizar la grabación a 24 bits con todas las interfaces de audio USB ni en todos los dispositivos Android.</p>
+<p>La indicación de 24 bits se refiere al formato de las muestras digitales guardadas en el archivo. La resolución efectiva y el rango dinámico también dependen del equipo conectado y de la ruta de audio de Android.</p>
+<p>Esta actualización no incluye la grabación en coma flotante de 32 bits.</p>
+<h3>Comentarios sobre dispositivos y soporte técnico</h3>
+<p>Gracias a quienes probaron sus dispositivos y nos enviaron comentarios. Si la app se comporta de forma inesperada, escribe a <a href="mailto:support@osrtime.com" style="color: var(--accent-cool); text-decoration: none;">support@osrtime.com</a> e indica qué dispositivo Android y qué interfaz de audio usaste, qué formato de grabación elegiste y qué ocurrió.</p>
 </div>
 <div class="notes-content">
-<h2>1.0.1 — Actualización de Ruteo de Audio &amp; Estabilidad de 24 Bits</h2>
+<h2>1.0.1 — Mejoras en el enrutamiento de audio y la estabilidad de la grabación a 24 bits</h2>
 <h3>¿Qué cambió?</h3>
-<p>Esta actualización se centra principalmente en <strong>dispositivos de audio externos, ruteo de audio USB y estabilidad de grabación de 24 bits</strong>.</p>
-<p>Durante la prueba beta, descubrimos que los dispositivos de audio Android pueden reportar soporte para 24 bits de diferentes maneras. Un dispositivo puede parecer soportar audio de 24 bits mientras Android no necesariamente pueda abrir ese formato a través del mismo camino de grabación. Antes, intentar cambiar a 24 bits en tal situación podría dejar al sistema de audio en un estado inestable o hacer que el camino de audio dejara de responder.</p>
+<p>Esta actualización se centra principalmente en <strong>los dispositivos de audio externos, el enrutamiento de audio USB y la estabilidad de la grabación a 24 bits</strong>.</p>
+<p>Durante las pruebas de la versión beta descubrimos que los dispositivos de audio indican de distintas maneras si admiten 24 bits. Aunque un dispositivo indique que admite ese formato, es posible que Android no pueda usarlo en la ruta de grabación seleccionada. Antes, intentar cambiar a 24 bits en esas condiciones podía desestabilizar el sistema de audio o hacer que la ruta de audio dejara de responder.</p>
 <h3>¿Qué corregimos?</h3>
-<p>OSRTIME Syncbox TCR ahora maneja estas situaciones de manera mucho más segura.</p>
+<p>Ahora OSRTIME Syncbox TCR gestiona estas situaciones de forma más segura.</p>
 <ul>
-<li>Mejorada la detección y manejo de dispositivos de audio USB externos.</li>
-<li>Mejorado el switching entre entradas de audio integradas, cableadas y USB.</li>
-<li>Mejorado el manejo de las capacidades de audio de 16 bits y 24 bits.</li>
-<li>Agregada la compatibilidad para grabación de 24 bits en dispositivos USB compatibles.</li>
-<li>Dispositivos que actualmente no pueden iniciar el formato de 24 bits solicitado pueden caer seguramente a 16 bits en lugar de.</li>
-<li>Corregido un problema donde intentar usar una configuración de 24 bits no compatible podría dejar al sistema de audio inactivo.</li>
-<li>Mejorado la estabilidad al conectar, desconectar y seleccionar manualmente dispositivos de audio externos.</li>
+<li>Mejoramos la detección y la gestión de dispositivos de audio USB externos.</li>
+<li>Mejoramos el cambio entre entradas de audio integradas, por cable y USB.</li>
+<li>Mejoramos la gestión de los formatos de audio de 16 y 24 bits.</li>
+<li>Añadimos la grabación a 24 bits para dispositivos USB compatibles.</li>
+<li>Si el dispositivo no puede iniciar la grabación a 24 bits, la app puede volver a 16 bits de forma segura.</li>
+<li>Corregimos un problema que podía hacer que el sistema de audio dejara de responder al intentar usar una configuración de 24 bits incompatible.</li>
+<li>Mejoramos la estabilidad al conectar, desconectar y seleccionar manualmente dispositivos de audio externos.</li>
 </ul>
-<h3>Sobre el respaldo a 16 bits</h3>
+<h3>Cambio automático a 16 bits</h3>
 <div class="note-box">
-<p>Si seleccionas <strong>24-bit</strong> y OSRTIME Syncbox TCR informa que ha retrocedido <strong>16-bit</strong>, esto es un comportamiento de compatibilidad normal y no indica un error o falla.</p>
-<p>Como los dispositivos USB de audio diferentes exponen el audio de 24 bits a Android de manera diferente, el soporte depende tanto del hardware conectado como del formato de audio que Android ofrece a la aplicación. En lugar de forzar una configuración incompatibilidad que podría congelar el sistema de audio, OSRTIME Syncbox TCR ahora se retira de forma segura y sin problemas a un formato de 16 bits funcional.</p>
+<p>Si seleccionas <strong>24-bit</strong> y OSRTIME Syncbox TCR indica que ha vuelto a <strong>16-bit</strong>, se trata de un ajuste normal de compatibilidad. No indica una avería ni un error.</p>
+<p>Las interfaces USB ofrecen audio de 24 bits a Android de distintas maneras. La compatibilidad depende tanto del equipo conectado como del formato que Android pone a disposición de la app. Para evitar que una configuración incompatible bloquee el sistema de audio, OSRTIME Syncbox TCR vuelve de forma segura a un formato operativo de 16 bits.</p>
 </div>
-<p>Continuamos expandiendo la compatibilidad con más implementaciones de audio USB de 24 bits.</p>
-<h3>Probado durante este ciclo de desarrollo</h3>
-<p>Las pruebas incluyeron varias configuraciones de entrada, incluyendo:</p>
+<p>Seguimos ampliando la compatibilidad con otras configuraciones de audio USB de 24 bits.</p>
+<h3>Equipos probados durante este ciclo de desarrollo</h3>
+<p>Probamos distintas configuraciones de entrada, entre ellas las siguientes:</p>
 <ul>
-<li>Microfono integrado de Android</li>
+<li>Micrófono integrado del dispositivo Android</li>
 <li>Entrada de micrófono de 3,5 mm por cable</li>
-<li>Adaptadores USB-C a 3,5 mm de audio</li>
+<li>Adaptadores de audio de USB-C a 3,5 mm</li>
 <li>DJI Mic 3</li>
 <li>Creative Sound Blaster Play</li>
 <li>Behringer UMC204HD</li>
 <li>Zoom UAC-232</li>
 </ul>
-<p>El propósito de probar diferentes dispositivos no es solo apoyar productos individuales, sino hacer que el sistema de audio sea más robusto a lo largo de la amplia variedad de hardware de audio USB disponible para Android.</p>
-<h3>La prueba beta continúa</h3>
-<p>OSRTIME Syncbox TCR aún está siendo activamente probado. Si experimenta un comportamiento inesperado, un dispositivo que no funciona correctamente o un flujo de trabajo que podría mejorar, por favor háganos saber.</p>
-<p>La prueba en el mundo real en diferentes dispositivos Android y hardware de audio directamente ayuda a mejorar la compatibilidad y la estabilidad antes de la liberación.</p>
+<p>Al probar distintos dispositivos, buscamos mejorar la compatibilidad con cada modelo y la estabilidad del sistema de audio en toda la gama de equipos USB disponibles para Android.</p>
+<h3>Continúan las pruebas de la versión beta</h3>
+<p>Seguimos probando OSRTIME Syncbox TCR. Si detectas un comportamiento inesperado, un dispositivo que no funciona bien o algún aspecto del proceso de trabajo que podríamos mejorar, cuéntanoslo.</p>
+<p>Las pruebas en condiciones reales con distintos dispositivos Android y equipos de audio nos ayudan a mejorar la compatibilidad y la estabilidad antes del lanzamiento.</p>
 <p>Gracias a todos los participantes en la beta de OSRTIME Syncbox TCR y a quienes han contribuido con comentarios, pruebas de hardware y informes de errores.</p>
 </div>
 <!-- Footer -->
