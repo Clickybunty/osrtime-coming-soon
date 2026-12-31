@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum – OSRTIME</title>
+    <meta name="description" content="Anbieterkennzeichnung und Kontaktangaben für OSRTIME (HardwareStream) gemäß § 5 DDG und § 18 MStV.">
+    <meta name="theme-color" content="#111214">
+
+    <style>
+        /* ═══════════════════════════════════════════════════════
+           OSRTIME – PROFESSIONAL STUDIO DESIGN
+           ═══════════════════════════════════════════════════════ */
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --page-bg: #0C0D0F;
+            --surface-1: #141517;
+            --surface-2: #1A1C1F;
+            --surface-3: #222428;
+            --border-subtle: rgba(255, 255, 255, 0.06);
+            --border-medium: rgba(255, 255, 255, 0.10);
+            --text-primary: #E8EAED;
+            --text-secondary: #9AA0A6;
+            --text-muted: #5F6368;
+            --accent-cool: #80CBC4;
+            --accent-blue: #81D4FA;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--page-bg);
+            color: var(--text-primary);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ── MAIN LAYOUT ── */
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 100px 24px 40px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* ── HEADLINE SECTION ── */
+        .headline-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .headline-main {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: clamp(26px, 4.5vw, 42px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+        }
+        .headline-sub {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: clamp(14px, 2vw, 17px);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        /* ── CONTENT SECTION ── */
+        .content-section {
+            width: 100%;
+            max-width: 760px;
+            background: var(--surface-1);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            padding: 40px 48px;
+            margin-bottom: 64px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .content-section h2 {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--accent-cool);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .content-section h2:first-child {
+            margin-top: 0;
+        }
+
+        .content-section p {
+            font-size: 15px;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+            overflow-wrap: break-word;
+        }
+        .content-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .content-section a {
+            color: var(--accent-cool);
+            text-decoration: none;
+            transition: color 0.25s ease;
+            overflow-wrap: anywhere;
+        }
+        .content-section a:hover {
+            color: var(--accent-blue);
+            text-decoration: underline;
+        }
+
+        .legal-card {
+            background: var(--surface-2);
+            border: 1px solid var(--border-medium);
+            border-radius: 8px;
+            padding: 18px 22px;
+            margin: 12px 0 16px;
+        }
+
+        .legal-address {
+            font-style: normal;
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--text-primary);
+            user-select: text;
+        }
+
+        .legal-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .contact-list li {
+            background: var(--surface-2);
+            border: 1px solid var(--border-medium);
+            border-radius: 8px;
+            padding: 14px 18px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+        .contact-list a {
+            font-weight: 600;
+            display: inline-block;
+            padding: 2px 0;
+        }
+
+        .external-links {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .external-links li {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+
+        /* ── FOOTER ── */
+        .copyright {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 11px;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+        .footer-sep {
+            margin: 0 8px;
+            opacity: 0.3;
+        }
+        .impressum-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+        .impressum-link:hover {
+            color: var(--text-secondary);
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .content-section {
+                padding: 32px 24px;
+            }
+        }
+        @media (max-width: 600px) {
+            .page-wrapper { padding: 88px 16px 32px; }
+            .content-section { padding: 24px 18px; }
+            .content-section h2 { font-size: 17px; }
+            .content-section p, .legal-address, .contact-list li { font-size: 14px; }
+        }
+    </style>
+    <link rel="stylesheet" href="../assets/css/global-header.css">
+</head>
+<body>
+
+    <header class="global-header">
+        <div class="global-header-inner">
+            <a href="../" class="global-logo">
+                <img src="https://raw.githubusercontent.com/Clickybunty/assets/main/osertimeDotcom.png" alt="OSRTIME Logo">
+            </a>
+            <nav class="global-nav">
+                <a href="../" class="global-nav-link">Home</a>
+                <a href="../noah-games/" class="global-nav-link">Noah Games</a>
+                <a href="../buecher/die-maschine/" class="global-nav-link">Bücher</a>
+                <a href="../knowledge/" class="global-nav-link">Knowledge</a>
+                <a href="../manual/" class="global-nav-link">Manual</a>
+                <a href="../release-notes/" class="global-nav-link">Release Notes</a>
+                <a href="../#download" class="global-nav-link store-link" aria-label="Jump to Download section"><svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+        <div class="mobile-nav">
+            <a href="../" class="global-nav-link">Home</a>
+            <a href="../noah-games/" class="global-nav-link">Noah Games</a>
+            <a href="../buecher/die-maschine/" class="global-nav-link">Bücher</a>
+            <a href="../knowledge/" class="global-nav-link">Knowledge</a>
+            <a href="../manual/" class="global-nav-link">Manual</a>
+            <a href="../release-notes/" class="global-nav-link">Release Notes</a>
+            <a href="../#download" class="global-nav-link store-link" aria-label="Jump to Download section"><svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download</a>
+        </div>
+    </header>
+
+    <div class="page-wrapper">
+
+        <div class="headline-section">
+            <h1 class="headline-main">Impressum</h1>
+            <p class="headline-sub">
+                Angaben gemäß § 5 DDG und § 18 MStV für den gemeinsamen Internetauftritt von OSRTIME.
+            </p>
+        </div>
+
+        <main class="content-section">
+
+            <h2>Anbieter und Verantwortlicher</h2>
+            <div class="legal-card">
+                <span class="legal-label">Geschäftsbezeichnung</span>
+                <p style="color: var(--text-primary); font-weight: 600; margin-bottom: 12px;">OSRTIME (HardwareStream)</p>
+                <span class="legal-label">Verantwortlicher Anbieter</span>
+                <p style="color: var(--text-primary); font-weight: 600;">Stevan Menicanin</p>
+            </div>
+            <p>
+                Stevan Menicanin ist als Anbieter gemäß § 5 DDG und verantwortliche Person im Sinne des § 18 Abs. 2 MStV für diesen gemeinsamen Internetauftritt verantwortlich.
+            </p>
+
+            <h2>Kontaktanschrift</h2>
+            <div class="legal-card">
+                <address class="legal-address">
+                    Stevan Menicanin<br>
+                    c/o Online-Impressum 4041<br>
+                    Europaring 90<br>
+                    53757 Sankt Augustin<br>
+                    Deutschland
+                </address>
+            </div>
+            <p>
+                Die ladungsfähige Postanschrift wird über den beauftragten Impressums- und Postempfangsservice bereitgestellt.
+            </p>
+
+            <h2>Elektronische Kontaktmöglichkeiten</h2>
+            <ul class="contact-list">
+                <li>
+                    <span class="legal-label">E-Mail</span>
+                    <a href="mailto:support@osrtime.com">support@osrtime.com</a>
+                </li>
+                <li>
+                    <span class="legal-label">Zweiter unmittelbarer Kontaktweg (§ 5 Abs. 1 Nr. 2 DDG)</span>
+                    <a href="https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg" target="_blank" rel="noopener noreferrer">https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg</a>
+                </li>
+            </ul>
+
+            <h2>Weitere gesetzliche Angaben</h2>
+            <p>
+                Dieses Impressum gilt für den gesamten gemeinsamen Internetauftritt unter osrtime.com einschließlich der Produktbereiche OSRTIME Syncbox TCR, Noah Games sowie der Buchvorstellungen.
+            </p>
+            <p>
+                Verbraucherstreitbeilegung (§ 36 VSBG): Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+            </p>
+
+            <h2>Externe Kontakt- und Prüfverweise</h2>
+            <p>
+                Ergänzend stehen das bestehende externe Impressum sowie die externe Identitätsprüfseite des Impressumsdienstes zur Verfügung:
+            </p>
+            <ul class="external-links">
+                <li>
+                    Externes Impressum: <a href="https://mein.online-impressum.de/hardwarestream/" target="_blank" rel="noopener noreferrer">https://mein.online-impressum.de/hardwarestream/</a>
+                </li>
+                <li>
+                    Identitätsprüfseite: <a href="https://mein.online-impressum.de/hardwarestream/siegel/" target="_blank" rel="noopener noreferrer">https://mein.online-impressum.de/hardwarestream/siegel/</a>
+                </li>
+            </ul>
+
+        </main>
+
+        <footer class="copyright">
+            © 2026 OSRTIME<span class="footer-sep">·</span>All Rights Reserved<span class="footer-sep">·</span><a href="../privacy/" class="impressum-link">Privacy / Datenschutz</a><span class="footer-sep">·</span><a href="/impressum/" class="impressum-link" id="impressum-link">Impressum</a>
+        </footer>
+
+    </div>
+
+    <script src="../assets/js/global-header.js"></script>
+</body>
+</html>

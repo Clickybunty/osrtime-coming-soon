@@ -3,7 +3,7 @@ from pathlib import Path as P
 import re,json
 langs={'de':['de','Deutsch','Sprache'],'en':['en','English','Language'],'es':['es','Español','Idioma'],'sr':['sr-Cyrl','Српски','Језик']}
 gloss='Timecode,LTC,SMPTE,Jam Sync,Free Run,Frame Rate,BWF,WAV,Audio Recording,Master,Slave,Synchronisation,VPO,OSRTIME Syncbox TCR,Noah Games'
-routes=['','noah-games','buecher/die-maschine','knowledge','manual','release-notes','privacy','beta']
+routes=['','noah-games','buecher/die-maschine','knowledge','manual','release-notes','privacy','beta','impressum']
 def read(p,l='en'):
  s=Soup((P(__file__).parent.joinpath('base')/p/'index.html').read_text(encoding='utf-8'),'html.parser')
  for e in s.select('.ng-languages'):e.decompose()
@@ -26,4 +26,4 @@ def items(s,p):
    x=' '.join(t.split())
    if re.search('[a-zA-ZäöüßÄÖÜ]',x):yield e,t,x,e.get('data-en')
 def fixed(x):
- return bool(re.fullmatch(r'(?i)(?:.*@osrtime.com|[\d. :×/;+-]+(?:fps|Hz|bit|kHz|ms|MB|s)?|OSRTIME(?: Syncbox TCR)?|Syncbox TCR|Noah Games|Stevan|Menicanin|Die Maschine, die wir nicht mehr abschalten können|Die Maschine,|die wir nicht mehr|abschalten können|Wie Hilfe zur Abhängigkeit und Fortschritt zum Zwang wird|Die Maschine · Stevan Menicanin|Kindle|YouTube|Google Play|Android|iOS|LTC|VPO|SMPTE|BWF|WAV|TC|RT|FPS|HH|MM|SS|FF|DF|NDF|OSRTIME · Stevan Menicanin)',x))
+ return bool(re.fullmatch(r'(?i)(?:.*@osrtime.com|https://mein\.online-impressum\.de/hardwarestream/(?:#zweiterkontaktweg|siegel/)?|[\d. :×/;+-]+(?:fps|Hz|bit|kHz|ms|MB|s)?|OSRTIME(?: Syncbox TCR)?|OSRTIME \(HardwareStream\)|Syncbox TCR|Noah Games|Stevan|Menicanin|Stevan Menicanin|c/o Online-Impressum 4041|Europaring 90|53757 Sankt Augustin|Deutschland|Die Maschine, die wir nicht mehr abschalten können|Die Maschine,|die wir nicht mehr|abschalten können|Wie Hilfe zur Abhängigkeit und Fortschritt zum Zwang wird|Die Maschine · Stevan Menicanin|Kindle|YouTube|Google Play|Android|iOS|LTC|VPO|SMPTE|BWF|WAV|TC|RT|FPS|HH|MM|SS|FF|DF|NDF|OSRTIME · Stevan Menicanin)',x))

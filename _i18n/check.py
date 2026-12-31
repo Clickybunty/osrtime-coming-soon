@@ -22,7 +22,7 @@ for path,s in pages.items():
   links=s.select('a[href^="mailto:"]')
   assert len(links)==1+policy and all(a['href']=='mailto:'+contact and a.get_text(strip=True)==contact for a in links),path
   assert set(re.findall(r'[\w.+-]+@[\w.-]+',s.get_text(' ',strip=True)))=={contact},path
-  assert s.select_one('footer a[href="https://mein.online-impressum.de/hardwarestream/"]'),path
+  assert s.select_one(f'footer a[href="/{lang}/impressum/"]'),path
   if policy:
    assert s.select_one('article address a[href="mailto:support@osrtime.com"]'),path
    assert s.select_one('address a[href="https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg"]'),path
@@ -46,4 +46,4 @@ for path,s in pages.items():
 for x in images:Image.open(root/x).load()
 assert {x.text for x in ET.parse(root/'sitemap.xml').iter() if x.tag.endswith('loc')}=={host+x for x in pages if x[1:3] in ['de','en','es','sr'] and x[3:4]=='/'}
 print('pages',len(pages),'references',n,'decoded',len(images),'errors',sorted(errors)[:20])
-assert len(pages)==45 and not errors
+assert len(pages)==50 and not errors
