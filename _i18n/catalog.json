@@ -16041,316 +16041,129 @@
     "es": "Aviso legal – OSRTIME",
     "sr": "Импресум – OSRTIME",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.meta.anbieterkennzeichnung_und_ko.74883b": {
-    "id": "impressum.meta.anbieterkennzeichnung_und_ko.74883b",
+  "impressum.meta.impressum___osrtime__hardwar.05c863": {
+    "id": "impressum.meta.impressum___osrtime__hardwar.05c863",
     "page": "impressum",
     "tag": "meta",
     "src": "de",
-    "original": "Anbieterkennzeichnung und Kontaktangaben für OSRTIME (HardwareStream) gemäß § 5 DDG und § 18 MStV.",
-    "de": "Anbieterkennzeichnung und Kontaktangaben für OSRTIME (HardwareStream) gemäß § 5 DDG und § 18 MStV.",
-    "en": "Provider identification and contact details for OSRTIME (HardwareStream) pursuant to German law (§ 5 DDG and § 18 MStV).",
-    "es": "Identificación del proveedor y datos de contacto de OSRTIME (HardwareStream) conforme a la legislación alemana (§ 5 DDG y § 18 MStV).",
-    "sr": "Идентификација пружаоца услуге и контакт подаци за OSRTIME (HardwareStream) у складу са немачким законом (§ 5 DDG и § 18 MStV).",
+    "original": "Impressum – OSRTIME (HardwareStream) — Stevan Menicanin",
+    "de": "Impressum – OSRTIME (HardwareStream) — Stevan Menicanin",
+    "en": "Legal Notice – OSRTIME (HardwareStream) — Stevan Menicanin",
+    "es": "Aviso legal – OSRTIME (HardwareStream) — Stevan Menicanin",
+    "sr": "Импресум – OSRTIME (HardwareStream) — Stevan Menicanin",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.p.angaben_gemäß___5_ddg_und.0e4d19": {
-    "id": "impressum.p.angaben_gemäß___5_ddg_und.0e4d19",
-    "page": "impressum",
-    "tag": "p",
-    "src": "de",
-    "original": "Angaben gemäß § 5 DDG und § 18 MStV für den gemeinsamen Internetauftritt von OSRTIME.",
-    "de": "Angaben gemäß § 5 DDG und § 18 MStV für den gemeinsamen Internetauftritt von OSRTIME.",
-    "en": "Information pursuant to § 5 DDG and § 18 MStV (German law) for the shared OSRTIME website.",
-    "es": "Información conforme a § 5 DDG y § 18 MStV (derecho alemán) para el sitio web conjunto de OSRTIME.",
-    "sr": "Подаци у складу са § 5 DDG и § 18 MStV (немачко право) за заједничку интернет презентацију OSRTIME.",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.h2.anbieter_und_verantwortliche.e4d0da": {
-    "id": "impressum.h2.anbieter_und_verantwortliche.e4d0da",
-    "page": "impressum",
-    "tag": "h2",
-    "src": "de",
-    "original": "Anbieter und Verantwortlicher",
-    "de": "Anbieter und Verantwortlicher",
-    "en": "Provider and Responsible Party",
-    "es": "Proveedor y responsable",
-    "sr": "Пружалац услуге и одговорно лице",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.span.geschäftsbezeichnung.786a7b": {
-    "id": "impressum.span.geschäftsbezeichnung.786a7b",
+  "impressum.span.e_mail.880256": {
+    "id": "impressum.span.e_mail.880256",
     "page": "impressum",
     "tag": "span",
     "src": "de",
-    "original": "Geschäftsbezeichnung",
-    "de": "Geschäftsbezeichnung",
-    "en": "Business Designation",
-    "es": "Denominación comercial",
-    "sr": "Пословни назив",
+    "original": "E-Mail:",
+    "de": "E-Mail:",
+    "en": "Email:",
+    "es": "Correo electrónico:",
+    "sr": "Е-пошта:",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.span.verantwortlicher_anbieter.03eaea": {
-    "id": "impressum.span.verantwortlicher_anbieter.03eaea",
+  "impressum.span.zweiter_kontaktweg.7acb75": {
+    "id": "impressum.span.zweiter_kontaktweg.7acb75",
     "page": "impressum",
     "tag": "span",
     "src": "de",
-    "original": "Verantwortlicher Anbieter",
-    "de": "Verantwortlicher Anbieter",
-    "en": "Responsible Provider",
-    "es": "Proveedor responsable",
-    "sr": "Одговорни пружалац услуге",
+    "original": "Zweiter Kontaktweg:",
+    "de": "Zweiter Kontaktweg:",
+    "en": "Second contact channel:",
+    "es": "Segundo canal de contacto:",
+    "sr": "Други канал контакта:",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.p.stevan_menicanin_ist_als_anb.710fbc": {
-    "id": "impressum.p.stevan_menicanin_ist_als_anb.710fbc",
-    "page": "impressum",
-    "tag": "p",
-    "src": "de",
-    "original": "Stevan Menicanin ist als Anbieter gemäß § 5 DDG und verantwortliche Person im Sinne des § 18 Abs. 2 MStV für diesen gemeinsamen Internetauftritt verantwortlich.",
-    "de": "Stevan Menicanin ist als Anbieter gemäß § 5 DDG und verantwortliche Person im Sinne des § 18 Abs. 2 MStV für diesen gemeinsamen Internetauftritt verantwortlich.",
-    "en": "Stevan Menicanin is the provider pursuant to § 5 DDG and the responsible person within the meaning of § 18 Abs. 2 MStV (German law) for this shared website.",
-    "es": "Stevan Menicanin es el proveedor conforme a § 5 DDG y la persona responsable en el sentido del § 18 Abs. 2 MStV (derecho alemán) de este sitio web conjunto.",
-    "sr": "Stevan Menicanin је пружалац услуге у складу са § 5 DDG и одговорно лице у смислу § 18 Abs. 2 MStV (немачко право) за ову заједничку интернет презентацију.",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.h2.kontaktanschrift.828174": {
-    "id": "impressum.h2.kontaktanschrift.828174",
-    "page": "impressum",
-    "tag": "h2",
-    "src": "de",
-    "original": "Kontaktanschrift",
-    "de": "Kontaktanschrift",
-    "en": "Contact Address",
-    "es": "Dirección de contacto",
-    "sr": "Контакт адреса",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.p.die_ladungsfähige_postanschr.58803c": {
-    "id": "impressum.p.die_ladungsfähige_postanschr.58803c",
-    "page": "impressum",
-    "tag": "p",
-    "src": "de",
-    "original": "Die ladungsfähige Postanschrift wird über den beauftragten Impressums- und Postempfangsservice bereitgestellt.",
-    "de": "Die ladungsfähige Postanschrift wird über den beauftragten Impressums- und Postempfangsservice bereitgestellt.",
-    "en": "The serviceable postal address is provided via the appointed legal notice and mail-receiving service.",
-    "es": "La dirección postal válida a efectos legales se facilita a través del servicio contratado de aviso legal y recepción de correo.",
-    "sr": "Поштанска адреса за званичну доставу обезбеђена је преко ангажованог сервиса за импресум и пријем поште.",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.h2.elektronische_kontaktmöglich.aee9f7": {
-    "id": "impressum.h2.elektronische_kontaktmöglich.aee9f7",
-    "page": "impressum",
-    "tag": "h2",
-    "src": "de",
-    "original": "Elektronische Kontaktmöglichkeiten",
-    "de": "Elektronische Kontaktmöglichkeiten",
-    "en": "Electronic Contact",
-    "es": "Contacto electrónico",
-    "sr": "Електронски контакт",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.span.e_mail.9eeffe": {
-    "id": "impressum.span.e_mail.9eeffe",
+  "impressum.span.zuständige_aufsichtsbehörde.8cdfe8": {
+    "id": "impressum.span.zuständige_aufsichtsbehörde.8cdfe8",
     "page": "impressum",
     "tag": "span",
     "src": "de",
-    "original": "E-Mail",
-    "de": "E-Mail",
-    "en": "Email",
-    "es": "Correo electrónico",
-    "sr": "Е-пошта",
+    "original": "Zuständige Aufsichtsbehörde:",
+    "de": "Zuständige Aufsichtsbehörde:",
+    "en": "Competent supervisory authority:",
+    "es": "Autoridad de supervisión competente:",
+    "sr": "Надлежни надзорни орган:",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.span.zweiter_unmittelbarer_kontak.745673": {
-    "id": "impressum.span.zweiter_unmittelbarer_kontak.745673",
+  "impressum.span.sitz.6a998a": {
+    "id": "impressum.span.sitz.6a998a",
     "page": "impressum",
     "tag": "span",
     "src": "de",
-    "original": "Zweiter unmittelbarer Kontaktweg (§ 5 Abs. 1 Nr. 2 DDG)",
-    "de": "Zweiter unmittelbarer Kontaktweg (§ 5 Abs. 1 Nr. 2 DDG)",
-    "en": "Second direct contact channel (§ 5 Abs. 1 Nr. 2 DDG)",
-    "es": "Segundo canal de contacto directo (§ 5 Abs. 1 Nr. 2 DDG)",
-    "sr": "Други непосредни канал контакта (§ 5 Abs. 1 Nr. 2 DDG)",
+    "original": "Sitz:",
+    "de": "Sitz:",
+    "en": "Seat:",
+    "es": "Sede:",
+    "sr": "Седиште:",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.h2.weitere_gesetzliche_angaben.0e2c7d": {
-    "id": "impressum.h2.weitere_gesetzliche_angaben.0e2c7d",
-    "page": "impressum",
-    "tag": "h2",
-    "src": "de",
-    "original": "Weitere gesetzliche Angaben",
-    "de": "Weitere gesetzliche Angaben",
-    "en": "Further Statutory Information",
-    "es": "Información legal adicional",
-    "sr": "Додатни законски подаци",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.p.dieses_impressum_gilt_für_de.232376": {
-    "id": "impressum.p.dieses_impressum_gilt_für_de.232376",
+  "impressum.p.kein_umsatzsteuerausweis_auf.ba82fa": {
+    "id": "impressum.p.kein_umsatzsteuerausweis_auf.ba82fa",
     "page": "impressum",
     "tag": "p",
     "src": "de",
-    "original": "Dieses Impressum gilt für den gesamten gemeinsamen Internetauftritt unter osrtime.com einschließlich der Produktbereiche OSRTIME Syncbox TCR, Noah Games sowie der Buchvorstellungen.",
-    "de": "Dieses Impressum gilt für den gesamten gemeinsamen Internetauftritt unter osrtime.com einschließlich der Produktbereiche OSRTIME Syncbox TCR, Noah Games sowie der Buchvorstellungen.",
-    "en": "This legal notice applies to the entire shared website at osrtime.com, including the product areas OSRTIME Syncbox TCR, Noah Games and the book presentations.",
-    "es": "Este aviso legal se aplica a todo el sitio web conjunto en osrtime.com, incluidas las áreas de productos OSRTIME Syncbox TCR, Noah Games y las presentaciones de libros.",
-    "sr": "Овај импресум важи за целу заједничку интернет презентацију на адреси osrtime.com, укључујући области производа OSRTIME Syncbox TCR, Noah Games и представљања књига.",
+    "original": "Kein Umsatzsteuerausweis aufgrund Anwendung der Kleinunternehmerregelung gemäß § 19 UStG.",
+    "de": "Kein Umsatzsteuerausweis aufgrund Anwendung der Kleinunternehmerregelung gemäß § 19 UStG.",
+    "en": "No VAT shown due to application of the small business regulation pursuant to § 19 UStG (German VAT Act).",
+    "es": "No se desglosa el IVA por aplicación del régimen de pequeña empresa conforme al § 19 UStG (ley alemana).",
+    "sr": "ПДВ није исказан услед примене режима за мала предузећа у складу са § 19 UStG (немачки закон).",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   },
-  "impressum.p.verbraucherstreitbeilegung.cd49bf": {
-    "id": "impressum.p.verbraucherstreitbeilegung.cd49bf",
+  "impressum.span.identität_geprüft.3f74e7": {
+    "id": "impressum.span.identität_geprüft.3f74e7",
     "page": "impressum",
-    "tag": "p",
+    "tag": "span",
     "src": "de",
-    "original": "Verbraucherstreitbeilegung (§ 36 VSBG): Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
-    "de": "Verbraucherstreitbeilegung (§ 36 VSBG): Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.",
-    "en": "Consumer dispute resolution (§ 36 VSBG, German law): We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board.",
-    "es": "Resolución de litigios de consumo (§ 36 VSBG, derecho alemán): No estamos obligados ni dispuestos a participar en procedimientos de resolución de litigios ante una junta arbitral de consumo.",
-    "sr": "Решавање потрошачких спорова (§ 36 VSBG, немачко право): Нисмо обавезни нити спремни да учествујемо у поступцима решавања спорова пред телом за арбитражу потрошача.",
+    "original": "Identität geprüft:",
+    "de": "Identität geprüft:",
+    "en": "Identity verified:",
+    "es": "Identidad verificada:",
+    "sr": "Идентитет проверен:",
     "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.h2.externe_kontakt__und_prüfver.c90b51": {
-    "id": "impressum.h2.externe_kontakt__und_prüfver.c90b51",
-    "page": "impressum",
-    "tag": "h2",
-    "src": "de",
-    "original": "Externe Kontakt- und Prüfverweise",
-    "de": "Externe Kontakt- und Prüfverweise",
-    "en": "External Contact and Verification References",
-    "es": "Enlaces externos de contacto y verificación",
-    "sr": "Спољне везе за контакт и проверу",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.p.ergänzend_stehen_das_bestehe.bab902": {
-    "id": "impressum.p.ergänzend_stehen_das_bestehe.bab902",
-    "page": "impressum",
-    "tag": "p",
-    "src": "de",
-    "original": "Ergänzend stehen das bestehende externe Impressum sowie die externe Identitätsprüfseite des Impressumsdienstes zur Verfügung:",
-    "de": "Ergänzend stehen das bestehende externe Impressum sowie die externe Identitätsprüfseite des Impressumsdienstes zur Verfügung:",
-    "en": "In addition, the existing external legal notice and the external identity verification page of the legal notice service are available:",
-    "es": "De forma complementaria están disponibles el aviso legal externo existente y la página externa de verificación de identidad del servicio de aviso legal:",
-    "sr": "Поред тога, доступни су постојећи спољни импресум и спољна страница за проверу идентитета сервиса за импресум:",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.li.externes_impressum.04ab59": {
-    "id": "impressum.li.externes_impressum.04ab59",
-    "page": "impressum",
-    "tag": "li",
-    "src": "de",
-    "original": "Externes Impressum:",
-    "de": "Externes Impressum:",
-    "en": "External legal notice:",
-    "es": "Aviso legal externo:",
-    "sr": "Спољни импресум:",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
-    }
-  },
-  "impressum.li.identitätsprüfseite.46b13a": {
-    "id": "impressum.li.identitätsprüfseite.46b13a",
-    "page": "impressum",
-    "tag": "li",
-    "src": "de",
-    "original": "Identitätsprüfseite:",
-    "de": "Identitätsprüfseite:",
-    "en": "Identity verification page:",
-    "es": "Página de verificación de identidad:",
-    "sr": "Страница за проверу идентитета:",
-    "status": {
-      "de": "OSRTIME-WEB-009 · fachliche Ausgangsfassung",
-      "en": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "es": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen",
-      "sr": "Entwurf – unabhängige muttersprachliche und rechtliche Prüfung offen"
+      "de": "OSRTIME-WEB-010 · vom Product Owner vorgegebene Fassung",
+      "en": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "es": "Entwurf – unabhängige muttersprachliche Prüfung offen",
+      "sr": "Entwurf – unabhängige muttersprachliche Prüfung offen"
     }
   }
 }

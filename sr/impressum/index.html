@@ -5,7 +5,7 @@
 <meta charset="utf-8"/><script data-languages='{"de": "de", "en": "en", "es": "es", "sr-Cyrl": "sr"}' data-route="/impressum/" src="/assets/js/language.js"></script>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Импресум – OSRTIME</title>
-<meta content="Идентификација пружаоца услуге и контакт подаци за OSRTIME (HardwareStream) у складу са немачким законом (§ 5 DDG и § 18 MStV)." name="description"/>
+<meta content="Импресум – OSRTIME (HardwareStream) — Stevan Menicanin" name="description"/>
 <meta content="#111214" name="theme-color"/>
 <style>
         /* ═══════════════════════════════════════════════════════
@@ -22,7 +22,6 @@
             --page-bg: #0C0D0F;
             --surface-1: #141517;
             --surface-2: #1A1C1F;
-            --surface-3: #222428;
             --border-subtle: rgba(255, 255, 255, 0.06);
             --border-medium: rgba(255, 255, 255, 0.10);
             --text-primary: #E8EAED;
@@ -46,76 +45,95 @@
             -moz-osx-font-smoothing: grayscale;
         }
 
-        /* ── MAIN LAYOUT ── */
         .page-wrapper {
             display: flex;
             flex-direction: column;
             align-items: center;
             min-height: 100vh;
             padding: 100px 24px 40px;
-            max-width: 960px;
+            max-width: 820px;
             margin: 0 auto;
         }
 
-        /* ── HEADLINE SECTION ── */
         .headline-section {
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 32px;
         }
         .headline-main {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            font-size: clamp(26px, 4.5vw, 42px);
+            font-size: clamp(26px, 4.5vw, 40px);
             font-weight: 700;
             letter-spacing: -0.5px;
             line-height: 1.2;
             color: var(--text-primary);
-            margin-bottom: 14px;
-        }
-        .headline-sub {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            font-size: clamp(14px, 2vw, 17px);
-            font-weight: 400;
-            line-height: 1.6;
-            color: var(--text-secondary);
-            max-width: 560px;
-            margin: 0 auto;
         }
 
-        /* ── CONTENT SECTION ── */
         .content-section {
             width: 100%;
-            max-width: 760px;
+            max-width: 680px;
             background: var(--surface-1);
             border: 1px solid var(--border-subtle);
             border-radius: 10px;
-            padding: 40px 48px;
-            margin-bottom: 64px;
+            padding: 34px 40px;
+            margin-bottom: 48px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
         }
 
-        .content-section h2 {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        .imprint-provider {
             font-size: 18px;
             font-weight: 600;
-            color: var(--accent-cool);
-            margin-top: 32px;
-            margin-bottom: 12px;
-            padding-bottom: 10px;
+            color: var(--text-primary);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
             border-bottom: 1px solid var(--border-subtle);
-        }
-        .content-section h2:first-child {
-            margin-top: 0;
+            line-height: 1.45;
         }
 
-        .content-section p {
+        .imprint-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .imprint-block {
+            background: var(--surface-2);
+            border: 1px solid var(--border-medium);
+            border-radius: 8px;
+            padding: 16px 20px;
+        }
+
+        .imprint-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            color: var(--accent-cool);
+            margin-bottom: 6px;
+        }
+
+        .imprint-address {
+            font-style: normal;
             font-size: 15px;
             line-height: 1.65;
-            color: var(--text-secondary);
-            margin-bottom: 14px;
-            overflow-wrap: break-word;
+            color: var(--text-primary);
+            user-select: text;
         }
-        .content-section p:last-child {
-            margin-bottom: 0;
+
+        .imprint-value {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-primary);
+            overflow-wrap: anywhere;
+        }
+
+        .imprint-value + .imprint-label {
+            margin-top: 14px;
+        }
+
+        .imprint-note {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-secondary);
         }
 
         .content-section a {
@@ -129,76 +147,12 @@
             text-decoration: underline;
         }
 
-        .legal-card {
-            background: var(--surface-2);
-            border: 1px solid var(--border-medium);
-            border-radius: 8px;
-            padding: 18px 22px;
-            margin: 12px 0 16px;
-        }
-
-        .legal-address {
-            font-style: normal;
-            font-size: 15px;
-            line-height: 1.7;
-            color: var(--text-primary);
-            user-select: text;
-        }
-
-        .legal-label {
-            display: block;
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 0.6px;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 4px;
-        }
-
-        .contact-list {
-            list-style: none;
-            padding: 0;
-            margin: 12px 0 16px;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-        .contact-list li {
-            background: var(--surface-2);
-            border: 1px solid var(--border-medium);
-            border-radius: 8px;
-            padding: 14px 18px;
-            font-size: 15px;
-            line-height: 1.6;
-            color: var(--text-secondary);
-        }
-        .contact-list a {
-            font-weight: 600;
-            display: inline-block;
-            padding: 2px 0;
-        }
-
-        .external-links {
-            list-style: none;
-            padding: 0;
-            margin: 12px 0 0;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .external-links li {
-            font-size: 14px;
-            line-height: 1.6;
-            color: var(--text-secondary);
-        }
-
-        /* ── FOOTER ── */
         .copyright {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             font-size: 11px;
             color: var(--text-muted);
             letter-spacing: 0.5px;
             text-align: center;
+            margin-top: auto;
         }
         .footer-sep {
             margin: 0 8px;
@@ -213,21 +167,16 @@
             color: var(--text-secondary);
         }
 
-        /* ── RESPONSIVE ── */
-        @media (max-width: 768px) {
-            .content-section {
-                padding: 32px 24px;
-            }
-        }
         @media (max-width: 600px) {
             .page-wrapper { padding: 88px 16px 32px; }
             .content-section { padding: 24px 18px; }
-            .content-section h2 { font-size: 17px; }
-            .content-section p, .legal-address, .contact-list li { font-size: 14px; }
+            .imprint-provider { font-size: 16px; }
+            .imprint-block { padding: 14px 16px; }
+            .imprint-address, .imprint-value { font-size: 14px; }
         }
     </style>
 <link href="/assets/css/global-header.css" rel="stylesheet"/>
-<link href="/assets/css/fonts.css" rel="stylesheet"/><meta content="Импресум – OSRTIME" property="og:title"/><meta content="Идентификација пружаоца услуге и контакт подаци за OSRTIME (HardwareStream) у складу са немачким законом (§ 5 DDG и § 18 MStV)." property="og:description"/><meta content="https://osrtime.com/sr/impressum/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/sr/impressum/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/impressum/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/impressum/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/impressum/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/impressum/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/impressum/" hreflang="x-default" rel="alternate"/></head>
+<link href="/assets/css/fonts.css" rel="stylesheet"/><meta content="Импресум – OSRTIME" property="og:title"/><meta content="Импресум – OSRTIME (HardwareStream) — Stevan Menicanin" property="og:description"/><meta content="https://osrtime.com/sr/impressum/" property="og:url"/><meta content="website" property="og:type"/><meta content="OSRTIME" property="og:site_name"/><meta content="https://osrtime.com/assets/img/osrtime_product_hero.png" property="og:image"/><meta content="OSRTIME Syncbox TCR" property="og:image:alt"/><meta content="summary" name="twitter:card"/><link href="https://osrtime.com/sr/impressum/" rel="canonical"/><link href="/assets/css/language.css" rel="stylesheet"/><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{display:block!important}</style></noscript><link href="https://osrtime.com/de/impressum/" hreflang="de" rel="alternate"/><link href="https://osrtime.com/en/impressum/" hreflang="en" rel="alternate"/><link href="https://osrtime.com/es/impressum/" hreflang="es" rel="alternate"/><link href="https://osrtime.com/sr/impressum/" hreflang="sr-Cyrl" rel="alternate"/><link href="https://osrtime.com/impressum/" hreflang="x-default" rel="alternate"/></head>
 <body>
 <header class="global-header">
 <div class="global-header-inner">
@@ -260,50 +209,40 @@
 <div class="page-wrapper">
 <div class="headline-section">
 <h1 class="headline-main">Импресум</h1>
-<p class="headline-sub"> Подаци у складу са § 5 DDG и § 18 MStV (немачко право) за заједничку интернет презентацију OSRTIME. </p>
 </div>
 <main class="content-section">
-<h2>Пружалац услуге и одговорно лице</h2>
-<div class="legal-card">
-<span class="legal-label">Пословни назив</span>
-<p style="color: var(--text-primary); font-weight: 600; margin-bottom: 12px;">OSRTIME (HardwareStream)</p>
-<span class="legal-label">Одговорни пружалац услуге</span>
-<p style="color: var(--text-primary); font-weight: 600;">Stevan Menicanin</p>
+<div class="imprint-provider">
+                OSRTIME (HardwareStream) — Stevan Menicanin
+            </div>
+<div class="imprint-grid">
+<div class="imprint-block">
+<address class="imprint-address">
+                        c/o Online-Impressum 4041<br/>
+                        Europaring 90<br/>
+                        53757 Sankt Augustin
+                    </address>
 </div>
-<p> Stevan Menicanin је пружалац услуге у складу са § 5 DDG и одговорно лице у смислу § 18 Abs. 2 MStV (немачко право) за ову заједничку интернет презентацију. </p>
-<h2>Контакт адреса</h2>
-<div class="legal-card">
-<address class="legal-address">
-                    Stevan Menicanin<br/>
-                    c/o Online-Impressum 4041<br/>
-                    Europaring 90<br/>
-                    53757 Sankt Augustin<br/>
-                    Deutschland
-                </address>
+<div class="imprint-block">
+<span class="imprint-label">Е-пошта:</span>
+<p class="imprint-value"><a href="mailto:support@osrtime.com">support@osrtime.com</a></p>
+<span class="imprint-label">Други канал контакта:</span>
+<p class="imprint-value"><a href="https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg" rel="noopener noreferrer" target="_blank">https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg</a></p>
 </div>
-<p> Поштанска адреса за званичну доставу обезбеђена је преко ангажованог сервиса за импресум и пријем поште. </p>
-<h2>Електронски контакт</h2>
-<ul class="contact-list">
-<li>
-<span class="legal-label">Е-пошта</span>
-<a href="mailto:support@osrtime.com">support@osrtime.com</a>
-</li>
-<li>
-<span class="legal-label">Други непосредни канал контакта (§ 5 Abs. 1 Nr. 2 DDG)</span>
-<a href="https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg" rel="noopener noreferrer" target="_blank">https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg</a>
-</li>
-</ul>
-<h2>Додатни законски подаци</h2>
-<p> Овај импресум важи за целу заједничку интернет презентацију на адреси osrtime.com, укључујући области производа OSRTIME Syncbox TCR, Noah Games и представљања књига. </p>
-<p> Решавање потрошачких спорова (§ 36 VSBG, немачко право): Нисмо обавезни нити спремни да учествујемо у поступцима решавања спорова пред телом за арбитражу потрошача. </p>
-<h2>Спољне везе за контакт и проверу</h2>
-<p> Поред тога, доступни су постојећи спољни импресум и спољна страница за проверу идентитета сервиса за импресум: </p>
-<ul class="external-links">
-<li> Спољни импресум: <a href="https://mein.online-impressum.de/hardwarestream/" rel="noopener noreferrer" target="_blank">https://mein.online-impressum.de/hardwarestream/</a>
-</li>
-<li> Страница за проверу идентитета: <a href="https://mein.online-impressum.de/hardwarestream/siegel/" rel="noopener noreferrer" target="_blank">https://mein.online-impressum.de/hardwarestream/siegel/</a>
-</li>
-</ul>
+<div class="imprint-block">
+<span class="imprint-label">Надлежни надзорни орган:</span>
+<p class="imprint-value">Medienanstalt Hamburg/Schleswig-Holstein</p>
+<span class="imprint-label">Седиште:</span>
+<p class="imprint-value">Deutschland</p>
+<p class="imprint-value" style="margin-top: 10px;"><a href="https://ma-hsh.de/" rel="noopener noreferrer" target="_blank">https://ma-hsh.de/</a></p>
+</div>
+<div class="imprint-block">
+<p class="imprint-note">ПДВ није исказан услед примене режима за мала предузећа у складу са § 19 UStG (немачки закон).</p>
+</div>
+<div class="imprint-block">
+<span class="imprint-label">Идентитет проверен:</span>
+<p class="imprint-value"><a href="https://mein.online-impressum.de/hardwarestream/siegel/" rel="noopener noreferrer" target="_blank">https://mein.online-impressum.de/hardwarestream/siegel/</a></p>
+</div>
+</div>
 </main>
 <footer class="copyright"> © 2026 OSRTIME<span class="footer-sep">·</span>Сва права задржана<span class="footer-sep">·</span><a class="impressum-link" href="/sr/privacy/">Приватност</a><span class="footer-sep">·</span><a class="impressum-link" href="/sr/impressum/" id="impressum-link">Импресум</a>
 </footer>

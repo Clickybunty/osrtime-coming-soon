@@ -1,4 +1,4 @@
-﻿from pathlib import Path as P
+from pathlib import Path as P
 from bs4 import BeautifulSoup
 from urllib.parse import urlsplit,urljoin
 from PIL import Image
