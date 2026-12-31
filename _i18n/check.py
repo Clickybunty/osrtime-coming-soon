@@ -11,7 +11,7 @@ errors=set();images=set();n=0
 for path,s in pages.items():
  lang=path.split('/')[1];explicit=lang in ['de','en','es','sr']
  route=path[3:] if explicit else path
- if not explicit:lang='de' if route in ['/noah-games/','/buecher/die-maschine/'] else 'en'
+ if not explicit:lang='de' if route in ['/noah-games/','/noah-games/datenschutz/','/buecher/die-maschine/'] else 'en'
  assert s.html['lang']==('sr-Cyrl' if lang=='sr' else lang)
  assert s.select_one('link[rel=canonical]')['href']==host+'/'+lang+route
  assert {x['hreflang']:x['href'] for x in s.select('link[hreflang]')}=={**{('sr-Cyrl' if k=='sr' else k):host+'/'+k+route for k in ['de','en','es','sr']},'x-default':host+route}
@@ -31,4 +31,4 @@ for path,s in pages.items():
 for x in images:Image.open(root/x).load()
 assert {x.text for x in ET.parse(root/'sitemap.xml').iter() if x.tag.endswith('loc')}=={host+x for x in pages if x[1:3] in ['de','en','es','sr'] and x[3:4]=='/'}
 print('pages',len(pages),'references',n,'decoded',len(images),'errors',sorted(errors)[:20])
-assert len(pages)==40 and not errors
+assert len(pages)==45 and not errors

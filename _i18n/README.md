@@ -7,3 +7,5 @@ Die acht Vorlagen unter `base` enthalten die ursprünglichen IDs, Inline-Stile u
 Der Ordner enthält nur öffentliche Ausgangstexte und Werkzeuge. Für die lokale Vorschau das bereinigte Website-Verzeichnis der Übergabe verwenden. Bei einer späteren Freigabe den Ordner _i18n, src und lokale Arbeitsdateien von der Auslieferung ausschließen. Kein serverseitiger Build nötig.
 
 Alle neuen Übersetzungen sind Entwürfe. Muttersprachliche und rechtliche Prüfung stehen aus.
+
+Die vier HTML-Fragmente in noah-privacy liefern den App-Datenschutz getrennt von privacy.json. Bei einem Austausch auch die Versionsangabe in build.py prüfen. Die neutrale Adresse verwendet wie Noah Games den deutschen Inhalt und Canonical. Die Sitemap führt die Sprachseiten.

@@ -12,7 +12,7 @@ host='https://osrtime.com'
 urls=[]
 def emit(s,markup):
  for e in list(Soup(markup,'html.parser').contents):s.append(e)
-def generate(p,l):
+def generate(p,l,policy=False):
  code,name,label=langs[l]
  route='/'+(p+'/' if p else '')
  path='/'+l+route
@@ -106,8 +106,45 @@ def generate(p,l):
   a['data-release']=t('Bei Google Play ansehen','View on Google Play','Ver en Google Play','Погледајте на Google Play-у')
   a['data-register']=t('Bei Google Play vorregistrieren','Pre-register on Google Play','Registro previo en Google Play','Предрегистрација на Google Play-у')
   s.select_one('dialog')['data-parents']=cat['Elternmodus'][l]
+  short=t('Datenschutz','Privacy','Privacidad','Приватност')
+  title=t('Datenschutzerklärung','Privacy Policy','Política de privacidad','Политика приватности')
+  if policy:
+   back=t('Zurück zu Noah Games','Back to Noah Games','Volver a Noah Games','Назад на Noah Games')
+   product=path
+   route+='datenschutz/'
+   path+='datenschutz/'
+   url=host+path
+   s.title.string=title+' – Noah Games | OSRTIME'
+   s.select_one('meta[name=description]')['content']=t(
+    'Datenschutz in der Android-App Noah Games. Informationen für Familien zu gespeicherten Daten, Löschung und Kontakt.',
+    'Privacy in the Noah Games Android app. Information for families about stored data, deletion and how to contact us.',
+    'Privacidad en la aplicación Noah Games para Android. Información para familias sobre datos guardados, eliminación y contacto.',
+    'Приватност у апликацији Noah Games за Андроид. Информације за породице о сачуваним подацима, брисању и контакту.')
+   for e in s.select('script[src$="/noah-games.js"],script[type="application/ld+json"],.store-link,dialog'):e.decompose()
+   for e in s.select('header [aria-current]'):del e['aria-current']
+   emit(s.head,'<meta name="version" content="NG-PRIVACY-002"><meta http-equiv="x-dns-prefetch-control" content="off"><noscript><style>.mobile-menu-btn{display:none}</style></noscript>')
+   s.body['class']='ng-policy'
+   s.main.clear()
+   s.main['aria-labelledby']='policy-title'
+   emit(s.main,f'<div class="ng-inner"><a href="{product}">← {back}</a></div>')
+   inner=s.main.div
+   emit(inner,(P('noah-privacy')/(l+'.html')).read_text(encoding='utf-8'))
+   assert inner.article['lang']==code and len(inner.select('h1'))==1
+   inner.h1['id']='policy-title'
+   inner.h1.insert_before(s.new_tag('img',src='/assets/noah-games/branding/noah-180.png',alt='',width=64,height=64))
+   for text in inner.article.find_all(string=re.compile(r'^\s*(https://|youtube@)')):
+    value=text.strip()
+    link=s.new_tag('a',href=('mailto:' if value.startswith('youtube@') else '')+value)
+    link.string=value
+    text.replace_with(link)
+   emit(inner,f'<a href="{product}">← {back}</a>')
+  else:
+   href=path+'datenschutz/'
+   emit(s.footer,f'<a href="{href}">{short} · Noah Games</a>')
+   for parent in [s.select_one('.ng-trust'),s.select_one('#ng-faq details:nth-of-type(2) p')]:
+    emit(parent,f'<a class="ng-policy-link" href="{href}">{title}</a>')
  img='/assets/noah-games/branding/noah-games-social.jpg' if p=='noah-games' else '/buecher/die-maschine/cover.jpg' if p.startswith('buecher') else '/assets/img/osrtime_product_hero.png'
- if p=='noah-games':
+ if p=='noah-games' and not policy:
   js=s.select_one('script[type="application/ld+json"]');v=json.loads(js.string);v.update(url=url,image=host+img,description=s.select_one('meta[name=description]')['content'],brand={'@type':'Brand','name':'OSRTIME Games'});js.string=json.dumps(v,indent=2)
  desc=s.select_one('meta[name=description]')
  if not desc:
@@ -137,4 +174,5 @@ def generate(p,l):
  urls.append(url)
 for p in routes:
  for l in langs:generate(p,l)
+for l in langs:generate('noah-games',l,policy=True)
 (root/'sitemap.xml').write_bytes(('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+x+'</loc></url>\n' for x in urls)+'</urlset>\n').encode())
