@@ -79,6 +79,10 @@ def generate(p,l):
   s.select_one('#epub-status')['data-live']=t('Kauf und Download über Payhip.','Purchase and download via Payhip.','Compra y descarga en Payhip.','Куповина и преузимање преко Payhip-а.')
   s.select_one('.eyebrow').append(t(' · Deutsch',' · German edition',' · Edición en alemán',' · Издање на немачком'))
  if p=='noah-games':
+  for image in s.select('img[src*="/sky-de-"]'):
+   button=image.find_parent('button')
+   for node,attr in [(image,'src'),(image,'srcset'),(button,'data-large')]:
+    node[attr]=node[attr].replace('sky-de-',f'sky-{code}-')
   for title in s.select('h3[lang]'):del title['lang']
   if l!='de':
    for motif,task in [('l04','word'),('l05','family'),('l07','seek')]:
@@ -92,7 +96,7 @@ def generate(p,l):
   i=s.select_one('img[src*="/l02-"]');base='/assets/noah-games/initial/'+code+'-'
   i['src']=base+'480.webp';i['srcset']=', '.join(base+str(w)+'.webp '+str(w)+'w' for w in [480,768,1024]);i['width']=1024;i['height']=600
   i.find_parent('button')['data-large']=base+'1024.webp'
-  note=t('Die erste Veröffentlichung von Noah Games ist auf Deutsch vorgesehen. Weitere Sprachfassungen befinden sich in Vorbereitung.','We plan to release Noah Games in German first. More languages are in preparation. The English letter activities are previews. The tracing pair and other game screens are from the German version.','La primera versión de Noah Games está prevista en alemán. Estamos preparando otros idiomas. Los ejemplos de letras en español son un adelanto. Las dos imágenes del trazado y las demás capturas proceden de la versión en alemán.','Прво издање игре Noah Games планирано је на немачком. Припремамо и друге језике. Примери са ћириличким словима приказују верзију у припреми. Два снимка исписивања слова и остали прикази игара су из немачке верзије.')
+  note=t('Die Sprachfassungen der App werden noch geprüft. Welche Sprachen zum Start verfügbar sind, steht noch nicht fest.','App languages are still being tested. The languages available at launch have yet to be confirmed. Some images show the German version.','Los idiomas de la aplicación siguen en pruebas. Aún no se han confirmado los idiomas del lanzamiento. Algunas imágenes muestran la versión en alemán.','Језичке верзије апликације се још тестирају. Још није потврђено који ће језици бити доступни при објављивању. Неке слике приказују немачку верзију.')
   emit(s.select_one('#ng-learn p'),'<br><small>'+note+'</small>')
   for b in s.select('.ng-picture'):b['aria-label']=t('Bild vergrößern','Enlarge image','Ampliar imagen','Увећајте слику')+' – '+b.img.get('alt','')
   for b in s.select('[data-step]'):b['aria-label']=cat['Vorheriges Bild' if b['data-step']=='-1' else 'Nächstes Bild'][l]
@@ -102,14 +106,21 @@ def generate(p,l):
   a['data-release']=t('Bei Google Play ansehen','View on Google Play','Ver en Google Play','Погледајте на Google Play-у')
   a['data-register']=t('Bei Google Play vorregistrieren','Pre-register on Google Play','Registro previo en Google Play','Предрегистрација на Google Play-у')
   s.select_one('dialog')['data-parents']=cat['Elternmodus'][l]
- img='/assets/noah-games/branding/noah-512.webp' if p=='noah-games' else '/buecher/die-maschine/cover.jpg' if p.startswith('buecher') else '/assets/img/osrtime_product_hero.png'
+ img='/assets/noah-games/branding/noah-games-social.jpg' if p=='noah-games' else '/buecher/die-maschine/cover.jpg' if p.startswith('buecher') else '/assets/img/osrtime_product_hero.png'
  if p=='noah-games':
-  js=s.select_one('script[type="application/ld+json"]');v=json.loads(js.string);v.update(url=url,image=host+img);js.string=json.dumps(v,indent=2)
+  js=s.select_one('script[type="application/ld+json"]');v=json.loads(js.string);v.update(url=url,image=host+img,description=s.select_one('meta[name=description]')['content'],brand={'@type':'Brand','name':'OSRTIME Games'});js.string=json.dumps(v,indent=2)
  desc=s.select_one('meta[name=description]')
  if not desc:
   desc=s.new_tag('meta',attrs={'name':'description','content':s.h1.get_text(' ',strip=True)+' '+cat['Frame Rate, Frame Count, Timecode, and Real Time are deeply connected, but they are not the same thing.'][l]});s.head.append(desc)
- for k,v in {'title':s.title.text,'description':desc['content'],'url':url,'type':'website','site_name':'OSRTIME','image':host+img,'image:alt':cat['Noah auf dem blauen Traktor'][l] if p=='noah-games' else s.select_one('.cover img')['alt'] if p.startswith('buecher') else 'OSRTIME Syncbox TCR'}.items():s.head.append(s.new_tag('meta',property='og:'+k,content=v))
+ for k,v in {'title':s.title.text,'description':desc['content'],'url':url,'type':'website','site_name':'OSRTIME','image':host+img,'image:alt':'Noah Games · '+cat['Ritter-Labyrinth'][l] if p=='noah-games' else s.select_one('.cover img')['alt'] if p.startswith('buecher') else 'OSRTIME Syncbox TCR'}.items():s.head.append(s.new_tag('meta',property='og:'+k,content=v))
  emit(s.head,f'<meta name="twitter:card" content="summary"><link rel="canonical" href="{url}"><link rel="stylesheet" href="/assets/css/language.css"><noscript><style>.kc-section,.math-content,.ng-lesson[hidden],.ng-frames figure[hidden],.ng-task span[hidden]{{display:block!important}}</style></noscript>')
+ if p=='noah-games':
+  for dimension,value in [('width','1200'),('height','630')]:
+   s.head.append(s.new_tag('meta',property='og:image:'+dimension,content=value))
+  s.select_one('meta[name="twitter:card"]')['content']='summary_large_image'
+  for field in ['title','description','image','image:alt']:
+   value=s.select_one(f'meta[property="og:{field}"]')['content']
+   s.head.append(s.new_tag('meta',attrs={'name':'twitter:'+field,'content':value}))
  menu=f'<details class="languages"><summary aria-label="{label} · {name}"><svg width="19" height="19" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>{l.upper()} ▾</summary><div>'
  for target,(tag,n,_) in langs.items():
   href='/'+target+route
