@@ -16,6 +16,21 @@ for path,s in pages.items():
  assert s.select_one('link[rel=canonical]')['href']==host+'/'+lang+route
  assert {x['hreflang']:x['href'] for x in s.select('link[hreflang]')}=={**{('sr-Cyrl' if k=='sr' else k):host+'/'+k+route for k in ['de','en','es','sr']},'x-default':host+route}
  assert s.title.text and s.h1 and s.select_one('meta[name=description]')['content']
+ if route in ['/noah-games/','/noah-games/datenschutz/']:
+  contact='support@osrtime.com'
+  policy=route.endswith('/datenschutz/')
+  links=s.select('a[href^="mailto:"]')
+  assert len(links)==1+policy and all(a['href']=='mailto:'+contact and a.get_text(strip=True)==contact for a in links),path
+  assert set(re.findall(r'[\w.+-]+@[\w.-]+',s.get_text(' ',strip=True)))=={contact},path
+  assert s.select_one('footer a[href="https://mein.online-impressum.de/hardwarestream/"]'),path
+  if policy:
+   assert s.select_one('article address a[href="mailto:support@osrtime.com"]'),path
+   assert s.select_one('address a[href="https://mein.online-impressum.de/hardwarestream/#zweiterkontaktweg"]'),path
+  else:
+   target='/'+lang+'/noah-games/datenschutz/'
+   assert len(s.select(f'a[href="{target}"]'))==3,path
+   backup=pages[target].article.select('section')[7].p.get_text(strip=True)
+   assert '. '.join(backup.split('. ')[:3])+'.' in s.select_one('#ng-faq').get_text(),path
  for js in s.select('script[type="application/ld+json"]'):assert json.loads(js.string)['url']==host+'/'+lang+route
  for x in s.select('[src],[href],[srcset],[data-large],meta[property="og:image"]'):
   for u in [x.get(k) for k in ['href','src','data-large','content']]+[y.strip().split()[0] for y in x.get('srcset','').split(',') if y.strip()]:

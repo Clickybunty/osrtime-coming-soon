@@ -4318,20 +4318,20 @@
     }
   },
   "noah-games.p.your_child_doesn_t_need_a_noah_ga.d85fc5": {
-    "es": "Tu hijo puede jugar sin crear una cuenta de Noah Games ni dar su nombre real o su correo electrónico. En la academia de ajedrez puede elegir un apodo si quiere. El progreso se guarda en el dispositivo. Android puede hacer copias de seguridad de los datos según la configuración del dispositivo.",
+    "es": "Tu hijo puede jugar sin crear una cuenta de Noah Games ni dar su nombre real o su correo electrónico. En la academia de ajedrez puede elegir un apodo si quiere. El progreso se guarda en el dispositivo. La aplicación utiliza las reglas de Android para excluir las copias en la nube y la transferencia automática entre dispositivos. Los fabricantes pueden actuar de otro modo. Las copias anteriores no se eliminan.",
     "page": "noah-games",
     "tag": "p",
     "src": "de",
-    "de": "Zum Spielen braucht euer Kind weder ein Konto bei Noah Games noch einen echten Namen oder eine E-Mail-Adresse. In der Schachakademie ist ein Spitzname freiwillig. Fortschritte werden lokal gespeichert. Je nach Geräteeinstellungen kann Android Daten sichern.",
-    "en": "Your child doesn’t need a Noah Games account, real name or email address. A nickname in the chess academy is optional. Progress is saved on the device. Android may back up data depending on the device settings.",
-    "sr": "За игру детету нису потребни ни налог у апликацији Noah Games, ни право име, ни адреса е-поште. У шаховској академији дете може да изабере надимак ако жели. Напредак се чува на уређају. У зависности од подешавања, Android може да прави резервне копије података.",
+    "de": "Zum Spielen braucht euer Kind weder ein Konto bei Noah Games noch einen echten Namen oder eine E-Mail-Adresse. In der Schachakademie ist ein Spitzname freiwillig. Fortschritte werden lokal gespeichert. Die App schließt Cloud-Sicherung und automatische Geräteübertragung mit den vorgesehenen Android-Regeln aus. Hersteller können abweichen. Frühere Sicherungen werden dadurch nicht gelöscht.",
+    "en": "Your child doesn’t need a Noah Games account, real name or email address. A nickname in the chess academy is optional. Progress is saved on the device. The app uses Android’s rules to exclude cloud backup and automatic device transfer. Manufacturers may behave differently. These rules do not delete previous backups.",
+    "sr": "За игру детету нису потребни ни налог у апликацији Noah Games, ни право име, ни адреса е-поште. У шаховској академији дете може да изабере надимак ако жели. Напредак се чува на уређају. Апликација користи правила система Android да искључи резервне копије у облаку и аутоматски пренос на други уређај. Произвођачи могу поступати другачије. Раније копије се тиме не бришу.",
     "id": "noah-games.p.your_child_doesn_t_need_a_noah_ga.d85fc5",
-    "original": "Zum Spielen braucht euer Kind weder ein Konto bei Noah Games noch einen echten Namen oder eine E-Mail-Adresse. In der Schachakademie ist ein Spitzname freiwillig. Fortschritte werden lokal gespeichert. Je nach Geräteeinstellungen kann Android Daten sichern.",
+    "original": "Zum Spielen braucht euer Kind weder ein Konto bei Noah Games noch einen echten Namen oder eine E-Mail-Adresse. In der Schachakademie ist ein Spitzname freiwillig. Fortschritte werden lokal gespeichert. Die App schließt Cloud-Sicherung und automatische Geräteübertragung mit den vorgesehenen Android-Regeln aus. Hersteller können abweichen. Frühere Sicherungen werden dadurch nicht gelöscht.",
     "status": {
-      "de": "Bestand",
-      "en": "Bestand",
-      "es": "WEB-005 · KI-Redaktion · keine menschliche Freigabe",
-      "sr": "WEB-005 · KI-Redaktion · keine menschliche Freigabe"
+      "de": "WEB-008 ? Android-Sicherung ? Freigabe offen",
+      "en": "WEB-008 ? Android-Sicherung ? Freigabe offen",
+      "es": "WEB-008 ? Android-Sicherung ? Freigabe offen",
+      "sr": "WEB-008 ? Android-Sicherung ? Freigabe offen"
     }
   },
   "noah-games.span.does_the_app_need_the_camera_or_m.da2816": {

@@ -132,9 +132,9 @@ def generate(p,l,policy=False):
    assert inner.article['lang']==code and len(inner.select('h1'))==1
    inner.h1['id']='policy-title'
    inner.h1.insert_before(s.new_tag('img',src='/assets/noah-games/branding/noah-180.png',alt='',width=64,height=64))
-   for text in inner.article.find_all(string=re.compile(r'^\s*(https://|youtube@)')):
+   for text in inner.article.find_all(string=re.compile(r'^\s*(?:https://|[^\s@]+@[^\s@]+$)')):
     value=text.strip()
-    link=s.new_tag('a',href=('mailto:' if value.startswith('youtube@') else '')+value)
+    link=s.new_tag('a',href=('mailto:' if not value.startswith('https://') else '')+value)
     link.string=value
     text.replace_with(link)
    emit(inner,f'<a href="{product}">← {back}</a>')
