@@ -96,7 +96,9 @@ def generate(p,l,policy=False):
   i=s.select_one('img[src*="/l02-"]');base='/assets/noah-games/initial/'+code+'-'
   i['src']=base+'480.webp';i['srcset']=', '.join(base+str(w)+'.webp '+str(w)+'w' for w in [480,768,1024]);i['width']=1024;i['height']=600
   i.find_parent('button')['data-large']=base+'1024.webp'
-  note=t('Die Sprachfassungen der App werden noch geprüft. Welche Sprachen zum Start verfügbar sind, steht noch nicht fest.','App languages are still being tested. The languages available at launch have yet to be confirmed. Some images show the German version.','Los idiomas de la aplicación siguen en pruebas. Aún no se han confirmado los idiomas del lanzamiento. Algunas imágenes muestran la versión en alemán.','Језичке верзије апликације се још тестирају. Још није потврђено који ће језици бити доступни при објављивању. Неке слике приказују немачку верзију.')
+  for button in s.select('[data-large*="/rc015/"]'):
+   button['data-large']=button.img['src']=button['data-large'].replace('/de/',f'/{code}/')
+  note=t('Auf Deutsch, Englisch, Spanisch und Serbisch (kyrillisch).','Available in German, English, Spanish and Serbian (Cyrillic). Some screenshots show the German version.','En alemán, inglés, español y serbio (cirílico). Algunas imágenes muestran la versión en alemán.','На немачком, енглеском, шпанском и српском (ћирилица). Неке слике приказују немачку верзију.')
   emit(s.select_one('#ng-learn p'),'<br><small>'+note+'</small>')
   for b in s.select('.ng-picture'):b['aria-label']=t('Bild vergrößern','Enlarge image','Ampliar imagen','Увећајте слику')+' – '+b.img.get('alt','')
   for b in s.select('[data-step]'):b['aria-label']=cat['Vorheriges Bild' if b['data-step']=='-1' else 'Nächstes Bild'][l]
@@ -142,11 +144,11 @@ def generate(p,l,policy=False):
   else:
    href=path+'datenschutz/'
    emit(s.footer,f'<a href="{href}">{short} · Noah Games</a>')
-   for parent in [s.select_one('.ng-trust'),s.select_one('#ng-faq details:nth-of-type(2) p')]:
+   for parent in [s.select_one('.ng-trust'),s.select_one('#ng-faq .ng-privacy-answer')]:
     emit(parent,f'<a class="ng-policy-link" href="{href}">{title}</a>')
  img='/assets/noah-games/branding/noah-games-social.jpg' if p=='noah-games' else '/buecher/die-maschine/cover.jpg' if p.startswith('buecher') else '/assets/img/osrtime_product_hero.png'
  if p=='noah-games' and not policy:
-  js=s.select_one('script[type="application/ld+json"]');v=json.loads(js.string);v.update(url=url,image=host+img,description=s.select_one('meta[name=description]')['content'],brand={'@type':'Brand','name':'OSRTIME Games'});js.string=json.dumps(v,indent=2)
+  js=s.select_one('script[type="application/ld+json"]');v=json.loads(js.string);v.update(alternateName='OSRTIME Noah mini Games',url=url,image=host+img,description=s.select_one('meta[name=description]')['content'],brand={'@type':'Brand','name':'OSRTIME Games'});js.string=json.dumps(v,indent=2)
  desc=s.select_one('meta[name=description]')
  if not desc:
   desc=s.new_tag('meta',attrs={'name':'description','content':s.h1.get_text(' ',strip=True)+' '+cat['Frame Rate, Frame Count, Timecode, and Real Time are deeply connected, but they are not the same thing.'][l]});s.head.append(desc)

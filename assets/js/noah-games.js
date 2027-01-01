@@ -130,7 +130,7 @@
         const name = button.closest('article, .ng-skill')?.querySelector('h3')?.textContent
             || button.closest('.ng-lesson')?.querySelector('h3')?.textContent;
         caption.textContent = group.length === 1 ? 'Noah Games' :
-            (index + 1) + ' / ' + group.length + ' · ' + (button.dataset.group.startsWith('topic-') ? photo.alt : name || dialog.dataset.parents);
+            (index + 1) + ' / ' + group.length + ' · ' + (button.dataset.group.startsWith('topic-') || button.dataset.group === 'parent' ? photo.alt : name || dialog.dataset.parents);
     }
     pictures.forEach(button => button.addEventListener('click', () => {
         opener = button;
