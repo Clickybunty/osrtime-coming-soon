@@ -8,4 +8,4 @@ Der Ordner enthält nur öffentliche Ausgangstexte und Werkzeuge. Für die lokal
 
 Alle neuen Übersetzungen sind Entwürfe. Muttersprachliche und rechtliche Prüfung stehen aus.
 
-Die vier HTML-Fragmente in noah-privacy liefern den App-Datenschutz getrennt von privacy.json. Bei einem Austausch auch die Versionsangabe in build.py prüfen. Die neutrale Adresse verwendet wie Noah Games den deutschen Inhalt und Canonical. Die Sitemap führt die Sprachseiten.
+Die vier HTML-Fragmente in noah-privacy liefern den App-Datenschutz getrennt von privacy.json. Die separate Datei noah-privacy/privacy.json liefert Version und SHA-256 der Originaltexte. Bei einem Austausch alle vier Fragmente und das Manifest gemeinsam prüfen. Die persönliche Freigabe bleibt separat. Die neutrale Adresse verwendet wie Noah Games den deutschen Inhalt und Canonical. Die Sitemap führt die Sprachseiten.
