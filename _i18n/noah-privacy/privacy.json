@@ -1,6 +1,7 @@
 {
   "version": "NG-RC015",
-  "approved": false,
+  "approved": true,
+  "approvedAt": "2027-01-01",
   "content": {
     "de": "47c5504e3d5c5d7117f3fe944d14978570c6142164c0da0f52a3e564841686b4",
     "en": "8bf22bf2e1c495801aeb9237068b1e1fb32cc7d983ea4b417bca5b54e851e51b",
