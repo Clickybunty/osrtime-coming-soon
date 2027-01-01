@@ -77,6 +77,7 @@
         element.addEventListener('touchstart', event => {
             start = event.touches.length === 1 ? event.touches[0] : null;
         }, {passive: true});
+        element.addEventListener('touchcancel', () => { start = null; });
         element.addEventListener('touchend', event => {
             if (!start) return;
             const end = event.changedTouches[0];
@@ -150,6 +151,10 @@
     dialog.addEventListener('keydown', event => {
         if (event.key === 'ArrowLeft') show(-1);
         if (event.key === 'ArrowRight') show(1);
+    });
+    // Chromium can suppress the next synthetic click after a swipe.
+    dialog.querySelectorAll('.ng-controls button').forEach(button => {
+        onSwipe(button, () => {}, () => button.click());
     });
     onSwipe(photo, step => {
         if (!pan.classList.contains('zoomed')) show(step);
