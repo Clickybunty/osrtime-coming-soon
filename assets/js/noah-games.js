@@ -1,9 +1,10 @@
 (() => {
-    const NOAH_GAMES_STORE = {
-        status: 'coming_soon', // pre_registration or released only after confirmation
-        packageName: 'com.noahgames.mini_games',
-        badges: {} // Local paths to unmodified official release badges
-    };
+    // Supply confirmed URLs and localized labels only after store approval.
+    const stores = [
+        { id: 'googlePlay', status: 'coming_soon', url: null, labels: {}, badges: {} },
+        { id: 'amazonFire', status: 'coming_soon', url: null, labels: {}, badges: {} },
+        { id: 'galaxyStore', status: 'coming_soon', url: null, labels: {}, badges: {} }
+    ];
     const root = document.querySelector('#noah-games');
     const dialog = root.querySelector('dialog');
     const photo = dialog.querySelector('img');
@@ -25,21 +26,27 @@
 
     {
         const lang = document.documentElement.lang;
-        const store = NOAH_GAMES_STORE;
-        if (store.status === 'released' || store.status === 'pre_registration') {
-            const link = document.createElement('a');
-            link.href = 'https://play.google.com/store/apps/details?id=' + encodeURIComponent(store.packageName);
+        const links = [];
+        for (const store of stores) {
             const released = store.status === 'released';
-            link.textContent = released ? status.dataset.release : status.dataset.register;
+            if (!released && store.status !== 'pre_registration') continue;
+            const label = store.id === 'googlePlay'
+                ? (released ? status.dataset.release : status.dataset.register)
+                : store.labels[lang];
+            if (!label || !store.url?.startsWith('https://')) continue;
+            const link = document.createElement('a');
+            link.href = store.url;
+            link.textContent = label;
             if (released && store.badges[lang]) {
                 const badge = new Image();
                 badge.alt = link.textContent;
                 badge.src = store.badges[lang];
                 link.replaceChildren(badge);
             }
-            status.replaceChildren(link);
+            links.push(link);
         }
-        root.querySelector('.ng-store-copy').replaceChildren(status.firstElementChild.cloneNode(true));
+        if (links.length) status.replaceChildren(...links);
+        root.querySelector('.ng-store-copy').replaceChildren(...Array.from(status.children, child => child.cloneNode(true)));
     }
     const tabs = [...root.querySelectorAll('[role=tab]')];
     const panels = [...root.querySelectorAll('.ng-lesson')];
