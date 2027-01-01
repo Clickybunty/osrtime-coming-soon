@@ -122,7 +122,8 @@ def generate(p,l,policy=False):
     'Приватност у апликацији Noah Games за Андроид. Информације за породице о сачуваним подацима, брисању и контакту.')
    for e in s.select('script[src$="/noah-games.js"],script[type="application/ld+json"],.store-link,dialog'):e.decompose()
    for e in s.select('header [aria-current]'):del e['aria-current']
-   emit(s.head,'<meta name="version" content="NG-PRIVACY-002"><meta http-equiv="x-dns-prefetch-control" content="off"><noscript><style>.mobile-menu-btn{display:none}</style></noscript>')
+   manifest=json.loads(P('noah-privacy/privacy.json').read_text(encoding='utf-8'))
+   emit(s.head,f'<meta name="version" content="{manifest["version"]}"><meta name="source-sha256" content="{manifest["content"][l]}"><meta http-equiv="x-dns-prefetch-control" content="off"><noscript><style>.mobile-menu-btn{{display:none}}</style></noscript>')
    s.body['class']='ng-policy'
    s.main.clear()
    s.main['aria-labelledby']='policy-title'
